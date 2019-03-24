@@ -1,0 +1,19 @@
+# Commander Wars
+
+## **Features**
+1. creating CO Units
+2. playing as Human vs Human on PC
+3. Most Advance Wars Actions are implemented
+4. Advance Wars Terrains are implemented
+5. Changing the rules on how to play Commander Wars
+6. Building Units and using Buildings
+7. Map Editor 
+8. a couple of Maps are added
+
+## **Modding**
+Commander Wars adds a huge part of modding support by using Qt's JavaScript Engine Qml.
+1. adding changing Units\Terrains\Buildings\CO's
+2. adding and changing new Actions
+3. addding new Victory Rules or Weathers
+
+
