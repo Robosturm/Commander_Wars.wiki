@@ -1,0 +1,1 @@
+The map editor allows you to create new cool playable maps.
