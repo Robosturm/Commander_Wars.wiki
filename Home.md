@@ -1,5 +1,7 @@
 # Commander Wars
 
+Commander Wars is an Advance Wars Clone using a different damage chart.
+
 ## **Features**
 1. creating CO Units
 2. playing as Human vs Human on PC
@@ -9,6 +11,7 @@
 6. Building Units and using Buildings
 7. Map Editor 
 8. a couple of Maps are added
+9. Most Advance Wars CO's (Sonja is missing) 
 
 ## **Modding**
 Commander Wars adds a huge part of modding support by using Qt's JavaScript Engine Qml.
