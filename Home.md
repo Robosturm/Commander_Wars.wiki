@@ -12,6 +12,8 @@ Commander Wars is an Advance Wars Clone using a different damage chart.
 7. Map Editor 
 8. a couple of Maps are added
 9. Most Advance Wars CO's (Sonja is missing) 
+10. Weather
+11. Fog of War
 
 ## **Modding**
 Commander Wars adds a huge part of modding support by using Qt's JavaScript Engine Qml.
