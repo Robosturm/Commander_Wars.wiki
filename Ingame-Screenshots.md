@@ -1,0 +1,3 @@
+![Building a Unit](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay1.png)
+![A sweet map](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay2.png)
+![Dammit fog of war](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay3.png)
