@@ -10,4 +10,4 @@ Cool Ingame Info View
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay5.png)  
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay6.png)
 Map Editor Black Buildings
-![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay8.png
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay8.png)
