@@ -1,7 +1,7 @@
 Release Coming Soon -> planned for End of April
 
 Features
-* New CO's Sonja, Napoleon, Roboandy
+* New CO's Sonja, Napoleon, Roboandy, Epoch
 * Black Hole Buildings + Volcan
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay6.png)
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay8.png)
