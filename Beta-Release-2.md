@@ -1,3 +1,5 @@
+Release Coming Soon -> planned for End of April
+
 Features
 * New CO's Sonja, Napoleon, Roboandy
 * Black Hole Buildings + Volcan
@@ -9,6 +11,7 @@ Features
 * Unit and Terrain Stats
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay5.png)  
 * Option Menue
-* Enabling and disabling Mods Ingame
+* Enabling and disabling Mods Ingame and 2 Mods for demonstrating. How to Mod Commander Wars
 * Advance Wars Darc Conflict Damage Mod which changes Cow Damage Table to AW DC table 
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay7.png)
+* Advance Wars 2 Sprite Mod
