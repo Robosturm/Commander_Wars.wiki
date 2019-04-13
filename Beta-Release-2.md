@@ -1,6 +1,14 @@
 Features
-* CO Sonja
+* New CO's Sonja, Napoleon, Roboandy
 * Black Hole Buildings + Volcan
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay6.png)
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay8.png)
+* Cool Ingame Info Bar 
+* Containing a Minimap
+* Player Stats and Weather
+* Unit and Terrain Stats
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay5.png)  
 * Option Menue
 * Enabling and disabling Mods Ingame
 * Advance Wars Darc Conflict Damage Mod which changes Cow Damage Table to AW DC table 
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay7.png)
