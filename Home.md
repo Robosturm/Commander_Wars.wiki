@@ -11,9 +11,10 @@ Commander Wars is an Advance Wars Clone using a different damage chart.
 6. Building Units and using Buildings
 7. Map Editor 
 8. a couple of Maps are added
-9. Most Advance Wars CO's (Sonja is missing) 
+9. All Advance Wars CO's and some Commander Wars or Custom Wars CO's
 10. Weather
 11. Fog of War
+12. an Advance Wars 2 Style Sprite Mod and a Advance Wars DC Damage Mod.
 
 ## **Modding**
 Commander Wars adds a huge part of modding support by using Qt's JavaScript Engine Qml.
