@@ -18,5 +18,6 @@ Features
 * Enhanced CO Selection with more Intel about the CO
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay9.png)
 * co dialogues
-
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay10.png)
 * co power animation
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay11.png)
