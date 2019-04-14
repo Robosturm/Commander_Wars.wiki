@@ -17,3 +17,6 @@ Features
 * Advance Wars 2 Sprite Mod
 * Enhanced CO Selection with more Intel about the CO
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay9.png)
+* co dialogues
+
+* co power animation
