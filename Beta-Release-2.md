@@ -15,3 +15,5 @@ Features
 * Advance Wars Darc Conflict Damage Mod which changes Cow Damage Table to AW DC table 
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay7.png)
 * Advance Wars 2 Sprite Mod
+* Enhanced CO Selection with more Intel about the CO
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay9.png)
