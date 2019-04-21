@@ -2,6 +2,7 @@ Release Coming Soon -> planned for End of April
 
 Features
 * New CO's Sonja, Napoleon, Roboandy, Epoch
+* Very Easy AI -> can build units, attack, caputure, use powers, build co units and use some black hole buildings. On top of that it can be modified by changing the aidata in the resource folder -> see 
 * Black Hole Buildings + Volcan
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay6.png)
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay8.png)
