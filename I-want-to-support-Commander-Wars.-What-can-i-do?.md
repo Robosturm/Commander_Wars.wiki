@@ -8,3 +8,4 @@ Support is needed for
 - Testing -> This means have fun playing Commander Wars and report crashes and things that work not as intended.
 - Sounds and Music -> currrently there's not a lot of different music in the game. Though the engine would support it.
 - Translation -> The game supports translations for nearly everything by using Qt's Translation engine.
+- Update the wiki page or create a homepage for Commander Wars. 
