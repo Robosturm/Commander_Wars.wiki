@@ -22,3 +22,5 @@ Features
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay10.png)
 * co power animation
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay11.png)
+* some one told me getting no rewards for playing is boring so here we go and get a victory screen with some game intel
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay12.png)
