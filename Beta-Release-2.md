@@ -1,7 +1,7 @@
 Release Coming Soon -> planned for End of April
 
 Features
-* New CO's Sonja, Napoleon, Roboandy, Epoch, Sophie, Sabaki, Peter, Melanthe
+* New CO's Sonja, Napoleon, Roboandy, Epoch, Sophie, Sabaki, Peter, Melanthe, Graves, Minamoto, Zandra
 * Very Easy AI -> can build units, attack, caputure, use powers, build co units and use some black hole buildings. On top of that it can be modified by changing the aidata in the resource folder -> see [CoW Decision Trees](https://github.com/Robosturm/Commander_Wars/wiki/Self-Learning-Decision-Tree's-for-AI)
 * Black Hole Buildings + Volcan
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay6.png)
