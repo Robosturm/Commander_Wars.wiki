@@ -11,3 +11,7 @@ Cool Ingame Info View
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay6.png)
 Map Editor Black Buildings
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay8.png)
+Victory is all we want...
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay13.png)
+And of course a plot of the game progress
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay14.png)
