@@ -1,4 +1,4 @@
-Release Coming Soon -> planned for End of April
+Release Coming is online and can be found here: [Commander Wars Beta 2](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_2)
 
 Features
 * New CO's Sonja, Napoleon, Roboandy, Epoch, Sophie, Sabaki, Peter, Melanthe, Graves, Minamoto, Zandra, Ozzy, Smitan
