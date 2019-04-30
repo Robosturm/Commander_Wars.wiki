@@ -4,7 +4,8 @@ Commander Wars is an Advance Wars Clone using a different damage chart.
 
 ## **Features**
 1. creating CO Units
-2. playing as Human vs Human on PC
+2. Playing as Human vs Human on one PC
+3. Play as Human vs AI on one PC (since Beta-Release 2)
 3. Most Advance Wars Actions are implemented
 4. Advance Wars Terrains are implemented
 5. Changing the rules on how to play Commander Wars
