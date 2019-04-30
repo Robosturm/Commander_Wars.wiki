@@ -2,6 +2,9 @@
 
 Commander Wars is an Advance Wars Clone using a different damage chart.
 
+## **Release Site**
+[Commander Wars Releases](https://github.com/Robosturm/Commander_Wars/releases)
+
 ## **Features**
 1. creating CO Units
 2. Playing as Human vs Human on one PC
