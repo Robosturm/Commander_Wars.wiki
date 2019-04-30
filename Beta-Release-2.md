@@ -3,6 +3,8 @@ Release Coming is online and can be found here: [Commander Wars Beta 2](https://
 Features
 * New CO's Sonja, Napoleon, Roboandy, Epoch, Sophie, Sabaki, Peter, Melanthe, Graves, Minamoto, Zandra, Ozzy, Smitan
 * Very Easy AI -> can build units, attack, caputure, use powers, build co units, use transporters and use some black hole buildings. On top of that it can be modified by changing the aidata in the resource folder -> see [CoW Decision Trees](https://github.com/Robosturm/Commander_Wars/wiki/Self-Learning-Decision-Tree's-for-AI)
+**Note: Playing vs the AI the first time requires some seconds before the game start due to learning the decision tree the first time. Afterwards it's loading the learned tree unless you modifiy the training data.**
+
 * Black Hole Buildings + Volcan
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay6.png)
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay8.png)
