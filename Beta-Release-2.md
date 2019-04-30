@@ -15,7 +15,12 @@ Features
 * Enabling and disabling Mods Ingame and 2 Mods for demonstrating. How to Mod Commander Wars
 * Advance Wars Darc Conflict Damage Mod which changes Cow Damage Table to AW DC table 
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay7.png)
-* Advance Wars 2 Sprite Mod
+* Advance Wars 2 Sprite Mod -> changing back to the sweet nice old AW 2 sprites we all love
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay17.png)
+* A nice option menue for modifying some ingame options -> please tell me options you're missing and i may plan them in into one of the feature releases
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay16.png)
+* And a sweet credits menue for those who did some stuff for the game and for the upcoming one's
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay18.png)
 * Enhanced CO Selection with more Intel about the CO
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay9.png)
 * co dialogues
@@ -23,7 +28,7 @@ Features
 * co power animation
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay11.png)
 * some one told me getting no rewards for playing is boring so here we go and get a victory screen with some game intel
-A those graphs look beautifuk
+A those graphs look beautiful
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay14.png)
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay12.png)
 And if you win you get even more... Okay also if you loose...
