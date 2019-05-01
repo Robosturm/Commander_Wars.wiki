@@ -6,5 +6,5 @@ Coming Soon stay tuned and up to date with the features for this release
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay20.png)
 * What does this CO again? How strong are his units and what the hack does his CO-Power or Superpower do?
 Here comes the answer with the CO-Info Dialog avaible during CO-Selection and Ingame play.
-Note: The data for units is always based on beeing in the CO-Zone of this CO. The Units may be way weaker outside the zone.
+**Note: The data for units is always based on beeing in the CO-Zone of this CO. The Units may be way weaker outside the zone.**
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay21.png)
