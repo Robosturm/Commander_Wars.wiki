@@ -12,6 +12,6 @@ Here comes the answer with the CO-Info Dialog avaible during CO-Selection and In
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay21.png)
 
 # Bugfixes
-* selecting the second co always changed the second co -> only random co was selectable here :(
+* selecting the second co always changed the first co -> only random co was selectable here :(
 * minor or major ai improvements mainly updated the files for decision tree generation to fix some inputs which resulted in the ai building nothing.
 * fixed a bug which lead the ai to don't finish off units with nearly no hp after CO-Powers like Hawke or Sturm.
