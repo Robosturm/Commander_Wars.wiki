@@ -10,6 +10,14 @@ Coming Soon stay tuned and up to date with the features for this release
 Here comes the answer with the CO-Info Dialog avaible during CO-Selection and Ingame play.
 **Note: The data for units is always based on beeing in the CO-Zone of this CO. The Units may be way weaker outside the zone.**
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay21.png)
+* Enabled Unit Modification in the Map editor.
+
+* Added predefined unit AI-behaviour. These behaviours override the normal actions the ai would give those units
+The following options will be avaible
+1. **Normal** the AI has full control over the unit
+2. **Offensive** the unit will move to the nearest target and will attack it.
+3. **Defensive** the unit will only attack if a unit comes in fire range. It will move to the target location and attack the enemy else it will guard it's current position
+4. **Hold** the unit will never move or leave it's position but it will attack units that come in fire range. 
 
 # Bugfixes
 * selecting the second co always changed the first co -> only random co was selectable here :(
