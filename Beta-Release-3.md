@@ -11,15 +11,18 @@ Here comes the answer with the CO-Info Dialog avaible during CO-Selection and In
 **Note: The data for units is always based on beeing in the CO-Zone of this CO. The Units may be way weaker outside the zone.**
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay21.png)
 * Enabled Unit Modification in the Map editor.
-
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay23.png)
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay24.png)
 * Added predefined unit AI-behaviour. These behaviours override the normal actions the ai would give those units
 The following options will be avaible
 1. **Normal** the AI has full control over the unit
 2. **Offensive** the unit will move to the nearest target and will attack it.
 3. **Defensive** the unit will only attack if a unit comes in fire range. It will move to the target location and attack the enemy else it will guard it's current position
 4. **Hold** the unit will never move or leave it's position but it will attack units that come in fire range. 
-
+* Added Animation Options to Optionmenue -> implemented an animation speed as well you can go up to 100 times faster animations which basically equals animations off.
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay22.png)
 # Bugfixes
 * selecting the second co always changed the first co -> only random co was selectable here :(
 * minor or major ai improvements mainly updated the files for decision tree generation to fix some inputs which resulted in the ai building nothing.
+* fixed an ai bug with conrad not attacking units. Due to virtual damage calculation leeading to negative damage with his excact damage passive.
 * fixed a bug which lead the ai to don't finish off units with nearly no hp after CO-Powers like Hawke or Sturm.
