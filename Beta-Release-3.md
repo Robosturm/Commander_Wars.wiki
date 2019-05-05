@@ -1,10 +1,11 @@
 Coming Soon stay tuned and up to date with the features for this release
 
 # **Features**
-* CO-Zone incoming here are the new CO's for Beta Release 3: Caulder(DM), Tabitha(DM), Penny(DM), Will(AC), Lin(AC), Brenner(AC), Isabella(AC), Greyfield(TI), Waylon(TI), 
+* CO-Zone incoming here are the new CO's for Beta Release 3 mostly all Advance Wars Darc Conflict CO's: Caulder(DM), Tabitha(DM), Penny(DM), Will(AC), Lin(AC), Brenner(AC), Isabella(AC), Greyfield(TI), Waylon(TI), Tasha(BD), Gage(BD), Forsythe(BD)
 * **Sidenote** the Advance Wars DC CO's have been slightly changed mainly getting a COP and a SCOP check them out.
 * Penny got a nice SCOP giving her a couple of buffs depending on the new weather.
 * Caulder got a COP and SCOP and his units get an offensive debuff outside his CO-Range.
+* Forsythe got a COP and SCOP
 * You don't like to have a unit in the game or want to create a challenge by disabling strong units or you want to to forbid the ai to build certain units to improve how it plays a map. You can do that with the build list feature.
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay19.png)
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay20.png)
