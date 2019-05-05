@@ -24,8 +24,11 @@ The following options will be avaible
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay23.png)
 * Added Animation Options to Optionmenue -> implemented an animation speed as well you can go up to 100 times faster animations which basically equals animations off.
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay22.png)
+* ai now supports oozium movements
+* air craft carriers can now produce waterplanes
 # Bugfixes
 * selecting the second co always changed the first co -> only random co was selectable here :(
 * minor or major ai improvements mainly updated the files for decision tree generation to fix some inputs which resulted in the ai building nothing.
 * fixed an ai bug with conrad not attacking units. Due to virtual damage calculation leeading to negative damage with his excact damage passive.
 * fixed a bug which lead the ai to don't finish off units with nearly no hp after CO-Powers like Hawke or Sturm.
+* fixed a bug which calculated the defense of a unit based on the attacker position instead of the defender position for co-unit buffs.
