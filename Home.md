@@ -20,7 +20,6 @@ However the engine is designed to add mods to change the gameplay to an advance 
 10. Weather
 11. Fog of War
 12. an Advance Wars 2 Style Sprite Mod and a Advance Wars DC Damage Mod.
-13. Playing Human vs AI -> Released with Beta 2
 
 ## **Modding**
 Commander Wars adds a huge part of modding support by using Qt's JavaScript Engine Qml.
