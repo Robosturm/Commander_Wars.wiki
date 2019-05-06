@@ -28,6 +28,8 @@ The following options will be avaible
 * air craft carriers can now produce waterplanes
 * you can now modify players in the editor. The option can be found under editor commands
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay25.png)
+* added Author and Description Field to the map editor and the map selection menu
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay26.png)
 
 # Bugfixes
 * selecting the second co always changed the first co -> only random co was selectable here :(
