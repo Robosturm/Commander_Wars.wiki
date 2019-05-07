@@ -32,7 +32,7 @@ The following options will be avaible
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay26.png)
 * We also got some news from the modding front. The new beta release will ship with a Advance Wars Dual Strike unit mod. This mod changes unit costs, movements, fuel, ammo, damage etc. to Advance Wars Dual Strike.
 * Added Advance Wars 1, Advance Wars 2 campaign maps (without scripts) and Wor Room Maps to the build.
-* # Map Import Support
+# Map Import Support
 * i didn't test all import functionalaty so please report any bugs you may find with the import-functions.
 * added import support for *.aws maps created with AWSMapEditor by Joao Pedro S. Francese. The Tool can be downloaded here [AWS-Map Editor](https://advance-wars-series-map-editor.software.informer.com/1.0/)
 * added import for *.aw4-maps created with the Advance Wars DC\DorR map editor created by St Johnston (according to my old CoW-Code). I couldn't find a link to the tool, but if you still have the editor or some files you can import the maps to Commander Wars.
