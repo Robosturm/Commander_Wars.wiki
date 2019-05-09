@@ -37,7 +37,8 @@ The following options will be avaible
 * added import support for *.aws maps created with AWSMapEditor by Joao Pedro S. Francese. The Tool can be downloaded here [AWS-Map Editor](https://advance-wars-series-map-editor.software.informer.com/1.0/)
 * added import for *.aw4-maps created with the Advance Wars DC\DorR map editor created by St Johnston (according to my old CoW-Code). I couldn't find a link to the tool, but if you still have the editor or some files you can import the maps to Commander Wars.
 * For old Commander Wars Maps you can export them to the .txt Format and Import them in this Commander Wars Version.
-* Key support added. You can now play Commander Wars using your keyboard. Check out the ini-file for more details.
+* Key support added. You can now play Commander Wars using your keyboard. Check out the ini-file for more details or the option menu to change them with out knowing those god damn sdl key codes. **Note** Not all Keys are supported cause i'm to lazy to write a translation for all keys in the settingskey object.
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay27.png)
 
 # Bugfixes
 * selecting the second co always changed the first co -> only random co was selectable here :(
