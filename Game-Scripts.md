@@ -4,6 +4,7 @@ If you need a function for a script. You may kindly ask me and i add it to the d
 
 # What are Game Scripts?
 Game Scripts are the method of adding additional effects to a game. Like dialogues, spawning units or adding additionl victory conditions or some fency animations and a lot more stuff.
+In the editor it's recommended to have the selected script path to be relative to the Commander Wars executable.
 
 **A template for game scripts can be found in the template folder of a release**
 
