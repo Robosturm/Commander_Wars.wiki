@@ -39,6 +39,8 @@ The following options will be avaible
 * For old Commander Wars Maps you can export them to the .txt Format and Import them in this Commander Wars Version.
 * Key support added. You can now play Commander Wars using your keyboard. Check out the ini-file for more details or the option menu to change them with out knowing those god damn sdl key codes. **Note** Not all Keys are supported cause i'm to lazy to write a translation for all keys in the settingskey object.
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay27.png)
+* added Gamescripts to the engine take a look at the [Game Script Documentation](https://github.com/Robosturm/Commander_Wars/wiki/Game-Scripts)
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay28.png)
 
 # Bugfixes
 * selecting the second co always changed the first co -> only random co was selectable here :(
