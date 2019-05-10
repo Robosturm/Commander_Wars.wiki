@@ -1,5 +1,7 @@
 Avaiable since Beta-Release 3
 
+If you need a function for a script. You may kindly ask me and i add it to the documentation if it exists. :)
+
 # What are Game Scripts?
 Game Scripts are the method of adding additional effects to a game. Like dialogues, spawning units or adding additionl victory conditions or some fency animations and a lot more stuff.
 
@@ -56,6 +58,9 @@ You could change the GameRules at any time but it's recommended to do it in the 
         // here we decide how you can win the game
         map.getGameRules().addVictoryRule("VICTORYRULE_NOUNITS"); // win by destroying all units
         map.getGameRules().addVictoryRule("VICTORYRULE_NOHQ"); // win by capturing all hq's of a player
+        // since not all units have the same fuel, ammo etc on each mod. It may be useful to refuel them.
+        // you can do that for all units with this command.
+        map.refillAll();
     };
 
 Checking for a certain turn:
@@ -75,6 +80,16 @@ Most times you wanna create some dialogs. This is how you can queue and create D
                         qsTr(" I don't want excuses! I want victory!"),
                         "co_random", GameEnums.COMood_Normal, PLAYER.getDefaultColor(4));
     dialog1.queueAnimation(dialog2);
+
+Spawning units is another important thing you may come across several times. This can be done by the following function. The return value is the spawned unit which you may modify further.
+
+    // spawns a unit
+    // at x, y coordinates starting at 0, 0
+    // unit type, id of the unit checkout the unit scripts to get the id's
+    // player get a player from the map
+    // check range the unit will be spawned on an empty field that can be crossed by the unit.
+    // This range is the test range where the game tries to spawn the unit. From 0 to anything
+    var unit = map.spawnUnit(4, 4, "INFANTRY", map.getPlayer(0), 5);
 
 # Debbuging and testing
 You can press **F1** to take a look at the ingame console. It will show you any failures that occured during the execution of your script including line at which an error occured. 
