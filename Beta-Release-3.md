@@ -52,3 +52,4 @@ The following options will be avaible
 * fixed a bug which calculated the defense of a unit based on the attacker position instead of the defender position for co-unit buffs.
 * fixed a bug which only allowed you to select income modifiers of natural numbers instead of floating one's. Whoops.
 * fixed a bug for co-units which did treat the co-unit to be outside the co-zone when moving and attacking with the co unit
+* fixed ai priority system for finding targets that aren't reachable this turn.
