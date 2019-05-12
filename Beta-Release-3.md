@@ -42,6 +42,7 @@ The following options will be avaible
 * added Gamescripts to the engine take a look at the [Game Script Documentation](https://github.com/Robosturm/Commander_Wars/wiki/Game-Scripts)
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay28.png)
 * added victory rule capture race. The first player capturing the given number of buildings wins. ;)
+* added auto end turn option to the game. Disabled by default. Enable it in the option menu.
 
 # Bugfixes
 * selecting the second co always changed the first co -> only random co was selectable here :(
