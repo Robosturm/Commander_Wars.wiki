@@ -19,13 +19,16 @@ However the engine is designed to add mods to change the gameplay to an advance 
 9. All Advance Wars CO's and some Commander Wars or Custom Wars CO's
 10. Weather
 11. Fog of War
-12. an Advance Wars 2 Style Sprite Mod and a Advance Wars DC Damage Mod.
+12. an Advance Wars 2 Style Sprite Mod and a Advance Wars DC Damage Mod and an Advanse Wars DS Unit. Mod (since Beta 3)
+13) Key and Mouse Support (since Beta 3)
+14) GameScrpits for Maps allowing you to add special events and dialogs to the game (since Beta 3)
 
 ## **Modding**
 Commander Wars adds a huge part of modding support by using Qt's JavaScript Engine Qml.
 1. adding changing Units\Terrains\Buildings\CO's
 2. adding and changing new Actions
 3. addding new Victory Rules or Weathers
+4. an a lot more is possible
 
 ## **Development**
 1. Commander Wars is developped with Qt 5.12.3 (download from Qt-Homepage required) and oxygine framework(part of the repository)
