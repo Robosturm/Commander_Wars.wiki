@@ -9,3 +9,4 @@ Support is needed for
 - Sounds and Music -> currrently there's not a lot of different music in the game. Though the engine would support it.
 - Translation -> The game supports translations for nearly everything by using Qt's Translation engine.
 - Update the wiki page or create a homepage for Commander Wars. 
+- Sending me cool maps that i can add to the release
