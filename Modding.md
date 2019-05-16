@@ -17,6 +17,10 @@ Another important concept is that all objects are owned by the C++-Engine by def
 Also the C++-Engine uses all javascripts as callback functions with the actual C++-Object as a pointer.
 Take a look at the general-script folder to get the list of callbacks used by the engine.
 
+# Base Classes for Units, Terrain, etc.
+The resource folder resource/general holds the base javascript classes for each class type you can add.
+You need to derive from them in order to get a well function new unit, co etc. Afterwards you can overwrite the functions you need for your new unit, co etc. All other functions will have  a default behaviour. The best way to learn how to create a new unit, co or ingame action is to check out the existing ones.
+
 # Global Objects
 This is a list of global objects that are additionally provided by the game in addition to Qml-Objects and Javascript-Objects like Math or Qt.
 * map -> the current map object
