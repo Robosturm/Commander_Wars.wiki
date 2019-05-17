@@ -23,6 +23,10 @@ However the engine is designed to add mods to change the gameplay to an advance 
 13) Key and Mouse Support (since Beta 3)
 14) GameScrpits for Maps allowing you to add special events and dialogs to the game (since Beta 3)
 
+# Bug Reports and Feature Requests
+Please use the issue tracker for reporting any bugs and features.
+The [Issue Tracker](https://github.com/Robosturm/Commander_Wars/issues) is here.
+
 ## **Modding**
 Commander Wars adds a huge part of modding support by using Qt's JavaScript Engine Qml.
 1. adding changing Units\Terrains\Buildings\CO's
