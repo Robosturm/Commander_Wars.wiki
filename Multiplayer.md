@@ -11,6 +11,8 @@ This is how to setup a Multiplayer Game without a Gameserver, which is mostlikel
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay30.png)
 4. Select who plays which player and which CO etc. Some actions are only allowed by the Client or Host. The Functions are disabled on the given side to avoid any confusion.
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay31.png)
+and a screen with Chat...
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay32.png)
 5. A client who doesnt own a human player will be automatically disconnected from the game in the player selection screen.
 6. All Clients need to select that they're ready to start the game.
 7. The server starts the game and a countdown starting from 5 seconds shown in the chat window starts.
