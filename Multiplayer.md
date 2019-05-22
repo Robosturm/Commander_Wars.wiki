@@ -12,4 +12,11 @@ This is how to setup a Multiplayer Game without a Gameserver, which is mostlikel
 4. Select who plays which player and which CO etc. Some actions are only allowed by the Client or Host. The Functions are disabled on the given side to avoid any confusion.
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay31.png)
 5. A client who doesnt own a human player will be automatically disconnected from the game in the player selection screen.
-6. Todo
+6. All Clients need to select that they're ready to start the game.
+7. The server starts the game and a countdown starting from 5 seconds shown in the chat window starts.
+8. The game starts and waits for all players to be ready. The first player or Ai can start playing the game once all players are in the game. 
+9. TODO show a popup for waiting for all players
+10. A forced disconnection on a client or servers closes the game immediatly for now. -> TODO add proper shuting down with save dialog.
+
+# Loading and Saving during a Multiplayer game
+TODO
