@@ -3,6 +3,10 @@ This page deals with the current multiplayer support, which is currently under d
 This feature is not released nor has it a planned release date. 
 I hope the initial version is ready for Beta-Release 3
 
+# General Multiplayer behviour
+The game automatically checks if a client has the same game version and mods loaded. If one or both are different the game automatically disconnects from the server game.
+If a client doesn't have a map the game tries to send the map to the client. This only works if the client doesn't have a map or map script with the same name in the given folder of the server else the client is disconnected from the server.
+
 # LAN/VLAN-Multiplayer
 This is how to setup a Multiplayer Game without a Gameserver, which is mostlikely a LAN or virtual LAN Game.
 1. Go to the Multiplayer\Lobbymenu by clicking on the Multiplayer Button.
@@ -17,8 +21,9 @@ and a screen with Chat...
 6. All Clients need to select that they're ready to start the game.
 7. The server starts the game and a countdown starting from 5 seconds shown in the chat window starts.
 8. The game starts and waits for all players to be ready. The first player or Ai can start playing the game once all players are in the game. 
-9. TODO show a popup for waiting for all players
-10. A forced disconnection on a client or servers closes the game immediatly for now. -> TODO add proper shuting down with save dialog.
+9. A waiting for player popup will be shown while not all clients are ready
+10. A forced disconnection on a client or servers closes the game immediatly for now. 
+-> TODO add proper shuting down with save dialog.
 
 # Loading and Saving during a Multiplayer game
 TODO
