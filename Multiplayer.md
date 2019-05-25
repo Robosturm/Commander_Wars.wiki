@@ -1,11 +1,12 @@
 # Disclaimer
 This page deals with the current multiplayer support, which is currently under development.
-This feature is not released nor has it a planned release date. 
-I hope the initial version is ready for Beta-Release 3
+This feature will be released with Beta Release 3.
+A game server will not make it into the game till Beta Release 4.
 
 # General Multiplayer behviour
 The game automatically checks if a client has the same game version and mods loaded. If one or both are different the game automatically disconnects from the server game.
 If a client doesn't have a map the game tries to send the map to the client. This only works if the client doesn't have a map or map script with the same name in the given folder of the server else the client is disconnected from the server.
+Quicksaving and Quickloading as well as Console commands are disabled during a multiplayer game.
 
 # LAN/VLAN-Multiplayer
 This is how to setup a Multiplayer Game without a Gameserver, which is mostlikely a LAN or virtual LAN Game.
