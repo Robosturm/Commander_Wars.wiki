@@ -26,6 +26,7 @@ The following options will be avaible
 * Added Animation Options to Optionmenue -> implemented an animation speed as well you can go up to 100 times faster animations which basically equals animations off.
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay22.png)
 * ai now supports oozium movements
+* ai now supports black bomb movements
 * air craft carriers can now produce waterplanes
 * you can now modify players in the editor. The option can be found under editor commands
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay25.png)
