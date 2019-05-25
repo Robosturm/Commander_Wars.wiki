@@ -20,8 +20,13 @@ However the engine is designed to add mods to change the gameplay to an advance 
 10. Weather
 11. Fog of War
 12. an Advance Wars 2 Style Sprite Mod and a Advance Wars DC Damage Mod and an Advanse Wars DS Unit. Mod (since Beta 3)
-13) Key and Mouse Support (since Beta 3)
-14) GameScrpits for Maps allowing you to add special events and dialogs to the game (since Beta 3)
+13. Key and Mouse Support (since Beta 3)
+14. GameScrpits for Maps allowing you to add special events and dialogs to the game (since Beta 3)
+15. Multiplayer-Support (since Beta 3)
+16. Several Map-Importes to import maps from other Advance-Editors or old CoW-Engine (since Beta 3)
+17. Changing Victory-Conditions and other game play rules
+18. Loading and Saving Games
+19. Various ingame animations for more fun. + since Beta 3 options to speed them up or change them
 
 # Bug Reports and Feature Requests
 Please use the issue tracker for reporting any bugs and features.
