@@ -26,4 +26,10 @@ and a screen with Chat...
 -> TODO add proper shuting down with save dialog.
 
 # Loading and Saving during a Multiplayer game
-TODO
+You can save a game at any time during playing a multiplayer game, similar to a client game.
+Note: A game is only stored at the client or host who wants to save the game.
+* Loading a save game go to the multiplayer menu.
+* Select host a game
+* Select the Load Savegame Button and selecet the savegame-file you want to play
+* All players can now join the game just as normal. The only difference is that you can only change who plays as which player but nothing else. 
+* Start the game and have fun. 👍 
