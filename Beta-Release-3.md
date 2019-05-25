@@ -33,11 +33,6 @@ The following options will be avaible
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay26.png)
 * We also got some news from the modding front. The new beta release will ship with a Advance Wars Dual Strike unit mod. This mod changes unit costs, movements, fuel, ammo, damage etc. to Advance Wars Dual Strike.
 * Added Advance Wars 1, Advance Wars 2 campaign maps (without scripts) and Wor Room Maps to the build.
-# Map Import Support
-* i didn't test all import functionalaty so please report any bugs you may find with the import-functions.
-* added import support for *.aws maps created with AWSMapEditor by Joao Pedro S. Francese. The Tool can be downloaded here [AWS-Map Editor](https://advance-wars-series-map-editor.software.informer.com/1.0/)
-* added import for *.aw4-maps created with the Advance Wars DC\DorR map editor created by St Johnston (according to my old CoW-Code). I couldn't find a link to the tool, but if you still have the editor or some files you can import the maps to Commander Wars.
-* For old Commander Wars Maps you can export them to the .txt Format and Import them in this Commander Wars Version.
 * Key support added. You can now play Commander Wars using your keyboard. Check out the ini-file for more details or the option menu to change them with out knowing those god damn sdl key codes. **Note** Not all Keys are supported cause i'm to lazy to write a translation for all keys in the settingskey object.
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay27.png)
 * added Gamescripts to the engine take a look at the [Game Script Documentation](https://github.com/Robosturm/Commander_Wars/wiki/Game-Scripts)
@@ -48,6 +43,18 @@ The following options will be avaible
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay29.png)
 * added save and exit button to the top of the game menu allowing you to save or leave the game at any time :)
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay33.png)
+* You want to play Commander Wars but don't want to create a Map? Worry no more Commander Wars adds a random map generator check it out and play awesome random maps
+Select the generation options. Note same settings with the same seed will always generate the same random map. ;)
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay34.png)
+An example:
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay35.png)
+
+
+# Map Import Support
+* i didn't test all import functionalaty so please report any bugs you may find with the import-functions.
+* added import support for *.aws maps created with AWSMapEditor by Joao Pedro S. Francese. The Tool can be downloaded here [AWS-Map Editor](https://advance-wars-series-map-editor.software.informer.com/1.0/)
+* added import for *.aw4-maps created with the Advance Wars DC\DorR map editor created by St Johnston (according to my old CoW-Code). I couldn't find a link to the tool, but if you still have the editor or some files you can import the maps to Commander Wars.
+* For old Commander Wars Maps you can export them to the .txt Format and Import them in this Commander Wars Version.
 
 # Bugfixes
 * selecting the second co always changed the first co -> only random co was selectable here :(
