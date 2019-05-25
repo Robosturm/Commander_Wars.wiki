@@ -38,7 +38,9 @@ Commander Wars adds a huge part of modding support by using Qt's JavaScript Engi
 2. adding and changing new Actions
 3. addding new Victory Rules or Weathers
 4. an a lot more is possible
+See [Modding](https://github.com/Robosturm/Commander_Wars/wiki/Modding) and [Game Scripts](https://github.com/Robosturm/Commander_Wars/wiki/Game-Scripts)  for Inspirations
 
 ## **Development**
-1. Commander Wars is developped with Qt 5.12.3 (download from Qt-Homepage required) and oxygine framework(part of the repository)
+Commander Wars is developped with Qt 5.12.3 (download from Qt-Homepage required) and oxygine framework(part of the repository)
+See [Build-Infrastructure ](https://github.com/Robosturm/Commander_Wars/wiki/Build-Infrastructure) for more details
 
