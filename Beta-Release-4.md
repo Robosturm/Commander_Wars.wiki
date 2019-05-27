@@ -3,6 +3,8 @@ Planned for end of june.
 
 # Features
 * Advance Wars DS CO-Mod. Please report any wrong values for offensive or deffensive for the aw ds co's. 👍 
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay36.png)
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay37.png)
 * upgraded the modding system so you can reuse code of the original game without copying it. Should have been done earlier :(
 
 # Bug Fixes
