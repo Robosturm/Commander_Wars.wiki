@@ -6,6 +6,10 @@ Planned for end of june.
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay36.png)
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay37.png)
 * upgraded the modding system so you can reuse code of the original game without copying it. Should have been done earlier :(
+* added screen support down to 800 / 600 with some downsides on perfect useability.
+* added scrolling buttons/area to the map editor for terrain/ building / unit selection which exceed the sidebar area.
 
 # Bug Fixes
 * fixed a bug with the co information screen during a game when a player had no co's -> crashes the game cause of a nullptr
+* fixed a bug for smaller screens than 1152 / 768 which crush the optionmenu
+
