@@ -15,4 +15,5 @@ Planned for end of june.
 * fixed a bug with the co information screen during a game when a player had no co's -> crashes the game cause of a nullptr
 * fixed a bug for smaller screens than 1152 / 768 which crush the optionmenu
 * piperunners were not attackable. Added damage tables to all mods and the core game. Whooops
+* fixed movement costs for temporary buildings from infinite to 1 xD
 
