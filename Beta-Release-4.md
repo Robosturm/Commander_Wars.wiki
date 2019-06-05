@@ -8,8 +8,10 @@ Planned for end of june.
 * upgraded the modding system so you can reuse code of the original game without copying it. Should have been done earlier :(
 * added screen support down to 800 / 600 with some downsides on perfect useability.
 * added scrolling buttons/area to the map editor for terrain/ building / unit selection which exceed the sidebar area.
+* added building of temporary harbours and airports with apc's
 
 # Bug Fixes
 * fixed a bug with the co information screen during a game when a player had no co's -> crashes the game cause of a nullptr
 * fixed a bug for smaller screens than 1152 / 768 which crush the optionmenu
+* piperunners were not attackable. Added damage tables to all mods and the core game. Whooops
 
