@@ -2,6 +2,7 @@ Stay up to date with the features coming with the next release.
 Planned for end of june.
 
 # Features
+* adding a normal ai to the game. The normal ai is consistenly beating the very easy ai on semi even maps. So have fun with a stronger challenge. Most time of this release have been spent here.
 * Advance Wars DS CO-Mod. Please report any wrong values for offensive or deffensive for the aw ds co's. 👍 
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay36.png)
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay37.png)
