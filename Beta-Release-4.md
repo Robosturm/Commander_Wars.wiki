@@ -2,6 +2,8 @@ Stay up to date with the features coming with the next release.
 Planned for end of june.
 
 # Features
+* CO Alexis. Her buildings can repair units around them. Her COP gives her buildings another healing boost and increases firepower. Her Scop additionally deals damage around buildings and heals her and gives firepower.
+* CO Rattigan. He gets offensive bonus against multiple units. His COP gets movement points and increases his attack bonus against multiple units. His SCOP deals 1Hp damage and furt+her more increases his day to day.
 * adding a normal ai to the game. The normal ai is consistenly beating the very easy ai on semi even maps. So have fun with a stronger challenge. Most time of this release have been spent here.
 * Advance Wars DS CO-Mod. Please report any wrong values for offensive or deffensive for the aw ds co's. 👍 
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay36.png)
