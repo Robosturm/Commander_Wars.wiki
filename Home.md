@@ -13,13 +13,13 @@ Checkout the Wiki-Pages for each release for screenshots and features of the gam
 ## **Features**
 1. creating CO Units
 2. Playing as Human vs Human on one PC
-3. Play as Human vs AI on one PC (since Beta-Release 2)
+3. Play as Human vs AI on one PC (since Beta-Release 2) and a normal ai (since beta-release 4)
 3. Most Advance Wars Actions are implemented
 4. Advance Wars Terrains are implemented
 5. Changing the rules on how to play Commander Wars
 6. Building Units and using Buildings
 7. Map Editor 
-8. a couple of Maps are added
+8. multiple Maps are added. Most Advance Wars Maps and a couple from different sources
 9. All Advance Wars CO's and some Commander Wars or Custom Wars CO's
 10. Weather
 11. Fog of War
