@@ -13,6 +13,8 @@ Planned for end of june.
 * added screen support down to 800 / 600 with some downsides on perfect useability.
 * added scrolling buttons/area to the map editor for terrain/ building / unit selection which exceed the sidebar area.
 * added building of temporary harbours and airports with apc's
+* removed transporting of motorbikes from t-helis and apc's.
+* reworked global effects of co's removed buffs from all co's which don't have a negativ effect like max. Buffs are still active inside the co-zone.
 
 # Bug Fixes
 * fixed a bug with the co information screen during a game when a player had no co's -> crashes the game cause of a nullptr
@@ -20,3 +22,4 @@ Planned for end of june.
 * piperunners were not attackable. Added damage tables to all mods and the core game. Whooops
 * fixed movement costs for temporary buildings from infinite to 1 xD
 * fixed a bug in the path finding system for units leaving to less movement than actually possible.
+* fixed cannon boats not able to load infantries like in advance wars darc conflict
