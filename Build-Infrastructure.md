@@ -9,5 +9,5 @@
 
 # Commander Wars for other OS
 Commander Wars should be buildable for Mac OS, Android and Linux, since Qt, Oxygine and SDL2 support those operating systems. The only thing you need to do modify the CmakeLists-File for those operating systems. 
-Since i don't own a PC with those operating systems i won't do anything work for this.
-However feel free to send me the changes required in the cmake-files.
+Since i don't own a PC with those operating systems i won't do anything for this.
+However feel free to send me the changes required in the cmake-files. So others can build Commander Wars for other Operating Systems.
