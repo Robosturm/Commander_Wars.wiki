@@ -31,6 +31,7 @@ Checkout the Wiki-Pages for each release for screenshots and features of the gam
 17. Changing Victory-Conditions and other game play rules
 18. Loading and Saving Games
 19. Various ingame animations for more fun. + since Beta 3 options to speed them up or change them
+20. Advance Wars DS CO-Mod since Beta-Release 4
 
 # Bug Reports and Feature Requests
 Please use the issue tracker for reporting any bugs and features.
