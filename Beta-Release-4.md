@@ -15,6 +15,7 @@ Planned for end of june.
 * added building of temporary harbours and airports with apc's
 * removed transporting of motorbikes from t-helis and apc's.
 * reworked global effects of co's removed buffs from all co's which don't have a negativ effect like max. Buffs are still active inside the co-zone.
+* added an Advance Wars By Web Map Importer. Export a Map from Advance Wars by Wep into a text file as described there. Than open the map with the import aw by web button in Commander Wars. Note since Commander Wars follows the more strict rules of the original Advance Wars Game for placing terrains like reafs or pipeline welds some maps may differ from the orginal version on advance wars by wep page since those terrains will be replaced with plains or a sea tile. -> Save the map and have fun playing Commander Wars with your most loved Advance Wars By Web Maps.
 
 # Bug Fixes
 * fixed a bug with the co information screen during a game when a player had no co's -> crashes the game cause of a nullptr
