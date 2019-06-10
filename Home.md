@@ -3,6 +3,8 @@
 Commander Wars is an Advance Wars Clone using a different damage chart and modified co system.
 However the engine is designed to add mods to change the gameplay to an advance wars battle system.:)
 
+Take a view on the game on [Youtube](https://www.youtube.com/user/Robosturm).
+
 ## **Release Site**
 [Commander Wars Releases](https://github.com/Robosturm/Commander_Wars/releases)
 
