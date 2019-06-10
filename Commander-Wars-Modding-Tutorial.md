@@ -2,6 +2,8 @@ This tutorial tries to help you on how to mod Commander Wars.
 I always recommend to take a look at the existing mods or CO's, Units etc.
 Since all work the same way indpendent if they're in a mod or in the actual game.
 
+For debugging and testing take a look [here](https://github.com/Robosturm/Commander_Wars/wiki/Debugging-and-Testing-mods-or-game-scripts)
+
 # Starting
 1. Go to the mods-folder which is somewhere around the Commander_Wars.exe
 2. Create a new folder with any name you like
