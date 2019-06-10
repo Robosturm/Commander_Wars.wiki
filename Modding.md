@@ -3,6 +3,8 @@ Commander Wars is especially designed to be modable.
 The reason beeing is that Advance Wars Games differed a lot in themself 
 and a lot of people like to add their own CO Unit or building to the game.
 
+For debugging and testing take a look [here](https://github.com/Robosturm/Commander_Wars/wiki/Debugging-and-Testing-mods-or-game-scripts)
+
 # Modding Concept
 Commander Wars uses Qt's Qml-Engine to extend and provide unit, co, terrain, building etc. data to the core C++-Engine.
 Making it easy to add new functionality to the game by providing a javascript.
