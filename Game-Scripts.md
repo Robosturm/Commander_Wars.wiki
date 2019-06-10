@@ -2,6 +2,8 @@ Avaiable since Beta-Release 3
 
 If you need a function for a script. You may kindly ask me and i add it to the documentation if it exists. :)
 
+For debugging and testing take a look [here](https://github.com/Robosturm/Commander_Wars/wiki/Debugging-and-Testing-mods-or-game-scripts)
+
 # What are Game Scripts?
 Game Scripts are the method of adding additional effects to a game. Like dialogues, spawning units or adding additionl victory conditions or some fency animations and a lot more stuff.
 In the editor it's recommended to have the selected script path to be relative to the Commander Wars executable.
