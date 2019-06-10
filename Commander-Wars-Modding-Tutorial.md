@@ -1,5 +1,7 @@
 This tutorial tries to help you on how to mod Commander Wars.
 I always recommend to take a look at the existing mods or CO's, Units etc.
+Since all work the same way indpendent if they're in a mod or in the actual game.
+
 # Starting
 1. Go to the mods-folder which is somewhere around the Commander_Wars.exe
 2. Create a new folder with any name you like
@@ -38,6 +40,8 @@ Note that the last line the name CO_TEST needs to be the javascript file name in
 >     Constructor.prototype = CO;
 >     var CO_TEST = new Constructor();
 6. Now we have an empty CO who's playable but does exactly nothing.
+7. It's important to have the given lines of code in your co since it needs to be derived from the base co-script to avoid unneeded error callbacks which will slow down the game. Though they won't crash it.
+
 ## Adding CO functionality
 1. open the resources\scripts\general\co.js
 2. This file contains all callbacks from the game to add funcionality to your co.
