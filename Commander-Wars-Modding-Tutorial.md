@@ -4,6 +4,8 @@ Since all work the same way indpendent if they're in a mod or in the actual game
 
 For debugging and testing take a look [here](https://github.com/Robosturm/Commander_Wars/wiki/Debugging-and-Testing-mods-or-game-scripts)
 
+For Variable Support take a look [here](https://github.com/Robosturm/Commander_Wars/wiki/Using-Script-Variables)
+
 # Starting
 1. Go to the mods-folder which is somewhere around the Commander_Wars.exe
 2. Create a new folder with any name you like
