@@ -1,7 +1,5 @@
 # Disclaimer
-This page deals with the current multiplayer support, which is currently under development.
-This feature will be released with Beta Release 3.
-A game server will not make it into the game till Beta Release 4.
+A game server will not make it into the game till Beta Release 4 or even later.
 
 # General Multiplayer behviour
 The game automatically checks if a client has the same game version and mods loaded. If one or both are different the game automatically disconnects from the server game.
@@ -24,7 +22,6 @@ and a screen with Chat...
 8. The game starts and waits for all players to be ready. The first player or Ai can start playing the game once all players are in the game. 
 9. A waiting for player popup will be shown while not all clients are ready
 10. A forced disconnection on a client or servers closes the game immediatly for now. 
--> TODO add proper shuting down with save dialog.
 
 # Loading and Saving during a Multiplayer game
 You can save a game at any time during playing a multiplayer game, similar to a client game.
