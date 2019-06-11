@@ -5,7 +5,7 @@ However the engine is designed to add mods to change the gameplay to an advance 
 
 Take a view on the game on [Youtube](https://www.youtube.com/user/Robosturm).
 
-For discussion please take a look at the [Wars World News Forum}(https://forums.warsworldnews.com/viewtopic.php?f=37&t=14178) and i hope xenexis won't kill me for that. :D
+For discussion please take a look at the [Wars World News Forum](https://forums.warsworldnews.com/viewtopic.php?f=37&t=14178) and i hope xenexis won't kill me for that. :D
 
 
 ## **Release Site**
