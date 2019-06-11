@@ -1,4 +1,5 @@
-Note this page is under developement and represents the current state it's not finished!!!
+Note this page is under developement and represents the current state it's not finished and isn't released before Beta 4!!!
+
 Note during the next map selection of a campaign no dialogs are possible. Please create your dialogs during a map is played. See [Game Scripts](https://github.com/Robosturm/Commander_Wars/wiki/Game-Scripts)
 # Creating a Campaign
 * Create a javascript file inside the maps-folder
