@@ -2,7 +2,8 @@ Note this page is under developement and represents the current state it's not f
 
 Note during the next map selection of a campaign no dialogs are possible. Please create your dialogs during a map is played. See [Game Scripts](https://github.com/Robosturm/Commander_Wars/wiki/Game-Scripts)
 # Creating a Campaign
-* Create a javascript file inside the maps-folder
+* create a folder ending with **".camp"** for example **"tutorial.camp"**. All maps inside this folder are not shown in the map selection view. So you should but your campaign maps inside the folder. ;)
+* Create a javascript file inside the maps-folder, but not in the campaign-folder you created before
 * Rename the file after finishing or now to a cmp-file. The file ending .cmp is required for the game to detect the file as campaign script.
 * add the following lines of code to the script
 * as usual for function callbacks take a look at the resources/scripts/general/BaseCampaign.js file
@@ -38,3 +39,18 @@ Depending on this information you can return a set of co's from which the player
 >     {
 >         return ["CO_ANDY", "CO_MAX", "CO_SAMI"];
 >     };
+* Store the campaign progress after a map is finished. A finished map is confirmed by the game by calling the following callback
+>     mapFinished : function(campaign, map, result)
+>     {
+>         // called when a map has been finished
+>         // campaign = campaign object
+>         // map = finished map object
+>         // result = true -> won, false -> lost
+>         // it's up to the campaign developer how to handle the map result
+>     },
+* Return true from the following function when the player reached the end of the campaign.
+>     getCampaignFinished : function(campaign)
+>     {
+>         // should return true when the campaign is at it's end
+>         return false;
+>     },
