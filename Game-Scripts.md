@@ -95,3 +95,7 @@ Spawning units is another important thing you may come across several times. Thi
     // check range the unit will be spawned on an empty field that can be crossed by the unit.
     // This range is the test range where the game tries to spawn the unit. From 0 to anything
     var unit = map.spawnUnit(4, 4, "INFANTRY", map.getPlayer(0), 5);
+
+Accessing the campaign object if the script is used during a campaign and you want to store some data for the whole campaign. For example if Neotanks are unlocked or something like that.
+Returns the campaign object see game/campaign.h -> public slots: for callbacks you may use mostlikely you need the game variables
+>     map.getCampaign();
