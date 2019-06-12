@@ -1,6 +1,9 @@
 Note this page is under developement and represents the current state it's not finished and isn't released before Beta 4!!!
 
 Note during the next map selection of a campaign no dialogs are possible. Please create your dialogs during a map is played. See [Game Scripts](https://github.com/Robosturm/Commander_Wars/wiki/Game-Scripts)
+
+For Variable Support take a look [here](https://github.com/Robosturm/Commander_Wars/wiki/Using-Script-Variables)
+
 # Creating a Campaign
 * create a folder ending with **".camp"** for example **"tutorial.camp"**. All maps inside this folder are not shown in the map selection view. So you should but your campaign maps inside the folder. ;)
 * Create a javascript file inside the maps-folder, but not in the campaign-folder you created before
