@@ -7,7 +7,7 @@ For Variable Support take a look [here](https://github.com/Robosturm/Commander_W
 # Creating a Campaign
 * create a folder ending with **".camp"** for example **"tutorial.camp"**. All maps inside this folder are not shown in the map selection view. So you should but your campaign maps inside the folder. ;)
 * Create a javascript file inside the maps-folder, but not in the campaign-folder you created before
-* Rename the file after finishing or now to a cmp-file. The file ending .cmp is required for the game to detect the file as campaign script.
+* Rename the file after finishing or now to a **jsm-file**. The file ending **.jsm** is required for the game to detect the file as campaign script.
 * add the following lines of code to the script
 * as usual for function callbacks take a look at the resources/scripts/general/BaseCampaign.js file
 >     var Constructor = function()
