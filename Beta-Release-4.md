@@ -21,6 +21,8 @@ Planned for end of june.
 * added large unit sprites for the advance wars ds factions to the lower right info screen. Enjoy the classic unit sprites. Note not all are perfected created -> i'm happily accept sprites for them.
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay38.png)
 * Advance Wars 2 Normal Campaign Play them inside Commander Wars and enjoy the campaign one more time. [Flak Attack Video](https://www.youtube.com/watch?v=0B8vStEq_ro&feature=youtu.be)
+* predefined build lists for the different advance wars games added
+* labors can now produce ooziums nay the blob begin
 
 # Bug Fixes
 * fixed a bug with the co information screen during a game when a player had no co's -> crashes the game cause of a nullptr
