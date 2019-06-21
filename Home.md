@@ -16,28 +16,35 @@ Checkout the Wiki-Pages for each release for screenshots and features of the gam
 * [Beta-Release-3](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-3)
 
 ## **Features**
-1. creating CO Units
-2. Playing as Human vs Human on one PC
-3. Play as Human vs AI on one PC (since Beta-Release 2) and a normal ai (since beta-release 4)
-3. Most Advance Wars Actions are implemented
-4. Advance Wars Terrains are implemented
-5. Changing the rules on how to play Commander Wars
-6. Building Units and using Buildings
-7. Map Editor 
-8. multiple Maps are added. Most Advance Wars Maps and a couple from different sources
-9. All Advance Wars CO's and some Commander Wars or Custom Wars CO's
-10. Weather
-11. Fog of War
-12. an Advance Wars 2 Style Sprite Mod and a Advance Wars DC Damage Mod and an Advanse Wars DS Unit. Mod (since Beta 3)
-13. Key and Mouse Support (since Beta 3)
-14. GameScrpits for Maps allowing you to add special events and dialogs to the game (since Beta 3)
-15. Multiplayer-Support (since Beta 3)
-16. Several Map-Importes to import maps from other Advance-Editors or old CoW-Engine (since Beta 3)
-17. Changing Victory-Conditions and other game play rules
-18. Loading and Saving Games
-19. Various ingame animations for more fun. + since Beta 3 options to speed them up or change them
-20. Advance Wars DS CO-Mod since Beta-Release 4
-21 Several map importers for (*aws, *awdc, old cow and since beta release for aw by web) maps.
+* all AW/DS, AW/DoR Units + some more
+* all AW/DS, AW/DoR Terrains
+* all AW/DoR Buildings
+* all of Lash's Black Hole Inventions + Aurora are playable
+* all AW/DS, AW/DoR CO's + more than 30 new CO's
+* AW/DoR Unit Ranking Systems and CO-Units
+* AW/DS like CO's go to options and mods to swap them
+* AW/DoR like CO's go to options and mods to swap them
+* AW/DS like Units go to options and mods to swap them
+* AW/DoR like Units go to options and mods to swap them
+* Singleplayer vs a Very Easy AI (AW 2 Difficulty) and a Normal AI (around AW/DoR Difficulty)
+* Multiplayer (no Game Server exists yet) but you can play via a VLAN like Hamachi
+* All AW/DS, AW/DoR Rules including Ban-Lists for Units
+* Play with any Color you want
+* Option to modify income start fonds etc. per Player for additional challenges or balancing.
+* 4 Different Victory Conditions
+* Ingame Animations for Powers, Buildings Units, Weather etc. and a Option to Speed them Up or disable them.
+* Map Editor
+* * Modifying Units
+* * Flipping Maps and rotating them -> to create symmetric maps
+* * Random Map Creator
+* * Predefining on how the map should be played
+* Victory Screen find it yourself
+* Map Importer from Advance Wars By Web, AWSMapEditor, AWDC Map Editor, old CoW-Exported-Text-Maps
+* Advance Wars 1 Normal Campaign
+* Advance Wars 2 Normal Campaign
+* Creating of own Campaigns including Dialogs, spawning units additional victory conditions and a lot more.
+* Modding Support for adding new Units, CO's, Buildings, Game Rules, Visual Styles of Terrains, Buildings, Units and a lot more
+* and a lot more
 
 # Bug Reports and Feature Requests
 Please use the issue tracker for reporting any bugs and features.
