@@ -24,6 +24,11 @@ Planned for end of june.
 * added Advance Wars 1 Normal Campaign. Can you get to The Final Battle vs Sturm?
 * predefined build lists for the different advance wars games added
 * labors can now produce ooziums nay the blob begin
+* added round timer to the game
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay40.png)
+* added rule selection to map editor
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay39.png)
+* added increasing co-power costs to the game
 
 # Bug Fixes
 * fixed a bug with the co information screen during a game when a player had no co's -> crashes the game cause of a nullptr
@@ -32,3 +37,5 @@ Planned for end of june.
 * fixed movement costs for temporary buildings from infinite to 1 xD
 * fixed a bug in the path finding system for units leaving to less movement than actually possible.
 * fixed cannon boats not able to load infantries like in advance wars darc conflict
+* fog of war fix for air units
+* and a lot more
