@@ -16,3 +16,6 @@ More events can be requested via the [Issue Tracker](https://github.com/Robostur
 * Dialog some talking between CO's 
 * Spawn Unit allows you to spawn units for a player at certain positions.
 * Defeat Player kills a player and removes him from game
+
+# Script-Editor Concept
+Each condition or event has a unique comment which is added at the end of each js-line, when reading a script those lines will be interpreted accordingly and added to the back-end data. Lines not fitting the requested data will be discarded. Lines outside the created conditions will be read as custom code, which is not shown in the ingame script editor. However the custom code will be rewritten to the script when the script is saved. So you can add custom code to generated code as long as you don't insert it into generated conditions and events.
