@@ -29,7 +29,7 @@ Planned for end of june.
 * added rule selection to map editor
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay39.png)
 * added increasing co-power costs to the game
-
+* [Ingame Script Editor](https://www.youtube.com/watch?v=jLl86bIwYnI&feature=youtu.be)**Sidenote:** This editor will never allow you to do everything possible when writing an actual javascript but it. But it allows none programmers to add basic scripts to the game. New Events and Conditions will be added when requested via the Issues/Feature-Tracker
 # Bug Fixes
 * fixed a bug with the co information screen during a game when a player had no co's -> crashes the game cause of a nullptr
 * fixed a bug for smaller screens than 1152 / 768 which crush the optionmenu
