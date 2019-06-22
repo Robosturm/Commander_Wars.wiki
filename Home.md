@@ -42,6 +42,7 @@ Checkout the Wiki-Pages for each release for screenshots and features of the gam
 * Map Importer from Advance Wars By Web, AWSMapEditor, AWDC Map Editor, old CoW-Exported-Text-Maps
 * Advance Wars 1 Normal Campaign
 * Advance Wars 2 Normal Campaign
+* Ingame-Script-Editor for Maps for those who aren't good with javascript programming
 * Creating of own Campaigns including Dialogs, spawning units additional victory conditions and a lot more.
 * Modding Support for adding new Units, CO's, Buildings, Game Rules, Visual Styles of Terrains, Buildings, Units and a lot more
 * and a lot more
