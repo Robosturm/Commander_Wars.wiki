@@ -1,5 +1,4 @@
-Stay up to date with the features coming with the next release.
-Planned for end of june.
+Get the release from [here](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_4)
 
 # Features
 * CO Alexis: Her buildings can repair units around them. Her COP gives her buildings another healing boost and increases firepower. Her Scop additionally deals damage around buildings and heals her and gives firepower.
