@@ -36,3 +36,8 @@ This is a list of global objects that are additionally provided by the game in a
 # What functions of the C++ Engine are avaible.
 Take a look at the header of the object you want to use, e.g game/unit.h for units.
 All functions listed under public slots: can be called and used by your modding scripts.
+**As a guideline of avaible commands: **
+* either clone the repository or go on github into the folder game. All files ending with .h are the interesting once. * All functions that are listed below the line "public slots:" are avaiable in the scripts for use. 
+* So for example if you have a player( getOwner() from a unit. You can go to the file game/player.h and everything listed below "public slots:" can be used in your scripts to create conditions and commands. 
+**Getting Help**
+If a comment of the function or a function name aren't clear. Please contact me or open an issue and i will try to clarify the command in the header-file.
