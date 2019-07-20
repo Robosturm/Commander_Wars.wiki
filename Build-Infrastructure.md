@@ -35,6 +35,7 @@
 * * Select the execution folder which is the folder where Commander Wars has been installed
 * * Press Debug Commander Wars
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Setup-Debugger.png)
+* For Debugging and Programming with Qt-Creator -> Please check out the Qt-Wiki\Documentation pages. Qt has a very good documentation covering nearly everything required to work with Qt and\or Qt-Creator
 
 # Commander Wars for other OS
 Commander Wars should be buildable for Mac OS, Android and Linux, since Qt, Oxygine and SDL2 support those operating systems. The only thing you need to do modify the CmakeLists-File for those operating systems. 
