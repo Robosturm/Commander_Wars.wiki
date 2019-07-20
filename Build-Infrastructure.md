@@ -1,4 +1,5 @@
 # Setting up Commander Wars Build for Windows
+* CMake at leasst version 3.1.0
 * Download Qt 5.12.3 (with mingw32) and Qt-Creator 
 * (Optional) Build SDL2 in the 3rd-Party-Project according to the Oxygine Readme Cmake documentation. Copy the compiled libs to the libs-folder -> not required for windows build normally since i did it before hand.
 * Open the CmakeLists-Project with Qt-Creator. 
@@ -6,6 +7,34 @@
 * (Optional) Change the Install-Folder in the build settings
 * add a build step which builds the target Commander_Wars_translations to auto generate the translation files
 * build the project
+
+# Step by Step Setup
+* Download and Install CMake from [CMake](https://cmake.org/download/)
+* Download and Install Qt 5.12.3 from [Qt](https://www.qt.io/) 
+* * Select MingW 7.3.0 32 bit 
+* * minimum setp for Commander Wars see picutre below
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Setup.png)
+* Select CMake in the Kits-Menu reachable via the Extras -> Settings in Qt-Creator
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/CMake-Setup_Qt.png)
+* You may need to add CMake to your Git
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-CMake-Kit.png)
+* Open the CMake-File of Commander Wars using Open -> File or Project 
+* Next select as Kit Qt 5.12.3 MingW 5.3.0 32Bit. Select the Builds you want and where Qt should build Commander Wars Afterwars press Configure Project
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Project-Config.png)
+* Go to the Project Setup in Qt
+** Change the Install Path to whereever you want and where a Compiler as write access -> not a windows path
+** Add another Build Step and select Commander_Wars_translations as target
+** The second Build Step must be install
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Build-Setup.png)
+* Build\Compile Commander Wars by using the Build-Button
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Compile.png)
+* Go back to the Project View
+* * Select Execute
+* * Add a custom executabe as target configuration
+* * Select the created Commander_Wars.exe from the previous step. It should be located in the install directory under your selected build type e.g. "Debug" or "Release
+* * Select the execution folder which is the folder where Commander Wars has been installed
+* * Press Debug Commander Wars
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Setup-Debugger.png)
 
 # Commander Wars for other OS
 Commander Wars should be buildable for Mac OS, Android and Linux, since Qt, Oxygine and SDL2 support those operating systems. The only thing you need to do modify the CmakeLists-File for those operating systems. 
