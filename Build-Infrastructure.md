@@ -12,7 +12,7 @@
 * Download and Install CMake from [CMake](https://cmake.org/download/)
 * Download and Install Qt 5.12.3 from [Qt](https://www.qt.io/) 
 * * Select MingW 7.3.0 32 bit 
-* * minimum setp for Commander Wars see picutre below
+* * minimum setup for Commander Wars see picutre below
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Setup.png)
 * Select CMake in the Kits-Menu reachable via the Extras -> Settings in Qt-Creator
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/CMake-Setup_Qt.png)
