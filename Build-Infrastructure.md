@@ -22,7 +22,7 @@
 * Next select as Kit Qt 5.12.3 MingW 5.3.0 32Bit. Select the Builds you want and where Qt should build Commander Wars Afterwars press Configure Project
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Project-Config.png)
 * Go to the Project Setup in Qt
-* * Change the Install Path to whereever you want and where a Compiler as write access -> not a windows path
+* * Change the Install Path to whereever you want and where a Compiler has write access -> not a windows path
 * * Add another Build Step and select Commander_Wars_translations as target
 * * The second Build Step must be install
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Build-Setup.png)
@@ -30,7 +30,7 @@
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Compile.png)
 * Go back to the Project View
 * * Select Execute
-* * Add a custom executabe as target configuration
+* * Add a custom executable as target configuration
 * * Select the created Commander_Wars.exe from the previous step. It should be located in the install directory under your selected build type e.g. "Debug" or "Release
 * * Select the execution folder which is the folder where Commander Wars has been installed
 * * Press Debug Commander Wars
