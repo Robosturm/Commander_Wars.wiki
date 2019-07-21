@@ -5,6 +5,7 @@ Stay informed with the features of the next release here...
 # Bug Fixes
 * fixed lacky mouse -> some forward propagation was a little bit to much
 * fixed some handling in the item menu
+* fixed a bug which allowed human players to buy too expensive units.
 
 # Other Stuff
 * updated the Infrastrucure Wiki
