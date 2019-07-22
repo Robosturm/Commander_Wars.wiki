@@ -8,6 +8,7 @@ Stay informed with the features of the next release here...
 * fixed lacky mouse -> some forward propagation was a little bit to much
 * fixed some handling in the item menu
 * fixed a bug which allowed human players to buy too expensive units.
+* fixed an army namings bug in the player script resulting in unloaded HQ's in the editor.
 
 # Other Stuff
 * updated the Infrastrucure Wiki
