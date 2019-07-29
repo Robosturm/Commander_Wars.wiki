@@ -9,14 +9,17 @@ Stay informed with the features of the next release here...
 * added option to add victory score limits for calculation
 * refactored some units (Black Boat, Black Bomb, Cannonboat) -> reduced movement points, or reduced explosion effect
 * refactored infantry reduced cost but enhanced damage taken by all units to avoid spaming them
+* moved end turn and swap co's option to the bottom of the menu instead of the first entry
+* removed move arrow from already moved units to avoid confusion
 
 # Bug Fixes
 * fixed lacky mouse -> some forward propagation was a little bit to much
-* fixed some handling in the item menu
+* fixed some handling in the item menu. visual and key port -> removed mouse locking
 * fixed a bug which allowed human players to buy too expensive units.
 * fixed an army namings bug in the player script resulting in unloaded HQ's in the editor.
 * fixed fog of war handling with buildings and animations -> must be neutral when hidden.
 * fixed how fire work as well as radars. -> space for a new building for increased unit vision xD
+* fixed an issue in the option menu not giving the correct default for screen mode
 
 # Other Stuff
 * updated the Infrastrucure Wiki
