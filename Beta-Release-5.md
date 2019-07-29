@@ -16,6 +16,7 @@ Stay informed with the features of the next release here...
 * fixed a bug which allowed human players to buy too expensive units.
 * fixed an army namings bug in the player script resulting in unloaded HQ's in the editor.
 * fixed fog of war handling with buildings and animations -> must be neutral when hidden.
+* fixed how fire work as well as radars. -> space for a new building for increased unit vision xD
 
 # Other Stuff
 * updated the Infrastrucure Wiki
