@@ -7,6 +7,8 @@ Stay informed with the features of the next release here...
 * added terrain types snow and desert. Snow tiles have higher movement costs while desert tiles reduce the firerange of units. So take care where you fight. ;)
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay41.png)
 * added option to add victory score limits for calculation
+* refactored some units (Black Boat, Black Bomb, Cannonboat) -> reduced movement points, or reduced explosion effect
+* refactored infantry reduced cost but enhanced damage taken by all units to avoid spaming them
 
 # Bug Fixes
 * fixed lacky mouse -> some forward propagation was a little bit to much
