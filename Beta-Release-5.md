@@ -19,3 +19,4 @@ Stay informed with the features of the next release here...
 
 # Other Stuff
 * updated the Infrastrucure Wiki
+* changed all text inputs  to html style. So now you can mess around with multi colored text in descriptions.
