@@ -51,6 +51,11 @@ Checkout the Wiki-Pages for each release for screenshots and features of the gam
 # Bug Reports and Feature Requests
 Please use the issue tracker for reporting any bugs and features.
 The [Issue Tracker](https://github.com/Robosturm/Commander_Wars/issues) is here.
+Please don't post Bugs\Feature Request in any forum use the issues link.
+**Why?**
+* It helps me to easier keep track of the current bugs, which are resolved. It makes the managing of the project thousand times easier.
+* Other people can find easily out if there issue has been adressed and fixed or if they need to post it and if it's duplicated i can easily link to the other issue.
+* You get feedback when or if a bug has been fixed and if i need more information.
 
 ## **Modding**
 Commander Wars adds a huge part of modding support by using Qt's JavaScript Engine Qml.
