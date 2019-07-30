@@ -21,6 +21,7 @@ Stay informed with the features of the next release here...
 * fixed how fire work as well as radars. -> space for a new building for increased unit vision xD
 * fixed an issue in the option menu not giving the correct default for screen mode
 * fixed an issue which made savegames broken when ending a turn. You can use those savegames now. :)
+* fixed where the mouse cursor appears after a command requires you to select a field. 
 
 # Other Stuff
 * updated the Infrastrucure Wiki
