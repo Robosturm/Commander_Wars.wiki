@@ -16,6 +16,7 @@ Planned for the end of this week.
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay42.png)
 * added a pure visual mod to bring back the removed 2/3 unit sprites if you love those more.
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay43.png)
+* improved unloading menu for units. You should do nearly no input now compared to the current solution.
 
 # Bug Fixes
 * fixed lacky mouse -> some forward propagation was a little bit to much
