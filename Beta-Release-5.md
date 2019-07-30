@@ -12,6 +12,10 @@ Planned for the end of this week.
 * refactored infantry reduced cost but enhanced damage taken by all units to avoid spaming them
 * moved end turn and swap co's option to the bottom of the menu instead of the first entry
 * removed move arrow from already moved units to avoid confusion
+* replaced Advance Wars DC Unit sprites with Advance Wars DS ones for the core also replaced all other 2/3 sprites with the zommed out ones of Advance Wars DC
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay42.png)
+* added a pure visual mod to bring back the removed 2/3 unit sprites if you love those more.
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay43.png)
 
 # Bug Fixes
 * fixed lacky mouse -> some forward propagation was a little bit to much
