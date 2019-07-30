@@ -23,6 +23,7 @@ Planned for the end of this week.
 * fixed an issue in the option menu not giving the correct default for screen mode
 * fixed an issue which made savegames broken when ending a turn. You can use those savegames now. :)
 * fixed where the mouse cursor appears after a command requires you to select a field. 
+* fixed/enhanced multi lined dialogs -> next step just finishes lines in fractions of two instead of the complete dialog. The dialog also pauses each two lines of text. :)
 
 # Other Stuff
 * updated the Infrastrucure Wiki
