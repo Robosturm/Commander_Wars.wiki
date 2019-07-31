@@ -18,7 +18,9 @@ Planned for the end of this week.
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay43.png)
 * improved unloading menu for units. You should do nearly no input now compared to the current solution.
 * reworked damage and movementtable design making it way easier to add and mod in units. Also allows mods which add units to be combined instead of being exclusive.
-
+* sweet ingame information about terrains and units
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay44.png)
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay45.png)
 # Bug Fixes
 * fixed lacky mouse -> some forward propagation was a little bit to much
 * fixed some handling in the item menu. visual and key port -> removed mouse locking
