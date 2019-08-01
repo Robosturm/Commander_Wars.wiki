@@ -32,6 +32,7 @@ Planned for the end of this week.
 * fixed an issue which made savegames broken when ending a turn. You can use those savegames now. :)
 * fixed where the mouse cursor appears after a command requires you to select a field. 
 * fixed/enhanced multi lined dialogs -> next step just finishes lines in fractions of two instead of the complete dialog. The dialog also pauses each two lines of text. :)
+* fixed priority of the action menu it's now on top of all ui's during game -> the menu doesn't scale with the map zoom level anymore.
 
 # Other Stuff
 * updated the Infrastrucure Wiki
