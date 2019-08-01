@@ -7,7 +7,7 @@ Planned for the end of this week.
 * added CO Xavier: Units get max luck on low HP. **COP** His troops deal increased luck damage. **SCOP** His troops get firepower for each friendly unit nearby the unit that gets attacked.
 * added terrain types snow and desert. Snow tiles have higher movement costs while desert tiles reduce the firerange of units. So take care where you fight. ;)
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay41.png)
-* added option to add victory score limits for calculation
+* added option to add victory score limits for calculation in the editor. Now you can say what time you need for an optimal score. If you enter nothing the game will auto calculate those limits based on the map size.
 * refactored some units (Black Boat, Black Bomb, Cannonboat) -> reduced movement points, or reduced explosion effect
 * refactored infantry reduced cost but enhanced damage taken by all units to avoid spaming them
 * moved end turn and swap co's option to the bottom of the menu instead of the first entry
