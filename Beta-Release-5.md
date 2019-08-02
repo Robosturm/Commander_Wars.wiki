@@ -37,6 +37,8 @@ Planned for the end of this week.
 * fixed fonds to funds
 * reduced animation speed for idle units and buildings
 * fixed sea sprite
+* fixed tutorial typos. Thx Koopanique for doing that
+* moved units in front of buildings which overlaped to the top terrain -> making them more visible
 
 # Other Stuff
 * updated the Infrastrucure Wiki
