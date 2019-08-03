@@ -19,3 +19,7 @@ Starts a new track randomly selected from the playlist
 
     audio.playSound("trap.wav", 1, "resources/sounds/");
 Plays a background sound in this case "trap.wav" in the folder "resources/sounds/" and repeats it 1 time.
+
+**Note**
+At the end of a turn the playlist is cleared and filled with a new playlist of the co's of the current player.
+You can overwrite this behaviour in your gamescript if needed.
