@@ -1,5 +1,4 @@
-Stay informed with the features of the next release here...
-Planned for the end of this week.
+Get the release from [here](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_5)
 
 # Features
 * added CO Varlot: He reduces income from captured buildings (only own infantries). **COP:** Increased Capture rate and gets some enemy income. **SCOP:** Troops get healed enemies pay for it and overhealing increases the firepower.
