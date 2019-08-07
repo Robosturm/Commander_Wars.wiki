@@ -7,3 +7,7 @@ Stay tunned with the stuff coming next here...
 * improved mouse and key input
 
 # Bug Fixes
+* fixed a memory leak during fog of war
+* fixed game crashing when the ai captures a hq
+* fixed map editor not clearing units when loading/changing a map
+* fixed fighter damage table link
