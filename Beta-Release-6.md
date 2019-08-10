@@ -14,3 +14,5 @@ Stay tunned with the stuff coming next here...
 * fixed game crashing when the ai captures a hq
 * fixed map editor not clearing units when loading/changing a map
 * fixed fighter damage table link
+* fixed a bug happening with 0 fuel leading to infinite movement range
+* fixed a bug which refills air/sea units fuel instead of destroying them
