@@ -17,3 +17,4 @@ Stay tunned with the stuff coming next here...
 * fixed fighter damage table link
 * fixed a bug happening with 0 fuel leading to infinite movement range
 * fixed a bug which refills air/sea units fuel instead of destroying them
+* fixed loaded units not beeing visible after loading a savegame.
