@@ -9,6 +9,7 @@ Stay tunned with the stuff coming next here...
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay49.png)
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay50.png)
 * Fog of War System has been extended and no works like in Advance Wars DC\DoR this means fields that get seen during movement or were seen at the start of a movement are visible for your whole turn.
+* added and improved some editor options.
 
 # Bug Fixes
 * fixed a memory leak during fog of war
@@ -18,3 +19,4 @@ Stay tunned with the stuff coming next here...
 * fixed a bug happening with 0 fuel leading to infinite movement range
 * fixed a bug which refills air/sea units fuel instead of destroying them
 * fixed loaded units not beeing visible after loading a savegame.
+* fixed a bug making buildings not placeable on snow and desert
