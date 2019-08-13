@@ -13,7 +13,7 @@ Stay tunned with the stuff coming next here...
     * added copy and paste option
     * addded undo and redo option
     * added current cursor size as a cursor on the map
-* added battle animations
+* added battle animations [Battleanimation Documentation](https://github.com/Robosturm/Commander_Wars/wiki/Commander-Wars-Battleanimation-System)
 
 # Bug Fixes
 * fixed a memory leak during fog of war
