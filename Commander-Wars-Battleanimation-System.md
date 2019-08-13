@@ -45,6 +45,7 @@ Other callbacks:
     * returns the maximum amount of unit models in AW mosttimes this is 5 or 1
 
 # Functions provided to load sprites
+The "sprite" object of the callbacks provides the following functions for loading some sprites (images).
     /**
      * @brief loadSprite loads a standing animated sprite for every shown model
      * @param spriteID the sprite resource which should be loaded
@@ -100,6 +101,7 @@ Other callbacks:
                     qint32 loop = 1, float scale = 1.0f, short priority = 0, qint32 showDelay = 0,
                     bool invertFlipX = false);
 # Function provided to play background sound
+The "sprite" object of the callbacks provides the following functions for loading some sounds during the play of the animation.
     /**
      * @brief loadSound
      * @param file sound file
