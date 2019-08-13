@@ -10,6 +10,9 @@ Stay tunned with the stuff coming next here...
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay50.png)
 * Fog of War System has been extended and no works like in Advance Wars DC\DoR this means fields that get seen during movement or were seen at the start of a movement are visible for your whole turn.
 * added and improved some editor options.
+    * added copy and paste option
+    * addded undo and redo option
+    * added current cursor size as a cursor on the map
 * added battle animations
 
 # Bug Fixes
