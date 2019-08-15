@@ -46,6 +46,7 @@ Other callbacks:
 
 # Functions provided to load sprites
 The "sprite" object of the callbacks provides the following functions for loading some sprites (images).
+
     /**
      * @brief loadSprite loads a standing animated sprite for every shown model
      * @param spriteID the sprite resource which should be loaded
@@ -62,6 +63,9 @@ The "sprite" object of the callbacks provides the following functions for loadin
     void loadSprite(QString spriteID, bool addPlayerColor, qint32 maxUnitCount, QPoint offset,
                     qint32 loop = 1, float scale = 1.0f, short priority = 0, qint32 showDelay = 0,
                     bool invertFlipX = false, bool deleteAfter = false);
+
+
+
     /**
      * @brief loadMovingSprite loads a moving sprite for every shown model
      * @param spriteID the sprite resource which should be loaded
@@ -81,6 +85,8 @@ The "sprite" object of the callbacks provides the following functions for loadin
                     QPoint movement, qint32 moveTime, bool deleteAfter = false,
                     qint32 loop = 1, float scale = 1.0f, short priority = 0, qint32 showDelay = 0,
                     bool invertFlipX = false);
+
+
     /**
      * @brief loadSingleMovingSprite loads a single sprite for a unit
      * @param spriteID the sprite resource which should be loaded
@@ -100,8 +106,11 @@ The "sprite" object of the callbacks provides the following functions for loadin
                     QPoint movement, qint32 moveTime, bool deleteAfter = false,
                     qint32 loop = 1, float scale = 1.0f, short priority = 0, qint32 showDelay = 0,
                     bool invertFlipX = false);
+
+
 # Function provided to play background sound
 The "sprite" object of the callbacks provides the following functions for loading some sounds during the play of the animation.
+
     /**
      * @brief loadSound
      * @param file sound file
