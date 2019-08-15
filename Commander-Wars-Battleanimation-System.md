@@ -46,7 +46,7 @@ Other callbacks:
 
 # Functions provided to load sprites
 The "sprite" object of the callbacks provides the following functions for loading some sprites (images).
-
+For model based sprites:
     /**
      * @brief loadSprite loads a standing animated sprite for every shown model
      * @param spriteID the sprite resource which should be loaded
@@ -64,7 +64,7 @@ The "sprite" object of the callbacks provides the following functions for loadin
                     qint32 loop = 1, float scale = 1.0f, short priority = 0, qint32 showDelay = 0,
                     bool invertFlipX = false, bool deleteAfter = false);
 
-
+For moving model based sprites:
 
     /**
      * @brief loadMovingSprite loads a moving sprite for every shown model
@@ -86,7 +86,7 @@ The "sprite" object of the callbacks provides the following functions for loadin
                     qint32 loop = 1, float scale = 1.0f, short priority = 0, qint32 showDelay = 0,
                     bool invertFlipX = false);
 
-
+For a custom single placed sprites:
     /**
      * @brief loadSingleMovingSprite loads a single sprite for a unit
      * @param spriteID the sprite resource which should be loaded
