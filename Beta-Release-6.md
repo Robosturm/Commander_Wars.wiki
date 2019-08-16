@@ -25,3 +25,4 @@ Stay tunned with the stuff coming next here...
 * fixed loaded units not beeing visible after loading a savegame.
 * fixed a bug making buildings not placeable on snow and desert
 * fixed that ai doesn't consum fuel for movements. xD
+* minor visual pixel fixes
