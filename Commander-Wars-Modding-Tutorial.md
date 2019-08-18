@@ -49,6 +49,7 @@ Note that the last line the name CO_TEST needs to be the javascript file name in
 
 ## Sidenotes:
 If you want to create a CO with a name which already exists in the game for example Amy, you can do the following trick name it CO_1AMY or CO_AMY1 and change the CO object you create in the js-file of your mod. The engine matches file names as global unique objects. The shown names however can be the same. So if you return the CO-Name as Amy and let's say make her part of OS you have two CO's named Amy hopefully with different sprites 😄 and you can play both.
+The file names are pretty much a unique identifier for the game, but the content e.g. names that get returned or set by the callbacks can be used/returned multiple times.
 
 ## Adding CO functionality
 1. open the resources\scripts\general\co.js
