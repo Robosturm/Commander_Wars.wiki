@@ -14,6 +14,14 @@ Stay tunned with the stuff coming next here...
     * addded undo and redo option
     * added current cursor size as a cursor on the map
 * added battle animations [Battleanimation Documentation](https://github.com/Robosturm/Commander_Wars/wiki/Commander-Wars-Battleanimation-System)
+* Scripteditor
+    * Conditions
+        * added condition for when a unit gets destroyed
+    * Events
+        * added event for increasing a players funds
+        * added event for gaining or loosing power bar stars
+        * added event for changing the weather
+        * added event for changing the buildlist of a player
 
 # Bug Fixes
 * fixed a memory leak during fog of war
@@ -26,3 +34,5 @@ Stay tunned with the stuff coming next here...
 * fixed a bug making buildings not placeable on snow and desert
 * fixed that ai doesn't consum fuel for movements. xD
 * minor visual pixel fixes
+* fixed that piperunners could'nt move over pipestations.
+* fixed the weather duration after a player got defeated -> same weather was too long.
