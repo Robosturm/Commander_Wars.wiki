@@ -31,6 +31,7 @@ For the mod in the folder "my_custom_mod"
 >     </resources>
 
 # Modding in the co named test
+
 Note: You need to add images as descriped above to see your co in the game. ;)
 1. create a scripts folder in your mods folder
 2. create a cos folder in the scripts folder.
@@ -45,6 +46,9 @@ Note that the last line the name CO_TEST needs to be the javascript file name in
 >     var CO_TEST = new Constructor();
 6. Now we have an empty CO who's playable but does exactly nothing.
 7. It's important to have the given lines of code in your co since it needs to be derived from the base co-script to avoid unneeded error callbacks which will slow down the game. Though they won't crash it.
+
+## Sidenotes:
+If you want to create a CO with a name which already exists in the game for example Amy, you can do the following trick name it CO_1AMY or CO_AMY1 and change the CO object you create in the js-file of your mod. The engine matches file names as global unique objects. The shown names however can be the same. So if you return the CO-Name as Amy and let's say make her part of OS you have two CO's named Amy hopefully with different sprites 😄 and you can play both.
 
 ## Adding CO functionality
 1. open the resources\scripts\general\co.js
