@@ -14,6 +14,7 @@ Stay tunned with the stuff coming next here...
     * addded undo and redo option
     * added current cursor size as a cursor on the map
 * added battle animations [Battleanimation Documentation](https://github.com/Robosturm/Commander_Wars/wiki/Commander-Wars-Battleanimation-System)
+* changed default random weather distribution (Sun has now a higher chance to appear compared to all other weathers as default)
 * Scripteditor
     * Conditions
         * added condition for when a unit gets destroyed
