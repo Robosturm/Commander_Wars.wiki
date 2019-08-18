@@ -18,6 +18,11 @@ Stay tunned with the stuff coming next here...
 * Scripteditor
     * Conditions
         * added condition for when a unit gets destroyed
+        * added condition for when a building gets destroyed
+        * added condition for when a building gets captured
+        * added condition for when a player is defeated
+        * added condition for when a player kills a certain amount of units
+        * added condition for when a player owns a certain amount of buildings
     * Events
         * added event for increasing a players funds
         * added event for gaining or loosing power bar stars
