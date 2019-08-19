@@ -30,6 +30,7 @@ Stay tunned with the stuff coming next here...
         * added event for changing the buildlist of a player
 * added surrender option to game
 * added confirm screen before exiting a game
+* added delete unit option to the ingame menu's
 
 # Bug Fixes
 * fixed a memory leak during fog of war
