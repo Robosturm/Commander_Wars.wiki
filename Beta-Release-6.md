@@ -46,3 +46,4 @@ Stay tunned with the stuff coming next here...
 * fixed that piperunners could'nt move over pipestations.
 * fixed the weather duration after a player got defeated -> same weather was too long.
 * fixed that rockets can't be loaded onto landers or transport planes
+* fixed vision share between allied players
