@@ -48,3 +48,5 @@ Stay tunned with the stuff coming next here...
 * fixed the weather duration after a player got defeated -> same weather was too long.
 * fixed that rockets can't be loaded onto landers or transport planes
 * fixed vision share between allied players
+* fixed ammo usage when attacking buildings or terrains
+* fixed of not beeing able to place plasma on sea tiles changed spawning of terrain when plasma gets destroyed
