@@ -31,6 +31,7 @@ Stay tunned with the stuff coming next here...
 * added surrender option to game
 * added confirm screen before exiting a game
 * added delete unit option to the ingame menu's
+* added gates to the game buildings which can be destroyed and only passed by allied units. Very Cool for some more map design options
 
 # Bug Fixes
 * fixed a memory leak during fog of war
