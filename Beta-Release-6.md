@@ -32,6 +32,7 @@ Stay tunned with the stuff coming next here...
 * added confirm screen before exiting a game
 * added delete unit option to the ingame menu's
 * added gates to the game buildings which can be destroyed and only passed by allied units. Very Cool for some more map design options
+* balanced julia removed global effect of equal damage independend of hp. Activates on cop/scop globally.
 
 # Bug Fixes
 * fixed a memory leak during fog of war
