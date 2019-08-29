@@ -33,6 +33,8 @@ Stay tunned with the stuff coming next here...
 * added delete unit option to the ingame menu's
 * added gates to the game buildings which can be destroyed and only passed by allied units. Very Cool for some more map design options
 * balanced julia removed global effect of equal damage independend of hp. Activates on cop/scop globally.
+* custom co styling style a co the way you want
+![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Gameplay54.png)
 
 # Bug Fixes
 * fixed a memory leak during fog of war
