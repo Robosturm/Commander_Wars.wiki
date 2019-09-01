@@ -12,6 +12,7 @@ For discussion please take a look at the [Wars World News Forum](https://forums.
 [Commander Wars Releases](https://github.com/Robosturm/Commander_Wars/releases)
 
 Checkout the Wiki-Pages for each release for screenshots and features of the game
+* [Beta-Release-6](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-6)
 * [Beta-Release-5](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-5)
 * [Beta-Release-4](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-4)
 * [Beta-Release-3](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-3)
