@@ -7,6 +7,7 @@ Stay tunned with the changes for the next release here:
 * moved co banners to the game resource folder to make them moddable.
 * changed tag search to only return tag entries on the wiki page
 * changed buildlists to be default all avaible unless you changed them in the editor
+* added better ip-info for multiplayer games
 # Bug Fixes
 * fixed road movement costs during snow
 * fixed a script variable bug returning floats as int rendering sanjuro's D2D kinda useless.
