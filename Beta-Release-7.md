@@ -8,6 +8,10 @@ Stay tunned with the changes for the next release here:
 * changed tag search to only return tag entries on the wiki page
 * changed buildlists to be default all avaible unless you changed them in the editor
 * added better ip-info for multiplayer games
+* more maps
+* added more detailed mod description
+* added fill cursor for the map editor
+
 # Bug Fixes
 * fixed road movement costs during snow
 * fixed a script variable bug returning floats as int rendering sanjuro's D2D kinda useless.
