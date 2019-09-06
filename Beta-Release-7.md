@@ -11,6 +11,7 @@ Stay tunned with the changes for the next release here:
 * more maps
 * added more detailed mod description
 * added fill cursor for the map editor
+* massive image upgrade improving the quality of most sprites of units and buildings by miles.
 
 # Bug Fixes
 * fixed road movement costs during snow
