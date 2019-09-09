@@ -9,8 +9,6 @@ For discussion please take a look at the [Wars World News Forum](https://forums.
 Or join the Commander Wars Discord Chat Server:
 * [https://discord.gg/4Tg2qSS](https://discord.gg/4Tg2qSS) (This is experimental)
 
-
-
 ## **Release Site**
 [Commander Wars Releases](https://github.com/Robosturm/Commander_Wars/releases)
 
@@ -20,6 +18,8 @@ Checkout the Wiki-Pages for each release for screenshots and features of the gam
 * [Beta-Release-4](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-4)
 * [Beta-Release-3](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-3)
 * [Beta Release 2](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-2)
+
+## **Fan made Commander Wars Mods**
 
 ## **Features**
 * all AW/DS, AW/DoR Units + some more
