@@ -14,6 +14,7 @@ Stay tunned with the changes for the next release here:
 * massive image upgrade improving the quality of most sprites of units and buildings by miles.
 * made ai attacking terrain editable
 * added co bann lists
+* made ai decision trees moddable by beeing able to add more data to the predefined setup. Mainly useful for custom co's you wanna add
 
 # Bug Fixes
 * fixed road movement costs during snow
