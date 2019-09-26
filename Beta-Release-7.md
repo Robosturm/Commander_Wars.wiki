@@ -13,12 +13,14 @@ Stay tunned with the changes for the next release here:
 * added fill cursor for the map editor
 * massive image upgrade improving the quality of most sprites of units and buildings by miles.
 * made ai attacking terrain editable
-* added co bann lists
+* added co bann lists. Applies to random co selection
 * made ai decision trees moddable by beeing able to add more data to the predefined setup. Mainly useful for custom co's you wanna add
 * added damage info text when attacking a unit with battleanimations turned off
 * added watermines
 * highly reduced sea unit costs. They can't move are always stealthed and explode when an enemy unit is close to them at the start of a turn
 * changed cannonboat to be unable to transport unit and place watermines instead
+* made transport planes to only unload units when it's on a street or airport. Credits go to Fairy here.
+* added a empty co's for each faction so you can play with different army art styles. Credtis go to Fairy here.
 
 # Bug Fixes
 * fixed road movement costs during snow
