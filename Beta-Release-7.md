@@ -29,3 +29,4 @@ Stay tunned with the changes for the next release here:
 * fixed a game crash when only one co is present with co-units
 * fixed unit models shown for hidden units
 * fixed unloading units in some rare scenarios. Thx XnKradst
+* fixed weird battle animation impact with Sabaki healing against indirect units
