@@ -30,3 +30,5 @@ Stay tunned with the changes for the next release here:
 * fixed unit models shown for hidden units
 * fixed unloading units in some rare scenarios. Thx XnKradst
 * fixed weird battle animation impact with Sabaki healing against indirect units
+* added several nullptr checks to make the game more stabke
+* fixed several minor ui bugs
