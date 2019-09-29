@@ -1,4 +1,4 @@
-Stay tunned with the changes for the next release here:
+Released get it here [Beta 7](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_7)
 
 # Features
 * swapped weather icons. Thx Guradian Tempest
