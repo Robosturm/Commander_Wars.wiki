@@ -2,6 +2,7 @@
 * added new cool beach tiles
 * made multiturn pre planer amount of turns changeable
 * made CO-Unit function remove units from buildlist.
+* made CO and Unit-Bannlist storeable
 
 # Bug Fixes
 * fixed ingame game info about units lost
