@@ -3,6 +3,7 @@
 * made multiturn pre planer amount of turns changeable
 * made CO-Unit function remove units from buildlist.
 * made CO and Unit-Bannlist storeable
+* made meteors placeable on sea like in advance wars dc
 
 # Bug Fixes
 * fixed ingame game info about units lost
