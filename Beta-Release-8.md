@@ -7,6 +7,7 @@
 * added dived submarine battle sprites. Thx Fairy for your work here
 * added Auto Capturing. Infatry Units that capture a building and didn't recieve a command this turn, will automatically continuing capturing the building.
 * added option to only show battleanimations and skip all other animations
+* added a victory rule allowing you to win if a certain amount of co units was lost by a player. Default this rule is set to infinite
 
 # Bug Fixes
 * fixed ingame game info about units lost
