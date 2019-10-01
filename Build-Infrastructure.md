@@ -14,9 +14,10 @@
 * * Select MingW 7.3.0 32 bit 
 * * minimum setup for Commander Wars see picutre below
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Setup.png)
+* Restart the PC after installing CMake and Qt.
 * Select CMake in the Kits-Menu reachable via the Extras -> Settings in Qt-Creator
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/CMake-Setup_Qt.png)
-* You may need to add CMake to your Git
+* You may need to add CMake to your Kit
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-CMake-Kit.png)
 * Open the CMake-File of Commander Wars using Open -> File or Project 
 * Next select as Kit Qt 5.12.3 MingW 5.3.0 32Bit. Select the Builds you want and where Qt should build Commander Wars Afterwars press Configure Project
