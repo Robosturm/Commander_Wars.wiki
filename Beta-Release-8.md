@@ -6,7 +6,9 @@
 * made meteors placeable on sea like in advance wars dc
 * added dived submarine battle sprites. Thx Fairy for your work here
 * added Auto Capturing. Infatry Units that capture a building and didn't recieve a command this turn, will automatically continuing capturing the building.
+* added option to only show battleanimations and skip all other animations
 
 # Bug Fixes
 * fixed ingame game info about units lost
 * fixed minor visual ui bugs
+* fixed a bug which prevents the AI from using COP or SCOP for the second CO.
