@@ -4,6 +4,9 @@
 * made CO-Unit function remove units from buildlist.
 * made CO and Unit-Bannlist storeable
 * made meteors placeable on sea like in advance wars dc
+* added dived submarine battle sprites. Thx Fairy for your work here
+* added Auto Capturing. Infatry Units that capture a building and didn't recieve a command this turn, will automatically continuing capturing the building.
 
 # Bug Fixes
 * fixed ingame game info about units lost
+* fixed minor visual ui bugs
