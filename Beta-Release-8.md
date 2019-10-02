@@ -13,3 +13,4 @@
 * fixed ingame game info about units lost
 * fixed minor visual ui bugs
 * fixed a bug which prevents the AI from using COP or SCOP for the second CO.
+* fixed a bug crashing the game when loading a game with a unit that has a multi-turn action active
