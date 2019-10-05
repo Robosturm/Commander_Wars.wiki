@@ -8,9 +8,12 @@
 * added Auto Capturing. Infatry Units that capture a building and didn't recieve a command this turn, will automatically continuing capturing the building.
 * added option to only show battleanimations and skip all other animations
 * added a victory rule allowing you to win if a certain amount of co units was lost by a player. Default this rule is set to infinite
+* made what the normal ai builds changeable for a map
 
 # Bug Fixes
 * fixed ingame game info about units lost
 * fixed minor visual ui bugs
 * fixed a bug which prevents the AI from using COP or SCOP for the second CO.
 * fixed a bug crashing the game when loading a game with a unit that has a multi-turn action active
+* fixed unloading algo for infantry units for nomral ai
+* fixed and improved how and what the normal ai builds. Several fixes for the scoring function
