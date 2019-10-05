@@ -16,5 +16,6 @@
 * fixed a bug which prevents the AI from using COP or SCOP for the second CO.
 * fixed a bug crashing the game when loading a game with a unit that has a multi-turn action active
 * fixed unloading algo for infantry units for nomral ai
+* fixed a visual bug for co and unit bannlist
 * fixed and improved how and what the normal ai builds. Several fixes for the scoring function
 * fixed co power usage when a second co is active and fixed a deadlock for the ai using super co powers.
