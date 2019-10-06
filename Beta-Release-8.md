@@ -9,6 +9,7 @@
 * added option to only show battleanimations and skip all other animations
 * added a victory rule allowing you to win if a certain amount of co units was lost by a player. Default this rule is set to infinite
 * made what the normal ai builds changeable for a map
+* added background image support for dialogs
 
 # Bug Fixes
 * fixed ingame game info about units lost
