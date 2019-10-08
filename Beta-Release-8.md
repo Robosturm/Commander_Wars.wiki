@@ -11,6 +11,8 @@
 * made what the normal ai builds changeable for a map
 * added background image support for dialogs
 * added map editor option to preload units to transporters
+* improved path finding for ai against black hole buildings and aurora cannon
+* added option to prioritize where the ai moves units during moves that are more than the current turn ahead
 
 # Bug Fixes
 * fixed ingame game info about units lost
