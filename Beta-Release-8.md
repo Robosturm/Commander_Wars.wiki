@@ -16,6 +16,7 @@
 * reworked co-selection it's now a lot cooler than alphabetical order...
 
 # Bug Fixes
+* fixed sound system replaying the same sound at the same time creating weird sound effects.
 * fixed ingame game info about units lost
 * fixed minor visual ui bugs
 * fixed a bug which prevents the AI from using COP or SCOP for the second CO.
