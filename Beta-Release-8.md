@@ -1,6 +1,7 @@
 Coming soon...
 
 # Features
+* added better CO-Description to show which effect is always active and which is only active inside the CO-Zone.
 * made multiturn pre planer amount of turns changeable
 * made CO-Unit function remove units from buildlist.
 * made CO and Unit-Bannlist storeable
