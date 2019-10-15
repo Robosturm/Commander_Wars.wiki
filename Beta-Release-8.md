@@ -1,3 +1,5 @@
+Coming soon...
+
 # Features
 * added new cool beach tiles
 * made multiturn pre planer amount of turns changeable
@@ -14,6 +16,8 @@
 * improved path finding for ai against black hole buildings and aurora cannon
 * added option to prioritize where the ai moves units during moves that are more than the current turn ahead
 * reworked co-selection it's now a lot cooler than alphabetical order...
+* reworked random weather generation. Random weather is always created at the start of a day and last for the day so all players have the same weather. Making it more balanced/fair than the Advanve Wars Version. If a CO like Olaf changes the weather during the day "God damn Olaf why?". After the end of the effect e.g 2 days later the weather returns to the weather at the start of the day Olaf changed it. Giving each player in most cases the same amount of turns with the same modifications...
+* added weather forcast you can turn this feature of during the rule settings if turned on the game shows the weather for the next day on the right info bar.
 
 # Bug Fixes
 * fixed sound system replaying the same sound at the same time creating weird sound effects.
