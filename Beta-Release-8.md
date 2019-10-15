@@ -1,12 +1,10 @@
 Coming soon...
 
 # Features
-* added new cool beach tiles
 * made multiturn pre planer amount of turns changeable
 * made CO-Unit function remove units from buildlist.
 * made CO and Unit-Bannlist storeable
 * made meteors placeable on sea like in advance wars dc
-* added dived submarine battle sprites. Thx Fairy for your work here
 * added Auto Capturing. Infantry Units that capture a building and didn't recieve a command this turn, will automatically continuing capturing the building.
 * added option to only show battleanimations and skip all other animations
 * added a victory rule allowing you to win if a certain amount of co units was lost by a player. Default this rule is set to infinite
@@ -15,9 +13,14 @@ Coming soon...
 * added map editor option to preload units to transporters
 * improved path finding for ai against black hole buildings and aurora cannon
 * added option to prioritize where the ai moves units during moves that are more than the current turn ahead
-* reworked co-selection it's now a lot cooler than alphabetical order...
 * reworked random weather generation. Random weather is always created at the start of a day and last for the day so all players have the same weather. Making it more balanced/fair than the Advanve Wars Version. If a CO like Olaf changes the weather during the day "God damn Olaf why?". After the end of the effect e.g 2 days later the weather returns to the weather at the start of the day Olaf changed it. Giving each player in most cases the same amount of turns with the same modifications...
 * added weather forcast you can turn this feature of during the rule settings if turned on the game shows the weather for the next day on the right info bar.
+
+# UI Improvements
+* added cool borders to the weather and co faces on the right info bar.
+* added new cool beach tiles
+* added dived submarine battle sprites. Thx Fairy for your work here
+* reworked co-selection it's now a lot cooler than alphabetical order...
 
 # Bug Fixes
 * fixed sound system replaying the same sound at the same time creating weird sound effects.
