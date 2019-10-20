@@ -15,14 +15,17 @@ Coming soon...
 * improved path finding for ai against black hole buildings and aurora cannon
 * added option to prioritize where the ai moves units during moves that are more than the current turn ahead
 * reworked random weather generation. Random weather is always created at the start of a day and last for the day so all players have the same weather. Making it more balanced/fair than the Advanve Wars Version. If a CO like Olaf changes the weather during the day "God damn Olaf why?". After the end of the effect e.g 2 days later the weather returns to the weather at the start of the day Olaf changed it. Giving each player in most cases the same amount of turns with the same modifications...
-* added weather forcast you can turn this feature of during the rule settings if turned on the game shows the weather for the next day on the right info bar.
+* added weather forcast you can turn this feature of during the rule settings if turned on the game shows the weather for the next days on the right info bar.
 * highly increased ai speed by reducing the complexity, js-calls in the a-star search algorithm
+* added the Darc Matter Leader Yukio to the game
+
 
 # UI Improvements
 * added cool borders to the weather and co faces on the right info bar.
 * added new cool beach tiles
 * added dived submarine battle sprites. Thx Fairy for your work here
 * reworked co-selection it's now a lot cooler than alphabetical order...
+* reworked ingame menu positioning and layout for multiple rows and made row count editable
 
 # Bug Fixes
 * fixed sound system replaying the same sound at the same time creating weird sound effects.
