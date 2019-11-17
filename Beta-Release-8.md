@@ -18,7 +18,10 @@ Coming soon...
 * added weather forcast you can turn this feature of during the rule settings if turned on the game shows the weather for the next days on the right info bar.
 * highly increased ai speed by reducing the complexity, js-calls in the a-star search algorithm
 * added the Darc Matter Leader Yukio to the game
-
+* reworked oxygine resulting in a removed SDL and third party 32 bit dependencies. CoW can now be build as a 64-Bit Exe and is easier to be maintained in the future
+* added Oil Rigs to the game. They give you 3 times the funds of a town like mines and can only be placed on sea tiles.
+* give black boats the option to capture buildings so they can capture Oil Rigs
+* improved the option to edit when the ai uses co powers take a look at the general/co.js scripts and co's like eagle. If you wanna improve when the ai uses a co power of your custom co's or the default for the co's.
 
 # UI Improvements
 * added cool borders to the weather and co faces on the right info bar.
