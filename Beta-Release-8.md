@@ -40,3 +40,4 @@ Coming soon...
 * fixed a visual bug for co and unit bannlist
 * fixed and improved how and what the normal ai builds. Several fixes for the scoring function
 * fixed co power usage when a second co is active and fixed a deadlock for the ai using super co powers.
+* fixed a bug allowing only Multiplayer-Games to be played without mods. Now you can play with your Mods or the Commander Wars ones against anyone with the same mods.
