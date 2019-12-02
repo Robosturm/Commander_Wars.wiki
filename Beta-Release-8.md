@@ -1,5 +1,4 @@
-Coming soon...
-
+Get it here: [https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_8](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_8)
 # Features
 * added better CO-Description to show which effect is always active and which is only active inside the CO-Zone.
 * made multiturn pre planer amount of turns changeable
