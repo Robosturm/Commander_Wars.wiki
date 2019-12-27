@@ -5,9 +5,18 @@ Currently in development
 # Features
 * added custom terrain style option select a custom terrain image or one of the defaults e.g. to make roads like in precreated Advance Wars Maps.
 * added keys for zooming in and out of the map. Check out the option menu
+* hovercrafts can now only move to sea or from sea using beach or harbour tiles. Sidenote: you can mod in different movement costs moving from a tile and moving away from it. So something like moving up stairs could be more expensive then moving them down...
 
 # Bug Fixes
 * fixed mech movement over desert and snow mountains
 * fixed vision range during unit movement mainly when an infantry moves down from a mountain.
 * fixed repeating weather start sounds
 * hopefully fixed damage charts for awdc and ds mods....
+* fixed capturing oil rigs
+* fixed several visual bugs
+* fixed sami boost for black boats
+* fixed movement of ooziums for the ai
+* improved canceling actions for humans
+* fixed commas in script dialogs
+* fixed showing of co zones after unloading a co unit
+* fixed damage numbers for overworld battles
