@@ -7,6 +7,7 @@ Currently in development
 * added keys for zooming in and out of the map. Check out the option menu
 * hovercrafts can now only move to sea or from sea using beach or harbour tiles. Sidenote: you can mod in different movement costs moving from a tile and moving away from it. So something like moving up stairs could be more expensive then moving them down...
 * added exporting of aw ds maps.
+* added a tooltip system and tooltips to various objects
 
 # Bug Fixes
 * fixed mech movement over desert and snow mountains
