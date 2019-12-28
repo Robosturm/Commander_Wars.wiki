@@ -8,6 +8,7 @@ Currently in development
 * hovercrafts can now only move to sea or from sea using beach or harbour tiles. Sidenote: you can mod in different movement costs moving from a tile and moving away from it. So something like moving up stairs could be more expensive then moving them down...
 * added exporting of aw ds maps.
 * added a tooltip system and tooltips to various objects
+* added crash report support so instead of dying silently Commander Wars creates a crash log and a crash message. Allowing me to easier locate bugs and fix them. Note: The report is completly offline.
 
 # Bug Fixes
 * fixed mech movement over desert and snow mountains
