@@ -22,4 +22,4 @@ Currently in development
 * fixed commas in script dialogs
 * fixed showing of co zones after unloading a co unit
 * fixed damage numbers for overworld battles
-*
+* fixed unloading and loading of units for sea transporter on bridges -> it's no longer possible
