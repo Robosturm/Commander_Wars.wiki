@@ -10,6 +10,7 @@ Currently in development
 * added a tooltip system and tooltips to various objects
 * added crash report support so instead of dying silently Commander Wars creates a crash log and a crash message. Allowing me to easier locate bugs and fix them. Note: The report is completly offline. So in case you wanna report the bug you need to create an issue on github. It just adds a little bit more information to the report. And gives you feedback on why the game crashed.
 * added victory rule elimination kill the given amount of units before your enemy does. The first player killing the given amount of units wins.
+* added a damage log to the game showing you what attacks happened during the game. Click on an empty field and select attack log for a cool info screen.
 
 # Bug Fixes
 * fixed mech movement over desert and snow mountains
