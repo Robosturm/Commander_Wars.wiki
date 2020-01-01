@@ -27,3 +27,5 @@ Currently in development
 * fixed damage numbers for overworld battles
 * fixed unloading and loading of units for sea transporter on bridges -> it's no longer possible
 * fixed a bug allowing to deploy multiple CO Units of the same CO when using transporters
+* fixed some rare bug in the path finding system leading to wrong shown movement ranges
+* fixed unloading of units beeing always in the order of getting loaded....
