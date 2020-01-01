@@ -29,3 +29,6 @@ Currently in development
 * fixed a bug allowing to deploy multiple CO Units of the same CO when using transporters
 * fixed some rare bug in the path finding system leading to wrong shown movement ranges
 * fixed unloading of units beeing always in the order of getting loaded....
+* fixed a visual bug with visibility of ration icons during fog of war
+* fixed crash when using teleport tiles on maps
+* fixed IK-486-B7 getting is indirect attack boost while moving direct units.
