@@ -42,6 +42,7 @@ All functions listed under public slots: can be called and used by your modding 
 * either clone the repository or go on github into the folder game. All files ending with .h are the interesting once. 
 * All functions that are listed below the line "public slots:" are avaiable in the scripts for use.
 * So for example if you have a player( getOwner() from a unit. You can go to the file game/player.h and everything listed below "public slots:" can be used in your scripts to create conditions and commands.
+* if a c++ function returns an Object starting with the name QmlVector make sure to call the function remove() before leaving the function in order to free the memory else you get some sweet memory leaks.
 
 **Getting Help**
 
