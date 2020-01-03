@@ -13,6 +13,7 @@ Currently in development
 * added a damage log to the game showing you what attacks happened during the game. Click on an empty field and select attack log for a cool info screen.
 * added ingame script editor conditions for when a specfic unit reaches an area or when a player reaches an area.
 * added mod options to buff a unit for n-days. Take a look at addOffensiveBonus, addDefensiveBonus etc.
+* rearranged script editor ui to be more suitable for smaller screens.
 
 # Bug Fixes
 * fixed mech movement over desert and snow mountains
