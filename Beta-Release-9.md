@@ -38,4 +38,5 @@ Currently in development
 * fixed Alexis Superpower added more info text to her power descriptions as well
 * fixed AI unable to use transporters
 * fixed buildings getting auto captured by allies after capturing an hq
-* 
+* fixed Smitans offensive bonus not getting applied and fixed a memory leak in his code.
+* fixed correct loading of vision when a unit has moved this turn.
