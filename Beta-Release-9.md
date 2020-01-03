@@ -32,3 +32,8 @@ Currently in development
 * fixed a visual bug with visibility of ration icons during fog of war
 * fixed crash when using teleport tiles on maps
 * fixed IK-486-B7 getting is indirect attack boost while moving direct units.
+* fixed ai endlessly firing with Smitan
+* fixed Alexis Superpower added more info text to her power descriptions as well
+* fixed AI unable to use transporters
+* fixed buildings getting auto captured by allies after capturing an hq
+* 
