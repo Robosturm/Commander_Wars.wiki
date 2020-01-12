@@ -1,6 +1,4 @@
-Beta Release 9
-
-Currently in development
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_9
 
 # Features
 * added custom terrain style option select a custom terrain image or one of the defaults e.g. to make roads like in precreated Advance Wars Maps.
