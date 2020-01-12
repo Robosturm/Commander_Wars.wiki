@@ -47,3 +47,37 @@ All functions listed under public slots: can be called and used by your modding 
 **Getting Help**
 
 If a comment of the function or a function name aren't clear. Please contact me or open an issue and i will try to clarify the command in the header-file.
+
+# Attack/Weapon Damage modding
+There are several options to easily add new units with old damage charts or new onces. Here's a list of the several ways you can do it.
+
+**Use existing stuff**
+
+This can be done in the unit script.
+ E.g you created a new unit called stealth fighter. Those lines will make our unit take the same damage as a fighter.
+
+    STEALTHFIGHTER.getUnitDamageID : function()
+    {
+        return "FIGHTER"; // unit id that will be used to calculate the damage we take
+    };
+
+**Modyfing existent weapons**
+
+Sometimes you wan't to use a complete new way on how you recieve damage. 
+For that there are two ways:
+Solution a:
+
+    STEALTHFIGHTER.getUnitDamage : function(weaponID, defender)
+    {
+        // weaponID string of the used weaponID
+        // defender pointer to the which is attacked or used to check how much damage we will deal to it
+        // gets called if no normal damage entry was found.
+        // use this function to impl the damage this unit takes from certain weapons
+        return -1;
+    };
+
+Solution b:
+Modify the damage tables for a unit in a single file:
+
+    Global["WEAPON_A_AIR_GUN"].damageTable.push(["STEALTHFIGHTER", 150]);
+    Global["WEAPON_HOVERVULCAN_CANNON"].damageTable.push(["STEALTHFIGHTER", 150]);
