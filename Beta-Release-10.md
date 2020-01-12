@@ -3,9 +3,19 @@
     * Elimination can either be selected for single player or as team. Removed the restriction of counter attacks
     * Capture Victory can either be selected for single player or as team.
     * Turn Limit adds the option to select the victory team after the time is up.
+* improved ui layout for the map preview during map selection
+* improved ai usage of stealthing
+* improved what the ai captures. Highly increased priority on hqs
+* added multiplayer chat -> no channels yet or direct message to a person
 
 # Modding
 * Units got postAction callback gets called after an action for this unit has been performed. This allows you to create units which autohide in forest or similar stuff.
 * Units getBonusOffensive callback. Here you can modify the attack boost for a unit based on position or defender etc. Similar to the CO callback.
 * Units getBonusDefensivecallback. Here you can modify the defence boost for a unit based on position or attcker etc. Similar to the CO callback.
 * Units postBattleActions callback. Here you can do unit specific things after a unit attacked or got attacked based on damage or the defender/attacker stats.
+
+# Fixed
+* fixed unable to load flares
+* fixed a bug making the ai skip your turn or moving multiple units at once etc.
+* fixed co's or units reducing the movement costs over tiles making it impossible to use teleport tiles.
+* fixed a visual glitch with tagpower screens.
