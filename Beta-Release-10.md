@@ -6,7 +6,10 @@
 * improved ui layout for the map preview during map selection
 * improved ai usage of stealthing
 * improved what the ai captures. Highly increased priority on hqs
-* added multiplayer chat -> no channels yet or direct message to a person
+* added multiplayer chat -> with option to send a message to specfic players or teams.
+* added images to the dropdownmenus in script events instead of using internal strings
+    * made current co of a player selectable for dialogs
+    * added terrain modification as script event
 
 # Modding
 * Units got postAction callback gets called after an action for this unit has been performed. This allows you to create units which autohide in forest or similar stuff.
