@@ -28,3 +28,5 @@
 * fixed sensei's cop and scop description
 * fixed ai beeing able to wait on teleport tiles
 * hopefully fixed several bugs when starting a multiplayer game
+* fixed amy not getting a discount for heavy hovercrafts
+* fixed several weird interactions between changing rules in the editor and playing the actual map
