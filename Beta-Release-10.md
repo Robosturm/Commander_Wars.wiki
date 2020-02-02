@@ -21,6 +21,10 @@
 * Units getBonusOffensive callback. Here you can modify the attack boost for a unit based on position or defender etc. Similar to the CO callback.
 * Units getBonusDefensivecallback. Here you can modify the defence boost for a unit based on position or attcker etc. Similar to the CO callback.
 * Units postBattleActions callback. Here you can do unit specific things after a unit attacked or got attacked based on damage or the defender/attacker stats.
+* renames ACTION_REPAR -> ACTION_SUPPORTSINGLE_REPAIR
+* renames ACTION_RATION -> ACTION_SUPPORTALL_RATION
+* AI no uses ACTIONS which start with ACTION_PLACE, ACTION_SUPPORTSINGLE and ACTION_SUPPORTALL for more Information see https://github.com/Robosturm/Commander_Wars/wiki/Modding
+
 
 # Fixed
 * fixed unable to load flares
