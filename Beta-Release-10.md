@@ -8,9 +8,12 @@
 * improved what the ai captures. Highly increased priority on hqs
 * added multiplayer chat -> with option to send a message to specfic players or teams.
 * added images to the dropdownmenus in script events instead of using internal strings
-    * made current co of a player selectable for dialogs
+* Map-Scripting
+    * added condition for terrain destruction
+    * added event for playing cool animations
+    * added event for modify units hp, fuel and ammo. So you can create heal damage or refill events
+    * made current co of a player selectable for script dialogs
     * added terrain modification as script event
-
 # Modding
 * Units got postAction callback gets called after an action for this unit has been performed. This allows you to create units which autohide in forest or similar stuff.
 * Units getBonusOffensive callback. Here you can modify the attack boost for a unit based on position or defender etc. Similar to the CO callback.
@@ -22,3 +25,6 @@
 * fixed a bug making the ai skip your turn or moving multiple units at once etc.
 * fixed co's or units reducing the movement costs over tiles making it impossible to use teleport tiles.
 * fixed a visual glitch with tagpower screens.
+* fixed sensei's cop and scop description
+* fixed ai beeing able to wait on teleport tiles
+* hopefully fixed several bugs when starting a multiplayer game
