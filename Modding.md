@@ -39,9 +39,13 @@ All functions listed under public slots: can be called and used by your modding 
 
 # Action Modding with AI
 Actions starting with the following name need to fullfil the following requirements so the AI will use them:
-ACTION_SUPPORTSINGLE Actions starting with this name must have a another selectable single unit as target. Compare with ACTION_SUPPORTALL_REPAIR
-ACTION_SUPPORTALL Actions starting with this name must have no other options. Compare with ACTION_SUPPORTALL_RATION
-ACTION_PLACE Actions starting with this name must have a single field as target. Compare with ACTION_PLACE_WATERMINE
+* ACTION_SUPPORTSINGLE Actions starting with this name must have a another selectable single unit as target. 
+Compare with ACTION_SUPPORTALL_REPAIR
+* ACTION_SUPPORTALL Actions starting with this name must have no other options. 
+Compare with ACTION_SUPPORTALL_RATION
+* ACTION_PLACE Actions starting with this name must have a single field as target. 
+Compare with ACTION_PLACE_WATERMINE
+
 
 **As a guideline of avaible commands:**
 
