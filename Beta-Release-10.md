@@ -14,6 +14,8 @@
     * added event for modify units hp, fuel and ammo. So you can create heal damage or refill events
     * made current co of a player selectable for script dialogs
     * added terrain modification as script event
+* Fog of Shroud Play Fog of War with a complete stealthed map at the start. You reveal terrain with your units vision range. But you can't attack or capture stuff that is inside the black shroud. This adds an explore part to Advance Wars 
+
 # Modding
 * Units got postAction callback gets called after an action for this unit has been performed. This allows you to create units which autohide in forest or similar stuff.
 * Units getBonusOffensive callback. Here you can modify the attack boost for a unit based on position or defender etc. Similar to the CO callback.
