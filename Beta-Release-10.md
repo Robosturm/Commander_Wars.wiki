@@ -36,3 +36,4 @@
 * hopefully fixed several bugs when starting a multiplayer game
 * fixed amy not getting a discount for heavy hovercrafts
 * fixed several weird interactions between changing rules in the editor and playing the actual map
+* fixed a bug for the following CO's Adam, Conrad, Graves, Mary, Minamoto, Nana, Robo-Andy, Sabaki, Sanjuro, Sasha, Smitan, Sophie after getting attacked their effects get triggered wrongly or not at all.
