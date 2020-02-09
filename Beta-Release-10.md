@@ -26,7 +26,7 @@ In development
 * renames ACTION_REPAR -> ACTION_SUPPORTSINGLE_REPAIR
 * renames ACTION_RATION -> ACTION_SUPPORTALL_RATION
 * AI no uses ACTIONS which start with ACTION_PLACE, ACTION_SUPPORTSINGLE and ACTION_SUPPORTALL for more Information see https://github.com/Robosturm/Commander_Wars/wiki/Modding
-
+* made menu backgrounds, fonts and music moddable.
 
 # Fixed
 * fixed unable to load flares
