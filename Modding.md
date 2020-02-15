@@ -91,3 +91,32 @@ Modify the damage tables for a unit in a single file:
 
     Global["WEAPON_A_AIR_GUN"].damageTable.push(["STEALTHFIGHTER", 150]);
     Global["WEAPON_HOVERVULCAN_CANNON"].damageTable.push(["STEALTHFIGHTER", 150]);
+
+# CSV-Support for Movement and Weapon Tables
+Each column is seperated by a **;** and id's are always treated/converted into upper case words.
+The Header for weapon tables is:
+
+    weaponid;@custom;weaponname;INFANTRY
+    weapon_recon_mg;;;200
+    dummy_weapon;dummy;;100
+
+And the file has to have the name **weapontable.csv** in the folder **resources\scripts\weapons**
+The header line for movement tables is
+
+    movementid;@custom;movementname;PLAINS
+    tire_a;;;1
+    dummy;dummy;;2
+
+Both CSV-Tables have the same order:
+Empty lines have no impact e.g. leave the original value unchanged. -1 stands for unattackable or not possible to be crossed.
+* The first Column is the weapon id or movement id.
+* The seconcd is custom js code for example to add code for making buildings attackable:
+
+
+>     this.getEnviromentDamage = function(enviromentId)
+>     {
+>         return 45;
+>     };
+
+* The third is the ingame name of the weapon or movement.
+* All other columns represent the terrain id or movement id you want to modify.
