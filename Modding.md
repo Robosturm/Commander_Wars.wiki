@@ -98,14 +98,14 @@ The Header for weapon tables is:
 
     weaponid;@custom;weaponname;INFANTRY
     weapon_recon_mg;;;200
-    dummy_weapon;dummy;;100
+    weapon_dummy;;dummy;100
 
 And the file has to have the name **weapontable.csv** in the folder **resources\scripts\weapons**
 The header line for movement tables is
 
     movementid;@custom;movementname;PLAINS
-    tire_a;;;1
-    dummy;dummy;;2
+    move_tire_a;;;1
+    move_dummy;;dummy;2
 
 Both CSV-Tables have the same order:
 Empty lines have no impact e.g. leave the original value unchanged. -1 stands for unattackable or not possible to be crossed.
