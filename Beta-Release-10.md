@@ -36,7 +36,7 @@ In development
 * fixed co's or units reducing the movement costs over tiles making it impossible to use teleport tiles.
 * fixed a visual glitch with tagpower screens.
 * fixed sensei's cop and scop description
-* fixed ai beeing able to wait on teleport tiles
+* fixed ai beeing able to use some actions which couldn't be used in certain situations
 * hopefully fixed several bugs when starting a multiplayer game
 * fixed amy not getting a discount for heavy hovercrafts
 * fixed several weird interactions between changing rules in the editor and playing the actual map
