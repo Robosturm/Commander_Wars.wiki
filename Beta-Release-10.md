@@ -10,9 +10,10 @@ In development
 * improved what the ai captures. Highly increased priority on hqs
 * added multiplayer chat -> with option to send a message to specfic players or teams.
 * added images to the dropdownmenus in script events instead of using internal strings
-* added first co specific units for Andy, Brenner and Waylon
+* added first co specific units for Andy, Brenner, Waylon, Lash
     * Kirovs low spead but high defense bomber
     * Repair Tank repair units for free.
+    * Neo Spider Tank a tank that can move over mountains and most terrains easily -> credits go to Everglass here
 * Fog of Shroud Play Fog of War with a complete stealthed map at the start. You reveal terrain with your units vision range. But you can't attack or capture stuff that is inside the black shroud. This adds an explore part to Advance Wars 
 * Map-Scripting
     * added condition for terrain destruction
