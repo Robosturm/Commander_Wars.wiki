@@ -10,13 +10,16 @@ In development
 * improved what the ai captures. Highly increased priority on hqs
 * added multiplayer chat -> with option to send a message to specfic players or teams.
 * added images to the dropdownmenus in script events instead of using internal strings
+* added first co specific units for Andy, Brenner and Waylon
+    * Kirovs low spead but high defense bomber
+    * Repair Tank repair units for free.
+* Fog of Shroud Play Fog of War with a complete stealthed map at the start. You reveal terrain with your units vision range. But you can't attack or capture stuff that is inside the black shroud. This adds an explore part to Advance Wars 
 * Map-Scripting
     * added condition for terrain destruction
     * added event for playing cool animations
     * added event for modify units hp, fuel and ammo. So you can create heal damage or refill events
     * made current co of a player selectable for script dialogs
     * added terrain modification as script event
-* Fog of Shroud Play Fog of War with a complete stealthed map at the start. You reveal terrain with your units vision range. But you can't attack or capture stuff that is inside the black shroud. This adds an explore part to Advance Wars 
 
 # Modding
 * Units got postAction callback gets called after an action for this unit has been performed. This allows you to create units which autohide in forest or similar stuff.
@@ -25,10 +28,12 @@ In development
 * Units postBattleActions callback. Here you can do unit specific things after a unit attacked or got attacked based on damage or the defender/attacker stats.
 * renames ACTION_REPAR -> ACTION_SUPPORTSINGLE_REPAIR
 * renames ACTION_RATION -> ACTION_SUPPORTALL_RATION
-* AI no uses ACTIONS which start with ACTION_PLACE, ACTION_SUPPORTSINGLE and ACTION_SUPPORTALL for more Information see https://github.com/Robosturm/Commander_Wars/wiki/Modding
+* AI now uses ACTIONS which start with ACTION_PLACE, ACTION_SUPPORTSINGLE and ACTION_SUPPORTALL for more Information see https://github.com/Robosturm/Commander_Wars/wiki/Modding
 * made menu backgrounds, fonts and music moddable.
-* added script variables to player
+* added script variables to player object
 * added csv support for weapon and movement tables see https://github.com/Robosturm/Commander_Wars/wiki/Modding for details
+* removed tons of string lists from co's and replaced them with generic calls. So new units are easily supported by co's. E.g. giving a buff to air units for Eagle or Waylon
+* added two new unit types Infantry and Hovercraft to the unit types list.
 
 # Fixed
 * fixed unable to load flares
@@ -41,3 +46,4 @@ In development
 * fixed amy not getting a discount for heavy hovercrafts
 * fixed several weird interactions between changing rules in the editor and playing the actual map
 * fixed a bug for the following CO's Adam, Conrad, Graves, Mary, Minamoto, Nana, Robo-Andy, Sabaki, Sanjuro, Sasha, Smitan, Sophie after getting attacked their effects get triggered wrongly or not at all.
+* fixed some visual glitches for drop down menus
