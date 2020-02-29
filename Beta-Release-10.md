@@ -10,10 +10,11 @@ In development
 * improved what the ai captures. Highly increased priority on hqs
 * added multiplayer chat -> with option to send a message to specfic players or teams.
 * added images to the dropdownmenus in script events instead of using internal strings
-* added first co specific units for Andy, Brenner, Waylon, Lash
+* added first co specific units for Andy, Brenner, Waylon, Lash, Napoleon
     * Kirovs low spead but high defense bomber
     * Repair Tank repair units for free.
     * Neo Spider Tank a tank that can move over mountains and most terrains easily -> credits go to Everglass here
+    * Iron Shield Generator which is a supportiv unit given a unit an high defense boost for a turn
 * Fog of Shroud Play Fog of War with a complete stealthed map at the start. You reveal terrain with your units vision range. But you can't attack or capture stuff that is inside the black shroud. This adds an explore part to Advance Wars 
 * Map-Scripting
     * added condition for terrain destruction
@@ -21,6 +22,7 @@ In development
     * added event for modify units hp, fuel and ammo. So you can create heal damage or refill events
     * made current co of a player selectable for script dialogs
     * added terrain modification as script event
+* added battleanimations for most metal army units
 
 # Modding
 * Units got postAction callback gets called after an action for this unit has been performed. This allows you to create units which autohide in forest or similar stuff.
