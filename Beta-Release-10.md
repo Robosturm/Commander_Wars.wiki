@@ -50,3 +50,6 @@ In development
 * fixed several weird interactions between changing rules in the editor and playing the actual map
 * fixed a bug for the following CO's Adam, Conrad, Graves, Mary, Minamoto, Nana, Robo-Andy, Sabaki, Sanjuro, Sasha, Smitan, Sophie after getting attacked their effects get triggered wrongly or not at all.
 * fixed some visual glitches for drop down menus
+
+# Other
+* updated from QT-Version 5.12.3 to 5.14.1 increasing stability and performance.
