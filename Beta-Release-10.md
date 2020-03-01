@@ -37,6 +37,7 @@ In development
 * added csv support for weapon and movement tables see https://github.com/Robosturm/Commander_Wars/wiki/Modding for details
 * removed tons of string lists from co's and replaced them with generic calls. So new units are easily supported by co's. E.g. giving a buff to air units for Eagle or Waylon
 * added two new unit types Infantry and Hovercraft to the unit types list.
+* added cloaking to units -> similar to hidding a unit with the difference that the unit auto unstealths after the given number of turns. Allows units to hide for a turn etc. Will be used for some special CO-Units in upcoming releases. A unit can be cloaked and hidden stealthed at the same time e.g- submarines etc.
 
 # Fixed
 * fixed unable to load flares
