@@ -1,6 +1,6 @@
 # Setting up Commander Wars Build for Windows
-* CMake at leasst version 3.1.0
-* Download Qt 5.12.3 (with mingw32) and Qt-Creator 
+* CMake at least version 3.1.0
+* Download Qt 5.14.1 (with mingw32) and Qt-Creator 
 * (Optional) Build SDL2 in the 3rd-Party-Project according to the Oxygine Readme Cmake documentation. Copy the compiled libs to the libs-folder -> not required for windows build normally since i did it before hand.
 * Open the CmakeLists-Project with Qt-Creator. 
 * Select Mingw32 as compiler-toolchain. 
@@ -10,8 +10,8 @@
 
 # Step by Step Setup
 * Download and Install CMake from [CMake](https://cmake.org/download/)
-* Download and Install Qt 5.12.3 from [Qt](https://www.qt.io/) 
-* * Select MingW 7.3.0 32 bit 
+* Download and Install Qt 5.14.1 from [Qt](https://www.qt.io/) 
+* * Select MingW 7.3.0 32 bit or higher
 * * minimum setup for Commander Wars see picutre below
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Setup.png)
 * Restart the PC after installing CMake and Qt.
@@ -20,7 +20,7 @@
 * You may need to add CMake to your Kit
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-CMake-Kit.png)
 * Open the CMake-File of Commander Wars using Open -> File or Project 
-* Next select as Kit Qt 5.12.3 MingW 5.3.0 32Bit. Select the Builds you want and where Qt should build Commander Wars Afterwars press Configure Project
+* Next select as Kit Qt 5.14.1 MingW 7.3.0 32Bit. Select the Builds you want and where Qt should build Commander Wars Afterwars press Configure Project
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Project-Config.png)
 * Go to the Project Setup in Qt
 * * Change the Install Path to whereever you want and where a Compiler has write access -> not a windows path
