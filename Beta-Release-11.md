@@ -1,3 +1,4 @@
+In development
 # Features
 * changed when stealthed units get or are attackable.
 # Modding
