@@ -1,4 +1,5 @@
-In development
+Get it here:
+https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_10
 
 # Features
 * added option for multiple configurations for victory conditions
