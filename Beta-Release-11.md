@@ -4,9 +4,16 @@ In development
 * added an option to disable co-units in the rule selection
 * random maps generation added option to eslect the starting base size.
 
+# UI
+* highly improved drop down menus now overlaying panels instead of partly hiding. Auto selecting if the drop down list is shown on top or bottom
+* added an leave question box to the map editpr
+* added an 1min autosave function to the map editor -> maps gets save under autosave every minute
+
 # Modding
 
 # Fixed
 * AI usage of unloaded units that can move this turn
 * crash when having a map with War of Shroud as default fog rule.
 * fixed visual glitches when rotating or flipping a map in the editor. removed units and parts of buildings remain visible eventhough they don't exist
+* fixed visual glitches happening with replaceTerrain events
+* fixed visual glitch with removing dialog lines in the script editor
