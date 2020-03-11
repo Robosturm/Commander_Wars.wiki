@@ -17,3 +17,5 @@ In development
 * fixed visual glitches when rotating or flipping a map in the editor. removed units and parts of buildings remain visible eventhough they don't exist
 * fixed visual glitches happening with replaceTerrain events
 * fixed visual glitch with removing dialog lines in the script editor
+* fixed some issues when playing a map with co's not avaiable in the current setup
+* fixed some visual glitches happening when scrolling in a panel
