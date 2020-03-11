@@ -2,7 +2,7 @@ In development
 # Features
 * changed when stealthed units are attackable. -> removed indirects from attack list and added a callback so the behaviour can be modded/changed.
 * added an option to disable co-units in the rule selection
-* random maps generation added option to eslect the starting base size.
+* random maps generation added option to select the starting base size.
 
 # UI
 * highly improved drop down menus now overlaying panels instead of partly hiding. Auto selecting if the drop down list is shown on top or bottom
