@@ -6,7 +6,7 @@ In development
 
 # UI
 * highly improved drop down menus now overlaying panels instead of partly hiding. Auto selecting if the drop down list is shown on top or bottom
-* added an leave question box to the map editpr
+* added an leave question box to the map editor, script editor and campaign editor to prevent loosing data by missclicks
 * added an 1min autosave function to the map editor -> maps gets save under autosave every minute
 
 # Modding
