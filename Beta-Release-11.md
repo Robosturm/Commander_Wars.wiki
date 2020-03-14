@@ -3,6 +3,8 @@ In development
 * changed when stealthed units are attackable. -> removed indirects from attack list and added a callback so the behaviour can be modded/changed.
 * added an option to disable co specific units in the rule selection
 * random maps generation added option to select the starting base size.
+* increased ai speed for larger maps. Improved what and how the AI builds units
+* improved moving and zooming the map during ai turns.
 
 # UI
 * highly improved drop down menus now overlaying panels instead of partly hiding. Auto selecting if the drop down list is shown on top or bottom
@@ -11,7 +13,7 @@ In development
 
 # Modding
 
-# Fixed
+# Bug Fixes
 * AI usage of unloaded units that can move this turn
 * crash when having a map with War of Shroud as default fog rule.
 * fixed visual glitches when rotating or flipping a map in the editor. removed units and parts of buildings remain visible eventhough they don't exist
