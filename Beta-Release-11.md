@@ -21,3 +21,4 @@ In development
 * fixed visual glitch with removing dialog lines in the script editor
 * fixed some issues when playing a map with co's not avaiable in the current setup
 * fixed some visual glitches happening when scrolling in a panel
+* fixed a bug appearing with Adam, Conrad, Graves, Mary, Minamotot, Nana, Roboandy, Sabaki, Sanjuro, Sasha, Smitan and Sophie and their Powers or Superpowers
