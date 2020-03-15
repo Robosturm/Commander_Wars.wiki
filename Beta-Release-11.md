@@ -12,6 +12,8 @@ In development
 * added an 1min autosave function to the map editor -> maps gets save under autosave every minute
 
 # Modding
+* stealth attacking mechanics got moddable. Default is direct units can attack ground(infantry, hovercraft, ground) units and air units air units and ships ships.
+* Added option to get the type of an AI/Human controlling a player. Not recommended to use unless you tested it works as intended on multiplayer games.
 
 # Bug Fixes
 * AI usage of unloaded units that can move this turn
