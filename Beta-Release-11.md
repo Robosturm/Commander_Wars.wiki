@@ -14,6 +14,7 @@ In development
 # Modding
 * stealth attacking mechanics got moddable. Default is direct units can attack ground(infantry, hovercraft, ground) units and air units air units and ships ships.
 * Added option to get the type of an AI/Human controlling a player. Not recommended to use unless you tested it works as intended on multiplayer games.
+* Ranking system got moddable check out the file UNITRANKINGSYSTEM.js in the general scripts folder.
 
 # Bug Fixes
 * AI usage of unloaded units that can move this turn
