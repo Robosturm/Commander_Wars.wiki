@@ -11,6 +11,7 @@ In development
 * highly improved drop down menus now overlaying panels instead of partly hiding. Auto selecting if the drop down list is shown on top or bottom
 * added an leave question box to the map editor, script editor and campaign editor to prevent loosing data by missclicks
 * added an 1min autosave function to the map editor -> maps gets save under autosave every minute
+* Unit status icons got an update. Thx Fairy for all the work here.
 
 # Modding
 * stealth attacking mechanics got moddable. Default is direct units can attack ground(infantry, hovercraft, ground) units and air units air units and ships ships.
