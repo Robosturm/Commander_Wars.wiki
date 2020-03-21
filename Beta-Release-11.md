@@ -12,11 +12,13 @@ In development
 * added an leave question box to the map editor, script editor and campaign editor to prevent loosing data by missclicks
 * added an 1min autosave function to the map editor -> maps gets save under autosave every minute
 * Unit status icons got an update. Thx Fairy for all the work here.
+* tooltips are disabled while typing in a message box
 
 # Modding
 * stealth attacking mechanics got moddable. Default is direct units can attack ground(infantry, hovercraft, ground) units and air units air units and ships ships.
 * Added option to get the type of an AI/Human controlling a player. Not recommended to use unless you tested it works as intended on multiplayer games.
 * Ranking system got moddable check out the file UNITRANKINGSYSTEM.js in the general scripts folder.
+* moving animations can now be a single row or 4 rows to work or not existing (hopefully trhe not existing part works. :D)
 
 # Bug Fixes
 * AI usage of unloaded units that can move this turn
@@ -27,3 +29,4 @@ In development
 * fixed some issues when playing a map with co's not avaiable in the current setup
 * fixed some visual glitches happening when scrolling in a panel
 * fixed a bug appearing with Adam, Conrad, Graves, Mary, Minamotot, Nana, Roboandy, Sabaki, Sanjuro, Sasha, Smitan and Sophie and their Powers or Superpowers
+* fixed information key not working probably in multiplayer games
