@@ -15,6 +15,7 @@ In development
 * tooltips are disabled while typing in a message box
 * replaced all fonts with a more fitting one and removed upscaling of fonts
 * updated co-selection
+* updated several ui-things enjoy them.
 
 # Modding
 * stealth attacking mechanics got moddable. Default is direct units can attack ground(infantry, hovercraft, ground) units and air units air units and ships ships.
@@ -29,7 +30,7 @@ In development
 * fixed visual glitches when rotating or flipping a map in the editor. removed units and parts of buildings remain visible eventhough they don't exist
 * fixed visual glitches happening with replaceTerrain events
 * fixed visual glitch with removing dialog lines in the script editor
-* fixed some issues when playing a map with co's not avaiable in the current setup
+* fixed some issues when playing a map with co's not available in the current setup
 * fixed some visual glitches happening when scrolling in a panel
 * fixed a bug appearing with Adam, Conrad, Graves, Mary, Minamotot, Nana, Roboandy, Sabaki, Sanjuro, Sasha, Smitan and Sophie and their Powers or Superpowers
 * fixed information key not working probably in multiplayer games
