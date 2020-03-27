@@ -34,3 +34,6 @@ In development
 * fixed some visual glitches happening when scrolling in a panel
 * fixed a bug appearing with Adam, Conrad, Graves, Mary, Minamotot, Nana, Roboandy, Sabaki, Sanjuro, Sasha, Smitan and Sophie and their Powers or Superpowers
 * fixed information key not working probably in multiplayer games
+* fixed some handling with switching maps made with different mods
+* fixed a bug in battleanimation impact duration
+* fixed a bug with information revealing hidden information to the player. -> Giving hints about hidden/stealthed units
