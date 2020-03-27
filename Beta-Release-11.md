@@ -6,6 +6,7 @@ In development
 * increased ai speed for larger maps. Improved what and how the AI builds units
 * improved moving and zooming the map during ai turns.
 * Game Rule Vision block during fog of war you can now enable vision block so mountains forest etc. Reduce how far a unit can see. Since you can't see over a mountain can you?
+* in case of crashes or other weird events the log output is streamed into the file console.log
 
 # UI
 * highly improved drop down menus now overlaying panels instead of partly hiding. Auto selecting if the drop down list is shown on top or bottom
