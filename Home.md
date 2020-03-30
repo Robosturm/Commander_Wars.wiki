@@ -13,6 +13,8 @@ Or join the Commander Wars Discord Chat Server:
 [Commander Wars Releases](https://github.com/Robosturm/Commander_Wars/releases)
 
 Checkout the Wiki-Pages for each release for screenshots and features of the game
+* [Beta-Release-9](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-11)
+* [Beta-Release-9](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-10)
 * [Beta-Release-9](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-9)
 * [Beta-Release-8](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-8) 
 * [Beta-Release-7](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-7) 
