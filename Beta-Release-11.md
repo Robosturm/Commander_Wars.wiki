@@ -1,4 +1,5 @@
-In development
+Out now get it here:
+[Commander Wars Beta 11](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_11)
 # Features
 * changed when stealthed units are attackable. -> removed indirects from attack list and added a callback so the behaviour can be modded/changed.
 * added an option to disable co specific units in the rule selection
