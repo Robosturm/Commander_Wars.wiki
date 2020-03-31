@@ -96,14 +96,14 @@ Modify the damage tables for a unit in a single file:
 Each column is seperated by a **;** and id's are always treated/converted into upper case words.
 The Header for weapon tables is:
 
-    weaponid;@custom;weaponname;INFANTRY
+    weaponid;weaponname;@custom;INFANTRY
     weapon_recon_mg;;;200
     weapon_dummy;;dummy;100
 
 And the file has to have the name **weapontable.csv** in the folder **resources\scripts\weapons**
 The header line for movement tables is
 
-    movementid;@custom;movementname;PLAINS
+    movementid;movementname;@custom;PLAINS
     move_tire_a;;;1
     move_dummy;;dummy;2
 
