@@ -13,6 +13,7 @@ Out now get it here:
     * Added option to add custom random map generators.
     * Added option to select how much stuff a player owns at the start of a random map
 * added more maps from Advance Wars Darc Conflict -> Thx to Everglass for his work here
+* added script variable support for ingame script and campaign editor
 
 # UI
 * highly improved drop down menus now overlaying panels instead of partly hiding. Auto selecting if the drop down list is shown on top or bottom
