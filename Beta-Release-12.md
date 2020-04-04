@@ -8,5 +8,5 @@ in development
 * changed how folders get loaded to have more things avaible when a mod gets initialy loaded
 * added version control for mods for multiplayer game. Just add "version=String" to the mod.txt file String=is any string you want for version i recommend to use the normal versioning Main.Major.Minor
 
-#Bug Fixes
+# Bug Fixes
 * fixed wrong usage of QTcp-Clients when closing connections leading to crashes.
