@@ -2,6 +2,7 @@ in development
 # Features
 * Resizing a map in the game editor
 * added links to wikipages. Clicking on a terrain/unit etc. no directs you to the given wikipage.
+* changed opengl shader programs from oxygine implementation to qt implementation
  
 # Modding
 * added support for none co/building/unit etc-scripts in the respective folder start the file with two _ e.g. __Custom.js
@@ -10,3 +11,4 @@ in development
 
 # Bug Fixes
 * fixed wrong usage of QTcp-Clients when closing connections leading to crashes.
+* fixed open gl updating when resizing the window
