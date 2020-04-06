@@ -7,6 +7,7 @@ in development
  
 # Modding
 * added support for none co/building/unit etc-scripts in the respective folder start the file with two _ e.g. __Custom.js
+* added modding support for the ressource folders cursor and objects.
 * changed how folders get loaded to have more things avaible when a mod gets initialy loaded
 * added version control for mods for multiplayer game. Just add "version=String" to the mod.txt file String=is any string you want for version i recommend to use the normal versioning Main.Major.Minor
 * added option for 0 or negativ vision. Resulting minimum vision is 0.
