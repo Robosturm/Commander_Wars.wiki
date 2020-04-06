@@ -3,6 +3,7 @@ in development
 * Resizing a map in the game editor
 * added links to wikipages. Clicking on a terrain/unit etc. no directs you to the given wikipage.
 * changed opengl shader programs from oxygine implementation to qt implementation
+* changed how units get trapped when using teleport tiles. Units reveal the trapped unit and won't move over the teleport tile. On top moving over teleport tiles doesn't grant vision contrary to moving over other tiles.
  
 # Modding
 * added support for none co/building/unit etc-scripts in the respective folder start the file with two _ e.g. __Custom.js
