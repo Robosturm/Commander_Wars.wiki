@@ -8,7 +8,9 @@ in development
 * added support for none co/building/unit etc-scripts in the respective folder start the file with two _ e.g. __Custom.js
 * changed how folders get loaded to have more things avaible when a mod gets initialy loaded
 * added version control for mods for multiplayer game. Just add "version=String" to the mod.txt file String=is any string you want for version i recommend to use the normal versioning Main.Major.Minor
+* added option for 0 or negativ vision. Resulting minimum vision is 0.
 
 # Bug Fixes
 * fixed wrong usage of QTcp-Clients when closing connections leading to crashes.
 * fixed open gl updating when resizing the window
+* fixed missing explosion sound for transportplanes explosions
