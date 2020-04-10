@@ -4,6 +4,8 @@ in development
 * added links to wikipages. Clicking on a terrain/unit etc. no directs you to the given wikipage.
 * changed opengl shader programs from oxygine implementation to qt implementation
 * changed how units get trapped when using teleport tiles. Units reveal the trapped unit and won't move over the teleport tile. On top moving over teleport tiles doesn't grant vision contrary to moving over other tiles.
+* enabled multi language support
+    * added clipping of texts to multiple positions
  
 # Modding
 * added support for none co/building/unit etc-scripts in the respective folder start the file with two _ e.g. __Custom.js
@@ -16,3 +18,4 @@ in development
 * fixed wrong usage of QTcp-Clients when closing connections leading to crashes.
 * fixed open gl updating when resizing the window
 * fixed missing explosion sound for transportplanes explosions
+* fixed some interactions with trapping and moving through units having a unit with 0 vision range
