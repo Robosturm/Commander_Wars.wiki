@@ -6,6 +6,9 @@ in development
 * changed how units get trapped when using teleport tiles. Units reveal the trapped unit and won't move over the teleport tile. On top moving over teleport tiles doesn't grant vision contrary to moving over other tiles.
 * enabled multi language support
     * added clipping of texts to multiple positions
+
+# Multiplayer
+* added security checks to verify host and client have the same game version and mods. -> creating a hash over all used javascript files.
  
 # Modding
 * added support for none co/building/unit etc-scripts in the respective folder start the file with two _ e.g. __Custom.js
