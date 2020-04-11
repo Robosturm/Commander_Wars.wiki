@@ -26,6 +26,8 @@ https://doc.qt.io/qt-5/qtlinguist-index.html
 
 https://github.com/Robosturm/Commander_Wars/blob/master/translation/lang_en.ts
 
+Note: If you only download the ts-file. You may get errors that the code files aren't there. You can ignore those errors unless you wanna see the source-files containing the text. If so you need to download the whole repository.
+
 2. Rename the file to your language using the BCP47 naming convention starting with **lang_**
 3. Open the file with Qt-Linguist which should look like this.
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Linguist2.PNG)
