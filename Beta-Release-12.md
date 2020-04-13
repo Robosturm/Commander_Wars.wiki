@@ -22,3 +22,4 @@ in development
 * fixed open gl updating when resizing the window
 * fixed missing explosion sound for transportplanes explosions
 * fixed some interactions with trapping and moving through units having a unit with 0 vision range
+* fixed sandstorm + desert making an artillery a direct unit.
