@@ -56,6 +56,10 @@ Checkout the Wiki-Pages for each release for screenshots and features of the gam
 * * Victory Sentences
 * * Custom scoring S, A, B, C, D Rank for every map (you can set limits for each map yourself or the default will be used)
 * * Graphs showing how the game went
+* replaymenu rewatch a match
+* * and view it from different perspectives
+* * change animation speed / type during the replay
+* * fast forward the replay
 * ingame wiki to show you infos about nearly everything in the game
 * option to give units commands over multiple turns
 * auto continue of capturing for units already capturing saving you a lot of time
