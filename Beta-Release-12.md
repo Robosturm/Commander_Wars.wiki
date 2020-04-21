@@ -10,6 +10,10 @@ in development
 
 # Multiplayer
 * added security checks to verify host and client have the same game version and mods. -> creating a hash over all used javascript files.
+* fixed several possible crashes when starting or finishing a multiplayer game
+* fixed surrendering a game in multiplayer games
+* added sync checks to verify if host and client game are synchron
+* added option for client players to leave the game after getting defeated or surrendered without stopping the game when playing with more than one player
  
 # Modding
 * added support for none co/building/unit etc-scripts in the respective folder start the file with two _ e.g. __Custom.js
@@ -24,3 +28,5 @@ in development
 * fixed missing explosion sound for transportplanes explosions
 * fixed some interactions with trapping and moving through units having a unit with 0 vision range
 * fixed sandstorm + desert making an artillery a direct unit.
+* fixed several possible crashes when starting or finishing a multiplayer game
+* fixed surrendering a game in multiplayer games
