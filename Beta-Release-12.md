@@ -7,13 +7,15 @@ in development
 * enabled multi language support
     * added clipping of texts to multiple positions
 * initial replay a game option
+* added better support for multiplayer games using savegame exchanges. Added permanent day screen block option to deny vision on the other player units added save and exit option to the permanent day screen block.
+* updated some unit texts to get more infos for some units.
 
 # Multiplayer
 * added security checks to verify host and client have the same game version and mods. -> creating a hash over all used javascript files.
 * fixed several possible crashes when starting or finishing a multiplayer game
 * fixed surrendering a game in multiplayer games
 * added sync checks to verify if host and client game are synchron
-* added option for client players to leave the game after getting defeated or surrendered without stopping the game when playing with more than one player
+* added option for client players to leave the game after getting defeated or surrendered without stopping the game when playing with more than one player (Doesn't apply to the host of course)
  
 # Modding
 * added support for none co/building/unit etc-scripts in the respective folder start the file with two _ e.g. __Custom.js
