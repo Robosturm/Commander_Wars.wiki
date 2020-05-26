@@ -9,6 +9,7 @@ in development
 * initial replay a game option
 * added better support for multiplayer games using savegame exchanges. Added permanent day screen block option to deny vision on the other player units added save and exit option to the permanent day screen block.
 * updated some unit texts to get more infos for some units.
+* added option to nickname your own units. Shown to everyone
 
 # Multiplayer
 * added security checks to verify host and client have the same game version and mods. -> creating a hash over all used javascript files.
@@ -32,3 +33,5 @@ in development
 * fixed sandstorm + desert making an artillery a direct unit.
 * fixed several possible crashes when starting or finishing a multiplayer game
 * fixed surrendering a game in multiplayer games
+* fixed some actions not working as indended in multiplayer games
+* fixed delete action was shown eventhough you had no units to apply it on
