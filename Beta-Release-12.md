@@ -10,6 +10,7 @@ in development
 * added better support for multiplayer games using savegame exchanges. Added permanent day screen block option to deny vision on the other player units added save and exit option to the permanent day screen block.
 * updated some unit texts to get more infos for some units.
 * added option to nickname your own units. Shown to everyone
+* added option to disable/close a player on a map allowing you to play a 3 player map as a 2 player map.
 
 # Multiplayer
 * added security checks to verify host and client have the same game version and mods. -> creating a hash over all used javascript files.
