@@ -37,3 +37,4 @@ in development
 * fixed some actions not working as indended in multiplayer games
 * fixed delete action was shown eventhough you had no units to apply it on
 * fixed a bug where the game won't start when using custom co styles for a modded co and disabling the mod afterwards for a time. -> swapping back to the mod restores the old selected styles now as well
+* fixed a bug which didn't snychronize multiplayer random maps when joining the lobby making it impossible to play random maps in multiplayer
