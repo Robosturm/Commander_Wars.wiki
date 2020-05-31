@@ -14,6 +14,7 @@ in development
 * added perk system now you can modify your co's by choosing perks for each co making them more effectiv in battle. This is the same system as you can find in AW DS where it is called skills. However not all skills from there are in the game and you may find some new ones instead.
 * koals d2d and powers are now effect by desert paths/roads (buffed him)
 * enhanced flare animation (Thx to Everglass here)
+* added option to duplicate events and conditions in script editor
 
 # Multiplayer
 * added security checks to verify host and client have the same game version and mods. -> creating a hash over all used javascript files.
