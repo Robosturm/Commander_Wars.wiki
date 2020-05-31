@@ -12,6 +12,8 @@ in development
 * added option to nickname your own units. Shown to everyone
 * added option to disable/close a player on a map allowing you to play a 3 player map as a 2 player map.
 * added perk system now you can modify your co's by choosing perks for each co making them more effectiv in battle. This is the same system as you can find in AW DS where it is called skills. However not all skills from there are in the game and you may find some new ones instead.
+* koals d2d and powers are now effect by desert paths/roads (buffed him)
+* enhanced flare animation (Thx to Everglass here)
 
 # Multiplayer
 * added security checks to verify host and client have the same game version and mods. -> creating a hash over all used javascript files.
@@ -39,3 +41,4 @@ in development
 * fixed delete action was shown eventhough you had no units to apply it on
 * fixed a bug where the game won't start when using custom co styles for a modded co and disabling the mod afterwards for a time. -> swapping back to the mod restores the old selected styles now as well
 * fixed a bug which didn't snychronize multiplayer random maps when joining the lobby making it impossible to play random maps in multiplayer
+* fixed a bug for multiplayer games when starting the game with a single co resulting in a crash
