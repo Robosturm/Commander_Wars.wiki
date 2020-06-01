@@ -1,4 +1,6 @@
-in development
+Released:
+https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_12
+
 # Features
 * Resizing a map in the game editor
 * added links to wikipages. Clicking on a terrain/unit etc. no directs you to the given wikipage.
