@@ -7,7 +7,7 @@ Take a view on the game on [Youtube](https://www.youtube.com/user/Robosturm).
 
 For discussion please take a look at the [Wars World News Forum](https://forums.warsworldnews.com/viewtopic.php?f=37&t=14178) and i hope xenexis won't kill me for that. :D
 Or join the Commander Wars Discord Chat Server:
-* [https://discord.gg/ZqExNgm](https://discord.gg/ZqExNgm) (This is experimental)
+* [https://discord.gg/ZqExNgm](https://discord.gg/ZqExNgm)
 
 ## **Release Site**
 [Commander Wars Releases](https://github.com/Robosturm/Commander_Wars/releases)
