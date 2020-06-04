@@ -13,4 +13,4 @@ In development
 
 # Bug Fixes
 * Com Defender now has the correct name instead of Com Attacker
-* fixed perks giving you a lot of power gain. Whoops.
+* fixed perks giving you a lot of power gain/ reducing the power meter more on co unit lost. Whoops.
