@@ -21,3 +21,4 @@ In development
 * fixed loading of certain savegames and maps
 * fixed loading of certain wikipage icons
 * fixed loading of custom wikipages which overwrite existing pages
+* fixed multiturn planning leading to async games in multiplayer and crashes in replays
