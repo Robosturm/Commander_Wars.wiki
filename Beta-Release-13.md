@@ -10,10 +10,13 @@ In development
 * added a quick selection option to select your prefered advance wars game style in the mod options.
 * option for random co selection to make each co unique
 * improved ai building order greater indirect to direct ratio and less spam of hovercrafts
+* added options for colortables so now you can play with the original AW-Colors for overworld units
+    * see the wikipage for more details, if you want to apply the changes to your mod
 
 # Modding
 * made power gain more easy to mod
     * This requires mods modifying the ACTION_FIRE to update the gainPowerStar -Part check out the base script for that
+* Capture animations need to be reworked if you use them in your mod.
 
 # Bug Fixes
 * Com Defender now has the correct name instead of Com Attacker
