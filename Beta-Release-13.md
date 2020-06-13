@@ -13,6 +13,7 @@ In development
 * added options for colortables so now you can play with the original AW-Colors for overworld units
     * see the wikipage for more details, if you want to apply the changes to your mod
 * added option to auto save the game. Take a look at the optionmenu
+* added flipping of the CO-Info based on the cursor position
 
 # Modding
 * made power gain more easy to mod
