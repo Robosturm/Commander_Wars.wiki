@@ -25,3 +25,4 @@ In development
 * fixed loading of certain wikipage icons
 * fixed loading of custom wikipages which overwrite existing pages
 * fixed multiturn planning leading to async games in multiplayer and crashes in replays
+* fixed to major bugs whihc lead to asynchron multiplayer games, due to generating illegal random numbers
