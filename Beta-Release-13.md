@@ -14,6 +14,14 @@ In development
     * see the wikipage for more details, if you want to apply the changes to your mod
 * added option to auto save the game. Take a look at the optionmenu
 * added flipping of the CO-Info based on the cursor position
+* added option for selecting the max amount of co's shown on the side during a game play
+* added option to show fire of units in range of the current selected unit
+* higly improved generating speed of random maps
+* added option for improved rendering
+* seperated walking animation speed into a seperate value
+* added option for auto saving games in a fixed time cycle
+* added loading screen to random map generation and maybe other things that take some time.
+* improved editor selection view
 
 # Modding
 * made power gain more easy to mod
