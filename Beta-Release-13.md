@@ -21,7 +21,8 @@ In development
 * seperated walking animation speed into a seperate value
 * added option for auto saving games in a fixed time cycle
 * added loading screen to random map generation and maybe other things that take some time.
-* improved editor selection view
+* added Advance Wars like HQ Victory Rule
+* improved opengl rendering
 
 # Modding
 * made power gain more easy to mod
@@ -37,3 +38,4 @@ In development
 * fixed multiturn planning leading to async games in multiplayer and crashes in replays
 * fixed two major bugs which lead to asynchron multiplayer games, due to generating wrong random numbers
 * fixed a bug which made CO Music play from the looping point instead of the start when starting to play a CO-Music. Now it starts at the starts and continues at the looping point.
+* fixed some damage weapons in aw/ds and dc mods not loading
