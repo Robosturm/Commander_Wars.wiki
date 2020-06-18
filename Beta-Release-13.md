@@ -24,8 +24,10 @@ In development
 * added Advance Wars like HQ Victory Rule
 * improved opengl rendering
 * bases can now supply units based on unit types rather than only the construction list allowing them to refill units not producable by the co. E.g Waterplanes get refilled and repaired by airports and temp airports.
+* smoothed map selection and map loading
 
 # Modding
+* you may look at your mod and updating the unit and building sprite
 * made power gain more easy to mod
     * This requires mods modifying the ACTION_FIRE to update the gainPowerStar -Part check out the base script for that
 * Capture animations need to be reworked if you use them in your mod.
