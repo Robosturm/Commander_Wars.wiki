@@ -41,3 +41,4 @@ In development
 * fixed a bug which made CO Music play from the looping point instead of the start when starting to play a CO-Music. Now it starts at the starts and continues at the looping point.
 * fixed some damage weapons in aw/ds and dc mods not loading
 * fixed snow debuf isn't applied on air units moving over roads etc.
+* fixed co styles for jess and hachi not showing up. They're now selectable. Sneaky, sneaky
