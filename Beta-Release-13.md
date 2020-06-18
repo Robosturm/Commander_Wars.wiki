@@ -11,7 +11,7 @@ In development
 * option for random co selection to make each co unique
 * improved ai building order greater indirect to direct ratio and less spam of hovercrafts
 * added options for colortables so now you can play with the original AW-Colors for overworld units
-    * see the wikipage for more details, if you want to apply the changes to your mod
+    * see https://github.com/Robosturm/Commander_Wars/wiki/Commander-Wars-Image-Recoloring for more details, if you want to apply the changes to your mod
 * added option to auto save the game. Take a look at the optionmenu
 * added flipping of the CO-Info based on the cursor position
 * added option for selecting the max amount of co's shown on the side during a game play
