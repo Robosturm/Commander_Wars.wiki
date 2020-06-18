@@ -23,6 +23,7 @@ In development
 * added loading screen to random map generation and maybe other things that take some time.
 * added Advance Wars like HQ Victory Rule
 * improved opengl rendering
+* bases can now supply units based on unit types rather than only the construction list allowing them to refill units not producable by the co. E.g Waterplanes get refilled and repaired by airports and temp airports.
 
 # Modding
 * made power gain more easy to mod
