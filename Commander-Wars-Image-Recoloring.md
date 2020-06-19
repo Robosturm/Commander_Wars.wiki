@@ -48,7 +48,7 @@ Where
 * folder is the path in which the files lay
 * filter is a default string filter e.g. *+mask.png
 * start pixel is currently 2 for units and 20 for buildings
-* colors is the amount of following colors used for refactoring the image. At the moment 6 for units and 4 for buildings.
+* colors is the amount of following colors used for refactoring the image. At the moment 6 for units and 4 for buildings and the next 25 for battleanimations.
 Note: The command will not create a backup of the files!!!!
 
 
