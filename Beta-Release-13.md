@@ -25,12 +25,15 @@ In development
 * improved opengl rendering
 * bases can now supply units based on unit types rather than only the construction list allowing them to refill units not producable by the co. E.g Waterplanes get refilled and repaired by airports and temp airports.
 * smoothed map selection and map loading
+* added firerange cursor for indirect units
+* added aw dc and aw ds weather mod
 
 # Modding
 * you may look at your mod and updating the unit and building sprite
 * made power gain more easy to mod
     * This requires mods modifying the ACTION_FIRE to update the gainPowerStar -Part check out the base script for that
 * Capture animations need to be reworked if you use them in your mod.
+* reworked how co's get weather immnunity check out the new function for co's and perks
 
 # Bug Fixes
 * Com Defender now has the correct name instead of Com Attacker
