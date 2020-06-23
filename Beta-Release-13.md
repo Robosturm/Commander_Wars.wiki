@@ -34,6 +34,11 @@ In development
     * This requires mods modifying the ACTION_FIRE to update the gainPowerStar -Part check out the base script for that
 * Capture animations need to be reworked if you use them in your mod.
 * reworked how co's get weather immnunity check out the new function for co's and perks
+* For Powers and Superpowers of CO's the following three lines can be removed from the activate function. The game now automatically starts the power theme of the co instead.
+
+        audio.clearPlayList();
+        CO_VARLOT.loadCOMusic(co);
+        audio.playRandom();
 
 # Bug Fixes
 * Com Defender now has the correct name instead of Com Attacker
