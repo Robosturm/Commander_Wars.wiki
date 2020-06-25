@@ -53,3 +53,4 @@ In development
 * fixed snow debuf isn't applied on air units moving over roads etc.
 * fixed co styles for jess and hachi not showing up. They're now selectable. Sneaky, sneaky
 * fixed buildings having more than 100 HP but not beeing visible in the game.
+* fixed mouse cursor not hovering the first item when opening an ingame menu
