@@ -1,4 +1,4 @@
-In development
+Released get it here https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_13
 
 # Features
 * reworked layout for attack log
