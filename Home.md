@@ -13,9 +13,9 @@ Or join the Commander Wars Discord Chat Server:
 [Commander Wars Releases](https://github.com/Robosturm/Commander_Wars/releases)
 
 Checkout the Wiki-Pages for each release for screenshots and features of the game
+* [Beta-Release-13](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-13)
 * [Beta-Release-12](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-12)
 * [Beta-Release-11](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-11)
-* [Beta-Release-10](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-10) 
 
 ## **Fan made Commander Wars Mods**
 
