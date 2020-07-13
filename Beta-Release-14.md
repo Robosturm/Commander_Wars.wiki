@@ -4,8 +4,16 @@ In development
 * attacker log no shows question marks for attack position. If the player couldn't see the tile during the attack
 * attack log und unit info now show buildings beneath units
 * reworked which buildings and counts are shown during map preview. Buildings not on the map are now not shown.
+* added option to select how the ingame co info is shown right/left or flipping
+* Neotanks have a complete battleanimtion set for moving in stopping and attacking air, ground units or infantries on mountains. 👍 
 # Modding
 * added option for unselectable perks to perk scripts
+* added option for modding in custom unit types in addition to the existing tank, infantry etc.
 
 # Bug Fix
 * Fixed saving a map scripts previous loaded from a map script in the editor
+* fixed scaling of submarine sprites
+* fixed recon damage against anti-tanks
+* added hotfix for old graphic cards rendering as default
+* fixed random co's not beeing the same in multiplayer games
+* fixed not saving and loading of the window position of CoW. Now the Window pops up at the last used position when closing the game.
