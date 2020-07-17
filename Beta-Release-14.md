@@ -9,7 +9,10 @@ In development
 # Modding
 * added option for unselectable perks to perk scripts
 * added option for modding in custom unit types in addition to the existing tank, infantry etc.
-
+* added a couple of new events for scripting
+    * change owner of units and buildings
+    * change team of a player
+    * spawn a building
 # Bug Fix
 * Fixed saving a map scripts previous loaded from a map script in the editor
 * fixed scaling of submarine sprites
