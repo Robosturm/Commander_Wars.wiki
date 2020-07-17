@@ -17,3 +17,5 @@ In development
 * added hotfix for old graphic cards rendering as default
 * fixed random co's not beeing the same in multiplayer games
 * fixed not saving and loading of the window position of CoW. Now the Window pops up at the last used position when closing the game.
+* fixed some crashes when ending a game
+* fixed a crash when using immdeiate start in script editor for maps not using a campaign
