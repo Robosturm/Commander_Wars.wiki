@@ -24,3 +24,4 @@ In development
 * fixed a crash when using immdeiate start in script editor for maps not using a campaign
 * fixed script event capture building for neutral buildings
 * improved selection for in area events avoiding to configure it in a way which leads to a none working script
+* fixed joining onto a co unit is now possible
