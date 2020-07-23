@@ -5,7 +5,8 @@ In development
 * attack log und unit info now show buildings beneath units
 * reworked which buildings and counts are shown during map preview. Buildings not on the map are now not shown.
 * added option to select how the ingame co info is shown right/left or flipping
-* Neotanks have a complete battleanimtion set for moving in stopping and attacking air, ground units or infantries on mountains. 👍 
+* Neotanks, Heavy/Medium Tanks, Recons have a complete battleanimtion set for moving in stopping and attacking air, ground units or infantries on mountains. 👍 
+* added option to save a campaign and load a campaign outside of a map
 # Modding
 * added option for unselectable perks to perk scripts
 * added option for modding in custom unit types in addition to the existing tank, infantry etc.
@@ -25,3 +26,4 @@ In development
 * fixed script event capture building for neutral buildings
 * improved selection for in area events avoiding to configure it in a way which leads to a none working script
 * fixed joining onto a co unit is now possible
+* fixed a bug with maximum shown co player infos
