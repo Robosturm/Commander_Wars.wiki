@@ -14,6 +14,7 @@ In development
     * change owner of units and buildings
     * change team of a player
     * spawn a building
+* added a new mod which allows players to transfer a unit to an ally player. The action will only be used by human players
 # Bug Fix
 * Fixed saving a map scripts previous loaded from a map script in the editor
 * fixed scaling of submarine sprites
