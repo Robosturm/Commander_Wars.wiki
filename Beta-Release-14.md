@@ -7,6 +7,8 @@ In development
 * added option to select how the ingame co info is shown right/left or flipping
 * Neotanks, Heavy/Medium Tanks, Recons have a complete battleanimtion set for moving in stopping and attacking air, ground units or infantries on mountains. 👍 
 * added option to save a campaign and load a campaign outside of a map
+* added option to modify power bar chargerate
+* added new bannlist to bann actions and perks
 # Modding
 * added option for unselectable perks to perk scripts
 * added option for modding in custom unit types in addition to the existing tank, infantry etc.
