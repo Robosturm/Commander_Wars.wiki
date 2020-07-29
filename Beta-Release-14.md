@@ -30,3 +30,4 @@ In development
 * improved selection for in area events avoiding to configure it in a way which leads to a none working script
 * fixed joining onto a co unit is now possible
 * fixed a bug with maximum shown co player infos
+* fixed a bug which causes crashes when images aren't found
