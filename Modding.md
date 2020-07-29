@@ -32,6 +32,12 @@ This is a list of global objects that are additionally provided by the game in a
 * audio -> the audio engine use it to play cool sounds and music. Let's rock.
 * globals -> variable containing static functions provided to the engine -> like randInt
 * Global -> pointer object to the global javascript object which owns everything
+    * Using this object is key to access certain information from anywhere in the game.
+The object contains all loaded javascripts in a table accessing one of the scripts can be done by the following line:
+    Global["INFANTRY"]
+    * This would give you the infantry script functions into your hand and allows you to access all functions of that object.
+For example the following code would access the static unit type of a given unit id:
+    Global[unitId].getUnitType()
 
 # What functions of the C++ Engine are avaible.
 Take a look at the header of the object you want to use, e.g game/unit.h for units.
