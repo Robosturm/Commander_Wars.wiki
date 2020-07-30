@@ -31,3 +31,5 @@ In development
 * fixed joining onto a co unit is now possible
 * fixed a bug with maximum shown co player infos
 * fixed a bug which causes crashes when images aren't found
+* fixed amy's defense boost not getting applied correctly at the borders of her co-zone.
+* fixed alexanders cop never worked. The implementation is hiding.
