@@ -36,3 +36,4 @@ In development
 * fixed amy's defense boost not getting applied correctly at the borders of her co-zone.
 * fixed alexanders cop never worked. The implementation was hiding.
 * fixed a multiplayer bug causing asynchron games due to having different game speeds on host and client side.
+* fixed a crash when importing maps from aw bw
