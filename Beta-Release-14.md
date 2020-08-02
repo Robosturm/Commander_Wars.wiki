@@ -9,14 +9,16 @@ In development
 * added option to save a campaign and load a campaign outside of a map
 * added option to modify power bar chargerate
 * added new bannlist to bann actions and perks
-# Modding
-* added option for unselectable perks to perk scripts
-* added option for modding in custom unit types in addition to the existing tank, infantry etc.
 * added a couple of new events for scripting
     * change owner of units and buildings
     * change team of a player
     * spawn a building
 * added a new mod which allows players to transfer a unit to an ally player. The action will only be used by human players
+
+# Modding
+* added option for unselectable perks to perk scripts
+* added option for modding in custom unit types in addition to the existing tank, infantry etc.
+
 # Bug Fix
 * Fixed saving a map scripts previous loaded from a map script in the editor
 * fixed scaling of submarine sprites
@@ -32,5 +34,5 @@ In development
 * fixed a bug with maximum shown co player infos
 * fixed a bug which causes crashes when images aren't found
 * fixed amy's defense boost not getting applied correctly at the borders of her co-zone.
-* fixed alexanders cop never worked. The implementation is hiding.
+* fixed alexanders cop never worked. The implementation was hiding.
 * fixed a multiplayer bug causing asynchron games due to having different game speeds on host and client side.
