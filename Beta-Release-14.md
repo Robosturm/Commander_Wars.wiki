@@ -38,3 +38,4 @@ In development
 * fixed alexanders cop never worked. The implementation was hiding.
 * fixed a multiplayer bug causing asynchron games due to having different game speeds on host and client side.
 * fixed a crash when importing maps from aw bw
+* fixed a rare bug causing to select the wrong weapon for units.
