@@ -15,6 +15,8 @@ In development
     * spawn a building
 * added a new mod which allows players to transfer a unit to an ally player. The action will only be used by human players
 * tuned down how much indirects the ai builds
+* added cross marker for ai attacks
+* improved graphics for co's. Thx for that chopper385
 
 # Modding
 * added option for unselectable perks to perk scripts
@@ -39,3 +41,7 @@ In development
 * fixed a multiplayer bug causing asynchron games due to having different game speeds on host and client side.
 * fixed a crash when importing maps from aw bw
 * fixed a rare bug causing to select the wrong weapon for units.
+* fixed possible crashes for empty menus
+* fixed a couple of texts
+* fixed ai attacking neutral terrain in multiplayer after reloading a savegame
+* added missing map Great Sea Battle
