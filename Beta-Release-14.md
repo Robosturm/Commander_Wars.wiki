@@ -13,6 +13,7 @@ In development
     * change owner of units and buildings
     * change team of a player
     * spawn a building
+    * center the map on a given tile
 * added a new mod which allows players to transfer a unit to an ally player. The action will only be used by human players
 * tuned down how much indirects the ai builds
 * added cross marker for ai attacks
