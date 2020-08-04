@@ -51,3 +51,4 @@ First value is the short string of the army and second is the short army string 
 * fixed a couple of texts
 * fixed ai attacking neutral terrain in multiplayer after reloading a savegame
 * added missing map Great Sea Battle
+* fixed several typos in the CO-Descriptions. Thx Danmark for your work here. :)
