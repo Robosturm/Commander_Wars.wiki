@@ -21,7 +21,13 @@ In development
 # Modding
 * added option for unselectable perks to perk scripts
 * added option for modding in custom unit types in addition to the existing tank, infantry etc.
-
+* reworked how army dependend sprites are selected
+    * you may stay with the current implentation or upgrade to the new one. Using the new one makes it easier to make compatible mods.
+if you wanna upgrade simply remove the old implementation and add a line like this similar to how tagpowers are extended.
+First value is the short string of the army and second is the short army string used in the sprite name.:
+    
+    INFANTRY.push(["dt", "dt"]
+ 
 # Bug Fix
 * Fixed saving a map scripts previous loaded from a map script in the editor
 * fixed scaling of submarine sprites
