@@ -26,7 +26,7 @@ In development
 if you wanna upgrade simply remove the old implementation and add a line like this similar to how tagpowers are extended.
 First value is the short string of the army and second is the short army string used in the sprite name.:
     
-    INFANTRY.push(["dt", "dt"]
+    INFANTRY.push(["dt", "dt"]);
  
 # Bug Fix
 * Fixed saving a map scripts previous loaded from a map script in the editor
