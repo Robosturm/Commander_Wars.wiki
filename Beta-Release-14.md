@@ -5,7 +5,7 @@ In development
 * attack log und unit info now show buildings beneath units
 * reworked which buildings and counts are shown during map preview. Buildings not on the map are now not shown.
 * added option to select how the ingame co info is shown right/left or flipping
-* Neotanks, Heavy/Medium Tanks, Recons, Light Tanks have a complete battleanimtion set for moving in stopping and attacking air, ground units or infantries on mountains. 👍 
+* Neotanks, Heavy/Medium Tanks, Recons, Light Tanks, Mech have a complete battleanimtion set for moving in stopping and attacking air, ground units or infantries on mountains. 👍 
 * added option to save a campaign and load a campaign outside of a map
 * added option to modify power bar chargerate
 * added new bannlist to bann actions and perks
@@ -54,3 +54,4 @@ First value is the short string of the army and second is the short army string 
 * fixed ai attacking neutral terrain in multiplayer after reloading a savegame
 * added missing map Great Sea Battle
 * fixed several typos in the CO-Descriptions. Thx Danmark for your work here. :)
+* fixed a bug causing certain perks to be applied for all players instead of the choosen co.
