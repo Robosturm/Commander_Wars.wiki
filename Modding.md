@@ -129,3 +129,15 @@ Empty lines have no impact e.g. leave the original value unchanged. -1 stands fo
 
 * The third is the ingame name of the weapon or movement.
 * All other columns represent the terrain id or movement id you want to modify.
+
+**Modding Gamerules**
+Modding in a new game rule requires some extra infos. 
+Modding in is similar to how new victory rules are modded. 
+The main difference is that is that the script folder is rules and the base object is gamerule.js.
+But the most important part is gamerules do nothing by themself. It's up to you to use them.
+The first thing you need to know is how to get the infos about the selected rule setup. This can be done with the following lines of code:
+
+>    var rules = map.getGameRules();
+>    var rule = rules.getGameRule("RuleName");
+
+Next you can read the script variables from the rule object as usual and enable, disable and execute code based on those variables.
