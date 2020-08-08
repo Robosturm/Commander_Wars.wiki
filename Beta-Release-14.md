@@ -18,6 +18,7 @@ In development
 * tuned down how much indirects the ai builds
 * added cross marker for ai attacks
 * improved graphics for co's. Thx for that chopper385
+* updated aw2-terrain image mod to support desert and snow tiles. Thx for that laxative
 
 # Modding
 * added option for unselectable perks to perk scripts
