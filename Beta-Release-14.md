@@ -19,6 +19,7 @@ In development
 * added cross marker for ai attacks
 * improved graphics for co's. Thx for that chopper385
 * updated aw2-terrain image mod to support desert and snow tiles. Thx for that laxative
+* new mod bringing back an 10 year old Commander Wars idea. The weapon triangle for a couple of units of the same price. Mainly making sea and air battles more interesting since the dominant unit of each type gets a unit which counters it.
 
 # Modding
 * added option for unselectable perks to perk scripts
