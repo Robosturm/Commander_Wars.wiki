@@ -14,6 +14,7 @@ In development
     * change team of a player
     * spawn a building
     * center the map on a given tile
+    * play a sound
 * added a new mod which allows players to transfer a unit to an ally player. The action will only be used by human players
 * tuned down how much indirects the ai builds
 * added cross marker for ai attacks
@@ -21,6 +22,9 @@ In development
 * updated aw2-terrain image mod to support desert and snow tiles. Thx for that laxative
 * improved overworld unit spruites. Thx for that Everglass
 * new mod bringing back an 10 year old Commander Wars idea. The weapon triangle for a couple of units of the same price. Mainly making sea and air battles more interesting since the dominant unit of each type gets a unit which counters it.
+* new teal isles co walter
+    * added option to make perks and co's with perfect hp vision (allowing you to see the exact hp of a unit) This is still countered by sonja's hp hidding skills
+* new mode for changing the unit icons for hp ammo etc to original aw style. Thx for the work Clockmaster Blitzkrieg
 
 # Modding
 * added option for unselectable perks to perk scripts
