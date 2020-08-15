@@ -64,3 +64,4 @@ First value is the short string of the army and second is the short army string 
 * fixed a bug causing certain perks to be applied for all players instead of the choosen co.
 * fixed a bug which makes aw campasign maps unplayable with turn or building limits.
 * fixed transferring maps and scripts in multiplayer games
+* fixed  wrongly shown co face in game for power and funds sidebar
