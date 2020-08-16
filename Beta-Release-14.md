@@ -1,4 +1,4 @@
-In development
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_14
 
 # Features
 * attacker log no shows question marks for attack position. If the player couldn't see the tile during the attack
