@@ -1,6 +1,8 @@
 In development
 
-# Enhancements
+# Features
+* added an auto camera following while ai/other network players performs actions
+* improved and loading speed and removed loading screen during map selection
 * updated mine sprites to look aw dc like. Thx to ballin for that
 * added facial expression to a couple of aw dc co's. Thx to chopper 385 for that.
 
