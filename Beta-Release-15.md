@@ -13,3 +13,5 @@ In development
 * AW-Terrain Image mod hotfix is part of the normal release
 * Joey First-Strike COP works again as intended
 * fixed counter attacks against stealth bombers while stealthed
+* fixed ozzy and adam counter damage/defense calculations
+* fixed metal army submarine sprite
