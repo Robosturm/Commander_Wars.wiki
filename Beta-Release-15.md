@@ -16,3 +16,4 @@ In development
 * fixed counter attacks against stealth bombers while stealthed
 * fixed ozzy and adam counter damage/defense calculations
 * fixed metal army submarine sprite
+* fixed closed player ai doesn't work as intended
