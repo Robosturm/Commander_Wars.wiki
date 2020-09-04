@@ -5,6 +5,7 @@ In development
 * improved and loading speed and removed loading screen during map selection
 * updated mine sprites to look aw dc like. Thx to ballin for that
 * added facial expression to a couple of aw dc co's. Thx to chopper 385 for that.
+* optimized unit and terrain sorting for pages and the editor. As well as added option to mod the soorting order
 
 # Modding
 * added option to do startOfTurn stuff for a player
@@ -18,3 +19,5 @@ In development
 * fixed metal army submarine sprite
 * fixed a bugh which leads to attackers dealing damage as if they have 1HP less in certain scenarios.
 * fixed closed player ai doesn't work as intended
+* fixed grits debuff to be applied to all direct units except infantry
+* fixed csv weapon importer column custom for mods 
