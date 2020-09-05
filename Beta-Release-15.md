@@ -21,3 +21,6 @@ In development
 * fixed closed player ai doesn't work as intended
 * fixed grits debuff to be applied to all direct units except infantry
 * fixed csv weapon importer column custom for mods 
+
+# Other stuff
+* added support for a linux build. Thx to Koi-Koi here.
