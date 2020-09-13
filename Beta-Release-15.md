@@ -8,6 +8,7 @@ In development
 * optimized unit and terrain sorting for pages and the editor. As well as added option to mod the soorting order
 * initial version for hosting a dedicated server
 * added option to select generic scripts for a map during rule selection for a map
+* improved rendering to further reduce/remove pixel errors
 
 # Modding
 * added option to do startOfTurn stuff for a player
