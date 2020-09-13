@@ -13,6 +13,7 @@ In development
 # Modding
 * added option to do startOfTurn stuff for a player
 * added option to mod when a trap gets activated. Checkout the action trap for more details
+* added option to mod in base terrain scaling (may not work for all positions yet)
 
 # Bug Fixes
 * AW-Terrain Image mod hotfix is part of the normal release
