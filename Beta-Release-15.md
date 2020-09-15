@@ -12,6 +12,7 @@ In development
 
 # Modding
 * added option to do startOfTurn stuff for a player
+* added option to make standng unit aniamtions for different armies more cross mod compatible check out infantry.js files etc.
 * added option to mod when a trap gets activated. Checkout the action trap for more details
 * added option to mod in base terrain scaling (may not work for all positions yet)
 
@@ -25,6 +26,7 @@ In development
 * fixed closed player ai doesn't work as intended
 * fixed grits debuff to be applied to all direct units except infantry
 * fixed csv weapon importer column custom for mods 
+* fixed some co-zone buffs not showing up in the wiki for some co's like jake, olaf etc.
 
 # Other stuff
 * added support for a linux build. Thx to Koi-Koi here.
