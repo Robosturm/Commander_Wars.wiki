@@ -16,6 +16,7 @@ In development
 * added option to mod when a trap gets activated. Checkout the action trap for more details
 * added option to mod in base terrain scaling (may not work for all positions yet)
 * increased modding options for co's
+* improved modding options for building lists over multiple mods
 
 # Bug Fixes
 * AW-Terrain Image mod hotfix is part of the normal release
