@@ -15,6 +15,7 @@ In development
 * added option to make standng unit aniamtions for different armies more cross mod compatible check out infantry.js files etc.
 * added option to mod when a trap gets activated. Checkout the action trap for more details
 * added option to mod in base terrain scaling (may not work for all positions yet)
+* increased modding options for co's
 
 # Bug Fixes
 * AW-Terrain Image mod hotfix is part of the normal release
