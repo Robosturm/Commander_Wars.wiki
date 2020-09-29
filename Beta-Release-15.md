@@ -30,6 +30,9 @@ In development
 * fixed csv weapon importer column custom for mods 
 * fixed some co-zone buffs not showing up in the wiki for some co's like jake, olaf etc.
 * fixed clients beeing able to swap co's when continuing a savegame
+* fixed robo andy activating healing and damaging ability at the same attack.
+
+* several minor typo fixes
 
 # Other stuff
 * added support for a linux build. Thx to Koi-Koi here.
