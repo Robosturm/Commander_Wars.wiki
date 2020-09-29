@@ -17,6 +17,7 @@ In development
 * added option to mod in base terrain scaling (may not work for all positions yet)
 * increased modding options for co's
 * improved modding options for building lists over multiple mods
+* added support for inserting values in description texts  so the implementation and the description are consistent. See Kanbei, Colin etc. for an example.
 
 # Bug Fixes
 * AW-Terrain Image mod hotfix is part of the normal release
