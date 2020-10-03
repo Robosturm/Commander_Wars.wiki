@@ -9,6 +9,8 @@ In development
 * initial version for hosting a dedicated server
 * added option to select generic scripts for a map during rule selection for a map
 * improved rendering to further reduce/remove pixel errors
+* support for a secondary key assignement.
+* new vanilla mod for negativ perks
 
 # Modding
 * added option to do startOfTurn stuff for a player
@@ -31,7 +33,7 @@ In development
 * fixed csv weapon importer column custom for mods 
 * fixed some co-zone buffs not showing up in the wiki for some co's like jake, olaf etc.
 * fixed clients beeing able to swap co's when continuing a savegame
-* fixed robo andy activating healing and damaging ability at the same attack.
+* fixed robo-andy activating healing and damaging ability at the same attack.
 
 * several minor typo fixes
 
