@@ -1,5 +1,34 @@
 # Disclaimer
-A game server will not make it into the game till Beta Release 4 or even later.
+
+# Dedicated Server Support
+With Beta Release 15 Commander Wars supports hosting a dedicated server.
+This faction will deal with the features of this server and setting it up.
+For starting a dedicated server. You can go to the option menu and select the server checkbox.
+Starting the game again will launch the server which listens on the given server port and all available tcp/ip connections.
+The server will support starting as games with any of the mods in the mods folder. However the server should always be started with no mods active.
+For a better performance it's recommended to start the server with "-noui" as argument. This will disable the graphic updates for the game reducing the cpu/gpu overhead of the server.
+
+How does hosting a game on a server works?
+Once a client decides to start a game on the server. 
+A slave-game in a new window with disabled ui will be started. 
+This slave game will load all require mods and handle the game progress.
+Players will be connected via the server with this slave.
+Despite the routing of the data. Server games and hosting a local multiplayer game behave the same.
+
+Currently no user data is supported or saved on the server.
+For bug detection each spawned slave game will create a log file which is the same as local log files.
+
+It's possible to create a seperate server-exe however for simplicity reasons i didn't create one right now.
+
+# Password safety
+Commander Wars always crypts passwords using a Sha3 512 Cryptic Hash.
+Passwords are always transmitted as this hash. Preventing anyone from getting the original password.
+The implementation for passwords can be found here:
+https://github.com/Robosturm/Commander_Wars/blob/master/multiplayer/password.cpp
+Please refer to the QT documentation for hashes here:
+https://doc.qt.io/qt-5/qcryptographichash.html
+or wikipedia here:
+https://de.wikipedia.org/wiki/SHA-3
 
 # General Multiplayer behaviour
 The game automatically checks if a client has the same game version and mods loaded. If one or both are different the game automatically disconnects from the server game.
