@@ -11,6 +11,9 @@ In development
 * improved rendering to further reduce/remove pixel errors
 * support for a secondary key assignement.
 * new vanilla mod for negativ perks
+* option for selection the army of a player
+--> for modding provide an image named icon_ + Army name in the images/game folder of your mode and extend the PLAYER.armies array. :)
+* and a lot more i guess
 
 # Modding
 * added option to do startOfTurn stuff for a player
@@ -34,7 +37,6 @@ In development
 * fixed some co-zone buffs not showing up in the wiki for some co's like jake, olaf etc.
 * fixed clients beeing able to swap co's when continuing a savegame
 * fixed robo-andy activating healing and damaging ability at the same attack.
-
 * several minor typo fixes
 
 # Other stuff
