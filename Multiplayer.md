@@ -71,7 +71,8 @@ Note: A game is only stored at the client or host who wants to save the game.
     2. Write ping "IP-Adresse" and replace "IP-Adresse" with the IP-Adresse of your friend.
     3. Press enter. If you recieve only timeout pings. You should use a Virtual-Lan Tool like Hamachi.
 3. I can ping my friend but i can't connect to him. What can i do?
-    Check if Commander Wars is in the execption list for incoming connections of your windows firewall on both Computers.
+    1. Check if Commander Wars is in the execption list for incoming connections of your windows firewall on both Computers.
+    2. Try to change the Local-Gameport for Commander Wars from 9001 to something else greater than 1000. Note: For all players the port must be    the same.
 4. Can i play with mods or/and with different gameversions?
     You can play Commander Wars with any mods in multiplayer as long as both players have the same mods active else the connection will fail.
     You can't play a multiplayer game with different gameversions though.
