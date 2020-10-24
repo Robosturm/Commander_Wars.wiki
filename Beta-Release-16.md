@@ -1,6 +1,9 @@
 # Features
 * improved ai speed
 * added partol ai stance for map editor units
+* added gamerule to enable/disable resupply of material via apc's/buildings etc. 
+   -> Disabled by default
+   -> removed disabled resupply material from aw dc unit mod. -> Set it up via the rules instead
 
 # Bug Fixes
 * fixed transfer unit mod
@@ -10,3 +13,5 @@
 * fixed ai can stay on teleport tiles with transport units
 * fixed some ai cheating mechanism and improved silo usage of the ai
 * fixed some ui crashes and fixed some ui bugs
+* fixed power charging with charge rates smaller 1
+* fixed select all button for perk bann list
