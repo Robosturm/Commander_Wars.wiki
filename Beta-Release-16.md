@@ -1,9 +1,10 @@
 # Features
 * improved ai speed
-* added partol ai stance for map editor units
+* added patrol ai stance for map editor units
 * added gamerule to enable/disable resupply of material via apc's/buildings etc. 
    -> Disabled by default
    -> removed disabled resupply material from aw dc unit mod. -> Set it up via the rules instead
+* added achievement system and achievements. (and yes you can mod in new ones)
 
 # Bug Fixes
 * fixed transfer unit mod
