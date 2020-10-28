@@ -19,3 +19,4 @@
 * fixed power charging with charge rates smaller 1
 * fixed select all button for perk bann list
 * fixed aw dc weather mod now reduces the max movement points by 1 instead of increasing movement costs per terrain
+* fixed rare crashes caused by bad oxygine intrusive_pointer design
