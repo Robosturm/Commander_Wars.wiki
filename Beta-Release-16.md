@@ -5,6 +5,8 @@
    -> Disabled by default
    -> removed disabled resupply material from aw dc unit mod. -> Set it up via the rules instead
 * added achievement system and achievements. (and yes you can mod in new ones)
+* added keys for navigating in the editor selection panel
+* improved how jumping to next unit/building works.
 
 # Bug Fixes
 * fixed transfer unit mod
@@ -16,3 +18,4 @@
 * fixed some ui crashes and fixed some ui bugs
 * fixed power charging with charge rates smaller 1
 * fixed select all button for perk bann list
+* fixed aw dc weather mod now reduces the max movement points by 1 instead of increasing movement costs per terrain
