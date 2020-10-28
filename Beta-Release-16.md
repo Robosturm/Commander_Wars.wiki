@@ -7,6 +7,7 @@
 * added achievement system and achievements. (and yes you can mod in new ones)
 * added keys for navigating in the editor selection panel
 * improved how jumping to next unit/building works.
+* new icons for some ingame menus -> Thx DerpyKong
 
 # Bug Fixes
 * fixed transfer unit mod
