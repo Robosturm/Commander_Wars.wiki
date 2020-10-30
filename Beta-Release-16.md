@@ -5,6 +5,7 @@
    -> Disabled by default
    -> removed disabled resupply material from aw dc unit mod. -> Set it up via the rules instead
 * added achievement system and achievements. (and yes you can mod in new ones)
+    * take a look here for modding: https://github.com/Robosturm/Commander_Wars/wiki/Modding-Achievementsystem
 * added keys for navigating in the editor selection panel
 * improved how jumping to next unit/building works.
 * new icons for some ingame menus -> Thx DerpyKong
