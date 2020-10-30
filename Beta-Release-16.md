@@ -1,5 +1,6 @@
 # Features
 * improved ai speed
+* ai now uses flares
 * added patrol ai stance for map editor units
 * added gamerule to enable/disable resupply of material via apc's/buildings etc. 
    -> Disabled by default
