@@ -1,4 +1,4 @@
-In development
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_15
 
 # Features
 * added an auto camera following while ai/other network players performs actions
