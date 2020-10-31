@@ -13,6 +13,8 @@ Or join the Commander Wars Discord Chat Server:
 [Commander Wars Releases](https://github.com/Robosturm/Commander_Wars/releases)
 
 Checkout the Wiki-Pages for each release for screenshots and features of the game
+* [Beta-Release-16](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-16)
+* [Beta-Release-15](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-15)
 * [Beta-Release-14](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-14)
 * [Beta-Release-13](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-13)
 * [Beta-Release-12](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-12)
@@ -89,6 +91,6 @@ Commander Wars adds a huge part of modding support by using Qt's JavaScript Engi
 See [Modding](https://github.com/Robosturm/Commander_Wars/wiki/Modding) and [Game Scripts](https://github.com/Robosturm/Commander_Wars/wiki/Game-Scripts)  for Inspirations
 
 ## **Development**
-Commander Wars is developped with Qt 5.14.1 [Qt Creator and Qt Download](https://www.qt.io/download) (download from Qt-Homepage required) and oxygine framework(part of the repository)
+Commander Wars is developped with Qt 5.15.0 [Qt Creator and Qt Download](https://www.qt.io/download) (download from Qt-Homepage required) and oxygine framework(part of the repository)
 See [Build-Infrastructure ](https://github.com/Robosturm/Commander_Wars/wiki/Build-Infrastructure) for more details
 
