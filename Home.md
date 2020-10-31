@@ -65,6 +65,7 @@ Checkout the Wiki-Pages for each release for screenshots and features of the gam
 * Advance Wars 1 Normal Campaign
 * Advance Wars 2 Normal Campaign
 * zooming in and out of the map
+* Achievements
 * Ingame-Script-Editor for Maps for those who aren't good with javascript programming
 * Creating of own Campaigns including Dialogs, spawning units additional victory conditions and a lot more.
 * customize CO-Outfits the way you like or use some of the premade co-styles you know from Advance Wars
