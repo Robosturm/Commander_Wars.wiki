@@ -1,3 +1,5 @@
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_16
+
 # Features
 * improved ai speed
 * ai now uses flares
@@ -10,6 +12,7 @@
 * added keys for navigating in the editor selection panel
 * improved how jumping to next unit/building works.
 * new icons for some ingame menus -> Thx DerpyKong
+* improved several ui parts.
 
 # Bug Fixes
 * fixed transfer unit mod
