@@ -16,8 +16,6 @@ Checkout the Wiki-Pages for each release for screenshots and features of the gam
 * [Beta-Release-16](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-16)
 * [Beta-Release-15](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-15)
 * [Beta-Release-14](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-14)
-* [Beta-Release-13](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-13)
-* [Beta-Release-12](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-12)
 
 ## **Fan made Commander Wars Mods**
 
