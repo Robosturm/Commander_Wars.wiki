@@ -10,3 +10,9 @@ In progress
 
 # Bugs
 * fixed minimap
+
+
+# Behind the scences
+With the latest release a lot of stuff has been which always results in more or less dirty code.
+So i took my time to cleanup a lot of the mess i produced the result is an overall more responsive game.
+And also gurantees the game can be developed and improved in the future without getting a headache.
