@@ -7,12 +7,13 @@ In progress
 * improved ai behvaiour for stucked units
 * improved/ added option to configure auto camera focusing at the start of a human turn
 * added option to disable ingame map coordinates
+* added recording of best scores for each map
 
 # Bugs
 * fixed minimap
 
 
 # Behind the scences
-With the latest release a lot of stuff has been which always results in more or less dirty code.
+With the latest release a lot of stuff has been added which always results in more or less dirty code.
 So i took my time to cleanup a lot of the mess i produced the result is an overall more responsive game.
 And also gurantees the game can be developed and improved in the future without getting a headache.
