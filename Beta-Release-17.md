@@ -8,6 +8,9 @@ In progress
 * improved/ added option to configure auto camera focusing at the start of a human turn
 * added option to disable ingame map coordinates
 * added recording of best scores for each map
+* improved rendering
+* added AW1-CO-Styles to the game
+* added key option to take ingame screenshots
 
 # Bugs
 * fixed minimap
