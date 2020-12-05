@@ -11,7 +11,7 @@ In progress
 * improved rendering
 * added AW1-CO-Styles to the game
 * added key option to take ingame screenshots
-* refactored ingame gui layout for unit and terrain info
+* refactored ingame gui layout for unit and terrain info. The new layout should give a better way to understand all information given.
 
 # Modding
 * added option to modify most constants used by the ai so you can change how and what the ai does.
