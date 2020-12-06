@@ -3,7 +3,7 @@ In progress
 # Features
 * Improved overall performance of the game -> you should mainly realize that in the map editor or multiturn paths on larger maps
 * Improved flare usage for ai
-* improved ui focus and defocus behaviour
+* improved ui focus and defocus behaviour. It should be way easier to use the ui now.
 * improved ai behvaiour for stucked units
 * improved/ added option to configure auto camera focusing at the start of a human turn
 * added option to disable ingame map coordinates
@@ -23,7 +23,7 @@ In progress
 # Bugs
 * fixed minimap
 * fixed weather forecast for loaded multiplayers
-
+* fixed a bug leading to a power bar loose when joining a co unit
 
 # Behind the scences
 With the latest release a lot of stuff has been added which always results in more or less dirty code.
