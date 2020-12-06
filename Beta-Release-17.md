@@ -12,14 +12,17 @@ In progress
 * added AW1-CO-Styles to the game
 * added key option to take ingame screenshots
 * refactored ingame gui layout for unit and terrain info. The new layout should give a better way to understand all information given.
-* added option to modify the brightness of the game
+* added option to modify gamma and brightness of the game
 * option to show progress to certain victory rules while playing the game
+* improved map scrolling
 
 # Modding
 * added option to modify most constants used by the ai so you can change how and what the ai does.
+* added onCapture callback for buildings
 
 # Bugs
 * fixed minimap
+* fixed weather forecast for loaded multiplayers
 
 
 # Behind the scences
