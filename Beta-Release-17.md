@@ -15,6 +15,7 @@ In progress
 * added option to modify gamma and brightness of the game
 * option to show progress to certain victory rules while playing the game
 * improved map scrolling
+* nerfed adam
 
 # Modding
 * added option to modify most constants used by the ai so you can change how and what the ai does.
@@ -24,6 +25,10 @@ In progress
 * fixed minimap
 * fixed weather forecast for loaded multiplayers
 * fixed a bug leading to a power bar loose when joining a co unit
+* fixed ai usage of flares doing illegal moves
+* fixed some rendering issues
+* fixed/changed how bannlists are loaded if they were never touched in a map --> only applies to newly saved maps.
+* fixed IK-486-B7's co-zone no works as intended
 
 # Behind the scences
 With the latest release a lot of stuff has been added which always results in more or less dirty code.
