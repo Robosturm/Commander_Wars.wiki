@@ -20,6 +20,8 @@ In progress
 # Modding
 * added option to modify most constants used by the ai so you can change how and what the ai does.
 * added onCapture callback for buildings
+* added getOffensiveFieldBonus and getDeffensiveFieldBonus for terrains and buildings granting another layer for custom terrains
+* added startOfTurn function to terrains giving you the chance to make fire emblem like mines or other stuff
 
 # Bugs
 * fixed minimap
