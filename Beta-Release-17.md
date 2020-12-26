@@ -16,6 +16,7 @@ In progress
 * option to show progress to certain victory rules while playing the game
 * improved map scrolling
 * nerfed adam
+* added the war room to the game. --> currently the AW 2 war room maps are included
 
 # Modding
 * added option to modify most constants used by the ai so you can change how and what the ai does.
