@@ -17,6 +17,7 @@ In progress
 * improved map scrolling
 * nerfed adam
 * added the war room to the game. --> currently the AW 2 war room maps are included
+* added a new vanilla mod which removes the limitations where a unit or terrain can be placed in the editor.
 
 # Modding
 * added option to modify most constants used by the ai so you can change how and what the ai does.
