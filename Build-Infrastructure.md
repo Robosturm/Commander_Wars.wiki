@@ -9,9 +9,10 @@
 * build the project
 
 # Step by Step Setup
-* Download and Install CMake from [CMake](https://cmake.org/download/)
+Disclaimer: The Screenshots are taken from an older version of CoW. So please use the information given in the texts. For Version and Tools. 
 * Download and Install Qt 5.15.0 from [Qt](https://www.qt.io/) 
 * * Select MingW 7.3.0 32 bit or higher
+* * Select CMake in the Tools
 * * minimum setup for Commander Wars see picutre below
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Setup.png)
 * Restart the PC after installing CMake and Qt.
