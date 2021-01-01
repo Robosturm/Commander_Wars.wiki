@@ -1,4 +1,4 @@
-In progress
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_17
 
 # Features
 * Improved overall performance of the game -> you should mainly realize that in the map editor or multiturn paths on larger maps
