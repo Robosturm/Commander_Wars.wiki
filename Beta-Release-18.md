@@ -5,6 +5,7 @@ In progress
 
 # Modding
 * added option to make a weapon a pure direct or indirect weapon independend of the unit's firerange. Also added an option to further modify when a unit can attack with a given weapon. Checkout unit.js and ACTION_FIRE.js
+* added some modified options for loading unit sprites. You can reset sprites using resetSprites() and loadSprites got an optional argument preventing the sprites gettting flipped based on the palyer they get loaded for.
 
 # Bug Fixes
 * fixed co power use counter not working correctly
