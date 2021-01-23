@@ -13,3 +13,4 @@ In progress
 * fixed a crash when clicking on the arrow's of sliders to fast. Stop clicking you idiots. :D
 * hunted down a bug which didn't update values correctly when changing the value of a slider via the spinbox
 * fixed a bug when trying to skip dialigs or cutscenes during enemy phases
+* fixed a bug with destroyed tiles changing surrounding tiles removing certain terrain parts. --> For mods replace the calls in onDestroyed replaceTerrain with replaceTerrainOnly
