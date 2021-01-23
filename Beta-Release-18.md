@@ -2,6 +2,8 @@ In progress
 
 # Features
 * added an option to disable the second co for a game in the game rules
+* added co style beeing based on the player selecting the co for multiplayer games. Random CO's are always selected by the host though.
+    * also added option to change the style via scripts
 
 # Modding
 * added option to make a weapon a pure direct or indirect weapon independend of the unit's firerange. Also added an option to further modify when a unit can attack with a given weapon. Checkout unit.js and ACTION_FIRE.js
