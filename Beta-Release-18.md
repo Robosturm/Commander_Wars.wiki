@@ -9,6 +9,7 @@ In progress
 * added option to make a weapon a pure direct or indirect weapon independend of the unit's firerange. Also added an option to further modify when a unit can attack with a given weapon. Checkout unit.js and ACTION_FIRE.js
 * added some modified options for loading unit sprites. You can reset sprites using resetSprites() and loadSprites got an optional argument preventing the sprites gettting flipped based on the palyer they get loaded for.
 * added modding callback when the zoom level of the map changes.
+* user request changed player score and description order
 
 # Bug Fixes
 * fixed co power use counter not working correctly
@@ -17,3 +18,5 @@ In progress
 * hunted down a bug which didn't update values correctly when changing the value of a slider via the spinbox
 * fixed a bug when trying to skip dialigs or cutscenes during enemy phases
 * fixed a bug with destroyed tiles changing surrounding tiles removing certain terrain parts. --> For mods replace the calls in onDestroyed replaceTerrain with replaceTerrainOnly
+* fixed movements over mine
+* fixed replay freezings when seeking or stop/playing
