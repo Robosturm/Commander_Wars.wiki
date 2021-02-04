@@ -5,6 +5,7 @@ In progress
 * added co style beeing based on the player selecting the co for multiplayer games. Random CO's are always selected by the host though.
     * also added option to change the style via scripts
 * user request changed player score and description order
+* made auto focusing on selectable map fields for a terrain. Default no map centering will happen
 
 # Modding
 * added option to make a weapon a pure direct or indirect weapon independend of the unit's firerange. Also added an option to further modify when a unit can attack with a given weapon. Checkout unit.js and ACTION_FIRE.js
@@ -20,3 +21,4 @@ In progress
 * fixed a bug with destroyed tiles changing surrounding tiles removing certain terrain parts. --> For mods replace the calls in onDestroyed replaceTerrain with replaceTerrainOnly
 * fixed movements over mine
 * fixed replay freezings when seeking or stop/playing
+* fixed a crash when winning a map more than 5 times
