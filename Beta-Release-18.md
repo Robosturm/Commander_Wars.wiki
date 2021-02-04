@@ -22,3 +22,4 @@ In progress
 * fixed movements over mine
 * fixed replay freezings when seeking or stop/playing
 * fixed a crash when winning a map more than 5 times
+fixed game freezing when skipping the start of turn animation or cop/scop animations during an ai's turn
