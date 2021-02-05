@@ -6,6 +6,7 @@ In progress
     * also added option to change the style via scripts
 * user request changed player score and description order
 * made auto focusing on selectable map fields for a terrain. Default no map centering will happen
+* sandstorm now got it's weather change sound. Thx chopper385
 
 # Modding
 * added option to make a weapon a pure direct or indirect weapon independend of the unit's firerange. Also added an option to further modify when a unit can attack with a given weapon. Checkout unit.js and ACTION_FIRE.js
