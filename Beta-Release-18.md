@@ -12,6 +12,7 @@ In progress
     * for mods with units and battle animations for them. You need to increase the time required for firing impacting etc. else parts of the battleanimation get cut off. Checkout some of the vanilla units to get an idea
 * dying units in the battle animation now fade out if they don't have a special dying animation making the animations look cooler
 * air untis now move a little bit up and down in battleanimations making them look more realistic
+* sound volume can now be changed ingame instead of only in the option menu
 
 # Modding
 * added option to make a weapon a pure direct or indirect weapon independend of the unit's firerange. Also added an option to further modify when a unit can attack with a given weapon. Checkout unit.js and ACTION_FIRE.js
