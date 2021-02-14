@@ -13,6 +13,7 @@ In progress
 * dying units in the battle animation now fade out if they don't have a special dying animation making the animations look cooler
 * air untis now move a little bit up and down in battleanimations making them look more realistic
 * sound volume can now be changed ingame instead of only in the option menu
+* added a shop for unlocking and buying item's like co's, skins, maps campaigns etc.! If you want to unlock everything just visit the https://github.com/Robosturm/Commander_Wars/wiki/F.A.Q page.
 
 # Modding
 * added option to make a weapon a pure direct or indirect weapon independend of the unit's firerange. Also added an option to further modify when a unit can attack with a given weapon. Checkout unit.js and ACTION_FIRE.js
