@@ -17,12 +17,13 @@ In progress
 * The way luck was used in the ACTION_FIRE always made me mad. So i took this to change and fix it.
 Luck is part of the Weapon's damage calculation formula as it should always have been and is given from the ACTION_FIRE. People who modded said action please update your mod accordingly. I made sure an old modded version will still work but the luck may get calculated wrong.
 * Tagpowers are boring in CoW right now. Well now they can modded to have the same impacts as a perk or a CO depending on where you go with it. On top the default CoW-Tagpower now grants a +2 movement point bonus when used. So you know have a benefit compared to popping both scop's individually.
+* numeric up downs now only check the input once it's done instead while inserting. This allows easier entering of values.
+* all backrgrounds for the menu's are now individually moddable and some backgrounds got changed.
 
 # Modding
 * added option to make a weapon a pure direct or indirect weapon independend of the unit's firerange. Also added an option to further modify when a unit can attack with a given weapon. Checkout unit.js and ACTION_FIRE.js
 * added some modified options for loading unit sprites. You can reset sprites using resetSprites() and loadSprites got an optional argument preventing the sprites gettting flipped based on the palyer they get loaded for.
 * added modding callback when the zoom level of the map changes.
-* numeric up downs now only check the input once it's done instead while inserting. This allows easier entering of values.
 
 # Bug Fixes
 * fixed co power use counter not working correctly
