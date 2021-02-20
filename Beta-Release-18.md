@@ -19,6 +19,7 @@ Luck is part of the Weapon's damage calculation formula as it should always have
 * Tagpowers are boring in CoW right now. Well now they can modded to have the same impacts as a perk or a CO depending on where you go with it. On top the default CoW-Tagpower now grants a +2 movement point bonus when used. So you know have a benefit compared to popping both scop's individually.
 * numeric up downs now only check the input once it's done instead while inserting. This allows easier entering of values.
 * all backrgrounds for the menu's are now individually moddable and some backgrounds got changed.
+* added option to generate units on random maps at random positions.
 
 # Modding
 * added option to make a weapon a pure direct or indirect weapon independend of the unit's firerange. Also added an option to further modify when a unit can attack with a given weapon. Checkout unit.js and ACTION_FIRE.js
