@@ -20,11 +20,14 @@ Luck is part of the Weapon's damage calculation formula as it should always have
 * numeric up downs now only check the input once it's done instead while inserting. This allows easier entering of values.
 * all backrgrounds for the menu's are now individually moddable and some backgrounds got changed.
 * added option to generate units on random maps at random positions.
+* added some callbacks to give the ai some hints which units it should build prefered cause the co can use them better. This also allows to make the ai tend to build more units of given type so it's a more unique play style to play against it. --> You should see an increased amount of direct units for max and an increased amount of indirects for grit. The numbers in the scripts are just a feeling of me how they should be.
+If you find better values for a co. Feel free to send them to me.
 
 # Modding
 * added option to make a weapon a pure direct or indirect weapon independend of the unit's firerange. Also added an option to further modify when a unit can attack with a given weapon. Checkout unit.js and ACTION_FIRE.js
 * added some modified options for loading unit sprites. You can reset sprites using resetSprites() and loadSprites got an optional argument preventing the sprites gettting flipped based on the palyer they get loaded for.
 * added modding callback when the zoom level of the map changes.
+* added support for mods to be dependend on other mods and added options to show if a mod is compatible or incompatible with other mods. This also makes them selectable or not in the option menu.
 
 # Bug Fixes
 * fixed co power use counter not working correctly
