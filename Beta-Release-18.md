@@ -1,5 +1,7 @@
 In progress
 
+This is the major update list for the release some things may have sneaked through it....
+
 # Features
 * added an option to disable the second co for a game in the game rules
 * added co style beeing based on the player selecting the co for multiplayer games. Random CO's are always selected by the host though.
