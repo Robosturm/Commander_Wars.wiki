@@ -30,6 +30,7 @@ If you find better values for a co. Feel free to send them to me.
 * added some modified options for loading unit sprites. You can reset sprites using resetSprites() and loadSprites got an optional argument preventing the sprites gettting flipped based on the palyer they get loaded for.
 * added modding callback when the zoom level of the map changes.
 * added support for mods to be dependend on other mods and added options to show if a mod is compatible or incompatible with other mods. This also makes them selectable or not in the option menu.
+* added callback setCoRangeEnabled which can be called during the activatePower functions to enable the Drawing of the CO-Range. The flag is toggled via the game during startOfTurn and when activating a power. However you can overwrite this behaviour in said callback
 
 # Bug Fixes
 * fixed co power use counter not working correctly
