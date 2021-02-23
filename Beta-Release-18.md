@@ -24,6 +24,7 @@ Luck is part of the Weapon's damage calculation formula as it should always have
 * added option to generate units on random maps at random positions.
 * added some callbacks to give the ai some hints which units it should build prefered cause the co can use them better. This also allows to make the ai tend to build more units of given type so it's a more unique play style to play against it. --> You should see an increased amount of direct units for max and an increased amount of indirects for grit. The numbers in the scripts are just a feeling of me how they should be.
 If you find better values for a co. Feel free to send them to me.
+* added tooltips to placable editor icons
 
 # Modding
 * added option to make a weapon a pure direct or indirect weapon independend of the unit's firerange. Also added an option to further modify when a unit can attack with a given weapon. Checkout unit.js and ACTION_FIRE.js
@@ -43,3 +44,5 @@ If you find better values for a co. Feel free to send them to me.
 * fixed replay freezings when seeking or stop/playing
 * fixed a crash when winning a map more than 5 times
 * fixed game freezing when skipping the start of turn animation or cop/scop animations during an ai's turn
+* fixed transport unit icons beeing alway os army units in orange
+* fixed rare race condition between timer and sprite creation leading to tooltip text getting stuck on screen
