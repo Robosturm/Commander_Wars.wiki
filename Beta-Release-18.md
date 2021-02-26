@@ -25,6 +25,7 @@ Luck is part of the Weapon's damage calculation formula as it should always have
 * added some callbacks to give the ai some hints which units it should build prefered cause the co can use them better. This also allows to make the ai tend to build more units of given type so it's a more unique play style to play against it. --> You should see an increased amount of direct units for max and an increased amount of indirects for grit. The numbers in the scripts are just a feeling of me how they should be.
 If you find better values for a co. Feel free to send them to me.
 * added tooltips to placable editor icons
+* victory quotes are now a label instead of a textbox. So you get a tooltip showing the full quote. while Quotes longer than the given space are cut off at those positions.
 
 # Modding
 * added option to make a weapon a pure direct or indirect weapon independend of the unit's firerange. Also added an option to further modify when a unit can attack with a given weapon. Checkout unit.js and ACTION_FIRE.js
