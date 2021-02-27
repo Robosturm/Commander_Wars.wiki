@@ -23,7 +23,7 @@ Checkout the Wiki-Pages for each release for screenshots and features of the gam
 ## **Fan made Commander Wars Mods**
 
 ## **Features**
-* Change the gamestyle to either Advance Wars DS, DoR (only units) or Commander Wars custom mode.
+* Change the gamestyle to either Advance Wars DS, DoR or Commander Wars custom mode.
 * all AW/DS, AW/DoR Units + some more
 * all AW/DS, AW/DoR Terrains + new tiles like snow, desert, teleport tiles and walls
 * all AW/DoR Buildings and new buildings like gates, mines or oil rigs.
@@ -44,7 +44,8 @@ Checkout the Wiki-Pages for each release for screenshots and features of the gam
 * Play with any Color you want.
 * Option to modify income start fonds etc. per Player for additional challenges or balancing.
 * 5 Different Victory Conditions: Capture Buildings, Turn Limit, Capture all HQ's, Destroy all Units, and kill a certain amount of CO-Units
-* Ingame Animations for Powers, Buildings Units, Weather, BAttle etc. and a Option to Speed them Up or disable them.
+* * and the option to mod in custom one
+* Ingame Animations for Powers, Buildings Units, Weather, Battle etc. and a Option to Speed them Up or disable them.
 * save and load games 
 * Map Editor
 * * Modifying the starting stats of units: Fuel, Ammo, HP, Loaded Units, AI-Mode
@@ -69,8 +70,9 @@ Checkout the Wiki-Pages for each release for screenshots and features of the gam
 * Advance Wars 2 Normal Campaign
 * zooming in and out of the map
 * Achievements
-* Ingame-Script-Editor for Maps for those who aren't good with javascript programming
-* Creating of own Campaigns including Dialogs, spawning units additional victory conditions and a lot more.
+* hachi's shop unlock co's maps and perks while playing the game
+* Ingame-Script-Editor for Maps for those who aren't good with javascript programming. Here you can create custom events, dialogs etc, for a map
+* Creating of own Campaigns including Dialogs, spawning units additional victory conditions and a lot more is supported.
 * customize CO-Outfits the way you like or use some of the premade co-styles you know from Advance Wars
 * Modding Support for adding new Units, CO's, Buildings, Game Rules, Visual Styles of Terrains, Buildings, Units and a lot more
 * and a lot more
@@ -89,10 +91,10 @@ Commander Wars adds a huge part of modding support by using Qt's JavaScript Engi
 1. adding changing Units\Terrains\Buildings\CO's
 2. adding and changing new Actions
 3. addding new Victory Rules or Weathers
-4. an a lot more is possible
+4. and a lot more is possible
 See [Modding](https://github.com/Robosturm/Commander_Wars/wiki/Modding) and [Game Scripts](https://github.com/Robosturm/Commander_Wars/wiki/Game-Scripts)  for Inspirations
 
 ## **Development**
-Commander Wars is developped with Qt 5.15.0 [Qt Creator and Qt Download](https://www.qt.io/download) (download from Qt-Homepage required) and oxygine framework(part of the repository)
+Commander Wars is developped with Qt 5.15.0 [Qt Creator and Qt Download](https://www.qt.io/download) (download from Qt-Homepage required) and a oxygine framework(part of the repository)
 See [Build-Infrastructure ](https://github.com/Robosturm/Commander_Wars/wiki/Build-Infrastructure) for more details
 
