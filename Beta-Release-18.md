@@ -17,15 +17,16 @@ This is the major update list for the release some things may have sneaked throu
 * sound volume can now be changed ingame instead of only in the option menu
 * added a shop for unlocking and buying item's like co's, skins, maps campaigns etc.! If you want to unlock everything just visit the https://github.com/Robosturm/Commander_Wars/wiki/F.A.Q page.
 * The way luck was used in the ACTION_FIRE always made me mad. So i took this to change and fix it.
-Luck is part of the Weapon's damage calculation formula as it should always have been and is given from the ACTION_FIRE. People who modded said action please update your mod accordingly. I made sure an old modded version will still work but the luck may get calculated wrong.
-* Tagpowers are boring in CoW right now. Well now they can modded to have the same impacts as a perk or a CO depending on where you go with it. On top the default CoW-Tagpower now grants a +2 movement point bonus when used. So you know have a benefit compared to popping both scop's individually.
+Luck is part of the Weapon's damage calculation formula as it should always have been and is given from the ACTION_FIRE. People who modded said action please update your mod accordingly. I made sure an old modded version will still work but the luck may get calculated wrong compared to the new version.
+* Tagpowers are boring in CoW right now! Well now they can be modded to have the same impacts as a perk or a CO depending on where you go with it. On top the default CoW-Tagpower now grants a +2 movement point bonus when used. So you have a benefit now compared to popping both scop's individually.
 * numeric up downs now only check the input once it's done instead while inserting. This allows easier entering of values.
 * all backrgrounds for the menu's are now individually moddable and some backgrounds got changed.
 * added option to generate units on random maps at random positions.
-* added some callbacks to give the ai some hints which units it should build prefered cause the co can use them better. This also allows to make the ai tend to build more units of given type so it's a more unique play style to play against it. --> You should see an increased amount of direct units for max and an increased amount of indirects for grit. The numbers in the scripts are just a feeling of me how they should be.
+* added some callbacks to give the ai some hints which units it should build prefered cause the co can use them better and which unit to be used for as a co unit. This also allows to make the ai tend to build more units of given type so it's a more unique play style to play against it. --> You should see an increased amount of direct units for max and an increased amount of indirects for grit. The numbers in the scripts are just a feeling of me how they should be.
 If you find better values for a co. Feel free to send them to me.
 * added tooltips to placable editor icons
 * victory quotes are now a label instead of a textbox. So you get a tooltip showing the full quote. while Quotes longer than the given space are cut off at those positions.
+* normal ai now uses units with resupply actions a bit better. 
 
 # Modding
 * added option to make a weapon a pure direct or indirect weapon independend of the unit's firerange. Also added an option to further modify when a unit can attack with a given weapon. Checkout unit.js and ACTION_FIRE.js
@@ -35,7 +36,6 @@ If you find better values for a co. Feel free to send them to me.
 * added callback setCoRangeEnabled which can be called during the activatePower functions to enable the Drawing of the CO-Range. The flag is toggled via the game during startOfTurn and when activating a power. However you can overwrite this behaviour in said callback
 * added callback for postAction for co's, perks and tagpower
 * extended game script actionDone and unit postAction callback to contain the action performed
-* normal ai now uses units with resupply actions a bit better. 
 
 # Bug Fixes
 * fixed co power use counter not working correctly
@@ -44,9 +44,9 @@ If you find better values for a co. Feel free to send them to me.
 * hunted down a bug which didn't update values correctly when changing the value of a slider via the spinbox
 * fixed a bug when trying to skip dialigs or cutscenes during enemy phases
 * fixed a bug with destroyed tiles changing surrounding tiles removing certain terrain parts. --> For mods replace the calls in onDestroyed replaceTerrain with replaceTerrainOnly
-* fixed movements over mine
+* fixed movements over mine building for hovercrafts
 * fixed replay freezings when seeking or stop/playing
 * fixed a crash when winning a map more than 5 times
 * fixed game freezing when skipping the start of turn animation or cop/scop animations during an ai's turn
-* fixed transport unit icons beeing alway os army units in orange
+* fixed transport unit icons beeing alway os army units in orange. They're not everywhere any more
 * fixed rare race condition between timer and sprite creation leading to tooltip text getting stuck on screen
