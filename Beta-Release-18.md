@@ -35,6 +35,7 @@ If you find better values for a co. Feel free to send them to me.
 * added callback setCoRangeEnabled which can be called during the activatePower functions to enable the Drawing of the CO-Range. The flag is toggled via the game during startOfTurn and when activating a power. However you can overwrite this behaviour in said callback
 * added callback for postAction for co's, perks and tagpower
 * extended game script actionDone and unit postAction callback to contain the action performed
+* normal ai now uses units with resupply actions a bit better. 
 
 # Bug Fixes
 * fixed co power use counter not working correctly
