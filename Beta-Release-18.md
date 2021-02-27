@@ -1,4 +1,4 @@
-In progress
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_18
 
 This is the major update list for the release some things may have sneaked through it....
 
