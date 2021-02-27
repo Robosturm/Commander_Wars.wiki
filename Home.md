@@ -21,6 +21,7 @@ Checkout the Wiki-Pages for each release for screenshots and features of the gam
 * [Beta-Release-15](https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-15)
 
 ## **Fan made Commander Wars Mods**
+Visit the dicsord server to get several fan made mods which add new CO's, new Units, new Terrain, complete different playstyle and more.
 
 ## **Features**
 * Change the gamestyle to either Advance Wars DS, DoR or Commander Wars custom mode.
