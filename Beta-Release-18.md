@@ -27,6 +27,8 @@ If you find better values for a co. Feel free to send them to me.
 * added tooltips to placable editor icons
 * victory quotes are now a label instead of a textbox. So you get a tooltip showing the full quote. while Quotes longer than the given space are cut off at those positions.
 * normal ai now uses units with resupply actions a bit better. 
+* added support for multiplayer games to have different mods active as long as they're marked pure cosmetic. Default disabled. Be warned if the mods are wrongly claimed cosmetic -> You can get a crash or an unplayable game state during your multiplayer session
+* power animation texts may use a smaller font if the screen is to small
 
 # Modding
 * added option to make a weapon a pure direct or indirect weapon independend of the unit's firerange. Also added an option to further modify when a unit can attack with a given weapon. Checkout unit.js and ACTION_FIRE.js
@@ -36,6 +38,7 @@ If you find better values for a co. Feel free to send them to me.
 * added callback setCoRangeEnabled which can be called during the activatePower functions to enable the Drawing of the CO-Range. The flag is toggled via the game during startOfTurn and when activating a power. However you can overwrite this behaviour in said callback
 * added callback for postAction for co's, perks and tagpower
 * extended game script actionDone and unit postAction callback to contain the action performed
+* added pure cosmetic flag to mod description file
 
 # Bug Fixes
 * fixed co power use counter not working correctly
