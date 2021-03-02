@@ -1,6 +1,8 @@
 
 # Features
 * added wiki to ingame plays under info
+* map name in selection is always finished with the player count now
+* amount of players is also part of the map description now
 
 # Modding
 * added option to remove items from shop
