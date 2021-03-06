@@ -2,6 +2,19 @@ Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_18
 
 This is the major update list for the release some things may have sneaked through it....
 
+# Changes in Hotfix 0.18.1
+* added wiki to ingame plays under info
+* map name in selection is always finished with the player count now
+* amount of players is also part of the map description now
+* added option to change the capture aniamtion speed seperatly
+* added option to remove items from shop
+* added option get all items of a given group
+* remaining shop points now get updated after purchasing an item
+* fixed loosing a map no longer grants shop points. --> This is a bug. And i here you whinning already.
+* fixed a bug which selected co's not bought when using random co selection
+* fixed captured building rendering during fog of war
+* fixed units not beeing hidden completly with sonja's hidden hp feature
+
 # Features
 * added an option to disable the second co for a game in the game rules
 * added co style beeing based on the player selecting the co for multiplayer games. Random CO's are always selected by the host though.
