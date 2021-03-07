@@ -3,6 +3,12 @@ Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_18_1
 This is the major update list for the release some things may have sneaked through it....
 
 # Changes in Hotfix 0.18.1
+* fixes in the second version of this hotfix
+    * fixed a crash during the ai-turns when trying to resupply with an apc and more than 4 units need resupply.
+    * A crash when opening some wiki/victory infos while fog of war was on -> -1 is not a valid array index, 
+    * The movement animation not showing up if the upper left corner of the map wasn't visible. Ninja units
+    * Building sprites for victory info not showing up. Some weird loading code here.
+    * Several co's had a buggy copy & paste error lines for the ai getting which units should be build preferred for a co.
 * added wiki to ingame plays under info
 * map name in selection is always finished with the player count now
 * amount of players is also part of the map description now
@@ -14,6 +20,7 @@ This is the major update list for the release some things may have sneaked throu
 * fixed a bug which selected co's not bought when using random co selection
 * fixed captured building rendering during fog of war
 * fixed units not beeing hidden completly with sonja's hidden hp feature
+
 
 # Features
 * added an option to disable the second co for a game in the game rules
