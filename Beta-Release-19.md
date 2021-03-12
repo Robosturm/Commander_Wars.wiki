@@ -3,6 +3,7 @@
 * added option for selecting perks at random
 * added option to save and load a perk selection.
 * added an info option to take a look at the current active game rules
+* added option to play a map specific music instead of the co's ones via map scripts
 
 # Modding
 
