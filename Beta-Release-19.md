@@ -10,3 +10,4 @@ In Progress
 # Bug fixes
 * fixed multiturn pathing allowing to cross enemy units. No more sneaking around here
 * fixed a very rare crash when clicking on a unit very very very fast. I said stop clicking fast. :D
+* fixed black holefactories being unaffected by unit banns. Lash disaprooves this fix.
