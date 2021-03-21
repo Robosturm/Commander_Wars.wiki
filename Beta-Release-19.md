@@ -4,6 +4,7 @@ In Progress
 * added option to save and load a perk selection.
 * added an info option to take a look at the current active game rules
 * added option to play a map specific music instead of the co's ones via map scripts
+* during player selection you can now assign teams a lot faster. If you go for same predefined setups
 
 # Modding
 
