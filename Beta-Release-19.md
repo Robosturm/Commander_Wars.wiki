@@ -7,6 +7,8 @@ In Progress
 * during player selection you can now assign teams a lot faster. If you go for same predefined setups
 
 # Modding
+* replaceTerrainOnly got an additional argument allowing you to not delete the unit on the given terrain
+* startOfTurn functions for buildings/co's players units now get called for defeated players when there theoretical turn takes part. This is to allow to clean up things that may have been set via the unit, player co etc. For code that should not be executed for a defeated player you need to check getIsDefeated() for the player. This may affect co's and buildings.
 
 # Bug fixes
 * fixed multiturn pathing allowing to cross enemy units. No more sneaking around here
