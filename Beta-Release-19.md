@@ -5,10 +5,12 @@ In Progress
 * added an info option to take a look at the current active game rules
 * added option to play a map specific music instead of the co's ones via map scripts
 * during player selection you can now assign teams a lot faster. If you go for same predefined setups
+* added an icon to show if a unit is under the effect of an iron shield or not
 
 # Modding
 * replaceTerrainOnly got an additional argument allowing you to not delete the unit on the given terrain
 * startOfTurn functions for buildings/co's players units now get called for defeated players when there theoretical turn takes part. This is to allow to clean up things that may have been set via the unit, player co etc. For code that should not be executed for a defeated player you need to check getIsDefeated() for the player. This may affect co's and buildings.
+* extended the interface for icon loading so an icon sticks on a unit for a given duration.
 
 # Bug fixes
 * fixed multiturn pathing allowing to cross enemy units. No more sneaking around here
