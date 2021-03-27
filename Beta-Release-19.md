@@ -6,6 +6,7 @@ In Progress
 * added option to play a map specific music instead of the co's ones via map scripts
 * during player selection you can now assign teams a lot faster. If you go for same predefined setups
 * added an icon to show if a unit is under the effect of an iron shield or not
+* reduced ai chance of moving towards stealthed units via forest or stealth by submarine etc.
 
 # Modding
 * replaceTerrainOnly got an additional argument allowing you to not delete the unit on the given terrain
