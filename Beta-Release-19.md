@@ -8,6 +8,7 @@ In Progress
 * added an icon to show if a unit is under the effect of an iron shield or not
 * reduced ai chance of moving towards stealthed units via forest or stealth by submarine etc.
 * more scripts and map polishing done for the aw-darc conflict campaign
+* hachi gives a huge discount on shop items. Prices got highly reduced for a lot of the co's and all skins. 
 
 # Modding
 * replaceTerrainOnly got an additional argument allowing you to not delete the unit on the given terrain
@@ -19,3 +20,5 @@ In Progress
 * fixed a very rare crash when clicking on a unit very very very fast. I said stop clicking fast. :D
 * fixed black holefactories being unaffected by unit banns. Lash disaprooves this fix.
 * fixed a bug making entered text in texbox invisble if the text exceeded a given length.
+* fixed changing the random map generator made changing unit spawn chances invisible
+* fixed unit sop item working inverted to the intended behaviour
