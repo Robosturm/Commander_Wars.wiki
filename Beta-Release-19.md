@@ -10,6 +10,7 @@ In Progress
 * more scripts and map polishing done for the aw-darc conflict campaign
 * hachi gives a huge discount on shop items. Prices got highly reduced for a lot of the co's and all skins. 
 * a slider of a multislider can now be locked. So it's easier to create the configuration you want.
+* random map generators now generate straight lines like rivers less clumby. Also added an option for map generators to change the the chance for straight generated lines.
 
 # Modding
 * replaceTerrainOnly got an additional argument allowing you to not delete the unit on the given terrain
