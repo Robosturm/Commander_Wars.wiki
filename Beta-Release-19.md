@@ -11,6 +11,7 @@ In Progress
 * hachi gives a huge discount on shop items. Prices got highly reduced for a lot of the co's and all skins. 
 * a slider of a multislider can now be locked. So it's easier to create the configuration you want.
 * random map generators now generate straight lines like rivers less clumby. Also added an option for map generators to change the the chance for straight generated lines.
+* improved handling of " inside dialogs you can now use them properly instead of writing \"
 
 # Modding
 * replaceTerrainOnly got an additional argument allowing you to not delete the unit on the given terrain
@@ -24,3 +25,4 @@ In Progress
 * fixed a bug making entered text in texbox invisble if the text exceeded a given length.
 * fixed changing the random map generator made changing unit spawn chances invisible
 * fixed unit sop item working inverted to the intended behaviour
+* fixed a bug which caused colors of buildings not always updating
