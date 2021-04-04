@@ -11,7 +11,7 @@ In Progress
 * hachi gives a huge discount on shop items. Prices got highly reduced for a lot of the co's and all skins. 
 * a slider of a multislider can now be locked. So it's easier to create the configuration you want.
 * random map generators now generate straight lines like rivers less clumby. Also added an option for map generators to change the the chance for straight generated lines.
-* improved handling of " inside dialogs you can now use them properly instead of writing \"
+* improved handling of " inside dialogs you can now use them properly instead of writing \\"
 * added screen shake to overworld explosions like mini canons
 * added player statistics to the victory screen showing the amount of units build, lost and destroyed.
 * added an achievement for destroying meteors.
