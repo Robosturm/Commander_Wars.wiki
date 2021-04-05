@@ -30,3 +30,4 @@ In Progress
 * fixed unit sop item working inverted to the intended behaviour
 * fixed a bug which caused colors of buildings not always updating
 * fixed a bug causing players to select one perk less than setup in the rule selection
+* fixed a bug which prevented startOfTurn script actions happening when day to day screen was permanent
