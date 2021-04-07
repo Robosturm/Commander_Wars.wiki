@@ -15,6 +15,7 @@ In Progress
 * added screen shake to overworld explosions like mini canons
 * added player statistics to the victory screen showing the amount of units build, lost and destroyed.
 * added an achievement for destroying meteors.
+* added screenshake effects to battleanimations
 
 # Modding
 * replaceTerrainOnly got an additional argument allowing you to not delete the unit on the given terrain
