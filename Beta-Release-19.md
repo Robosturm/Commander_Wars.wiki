@@ -16,6 +16,7 @@ In Progress
 * added player statistics to the victory screen showing the amount of units build, lost and destroyed.
 * added an achievement for destroying meteors.
 * added screenshake effects to battleanimations
+* added a lot more sound effects to the game and improved some sound effect handling
 
 # Modding
 * replaceTerrainOnly got an additional argument allowing you to not delete the unit on the given terrain
