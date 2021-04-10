@@ -24,6 +24,7 @@ In Progress
 * battle animations got a lot more sounds increasing the joy of watching them
 * crystals now play a healing sound
 * ooziums got the correct move sound
+* several unit sprites got some pixel errors fixed. Big thx to Everglass for his work here.
 
 # Bug fixes
 * fixed multiturn pathing allowing to cross enemy units. No more sneaking around here
