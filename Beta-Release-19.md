@@ -37,3 +37,4 @@ In Progress
 * fixed a bug which caused colors of buildings not always updating
 * fixed a bug causing players to select one perk less than setup in the rule selection
 * fixed a bug which prevented startOfTurn script actions happening when day to day screen was permanent
+* fixed the player and co selection for aw2 missin "great sea battle". You can now correctly select the co's the ai is set to human for player 2 and 3 and they're your allies.
