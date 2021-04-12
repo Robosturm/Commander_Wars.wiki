@@ -25,7 +25,6 @@ In Progress
 * battle animations got a lot more sounds increasing the joy of watching them
 * crystals now play a healing sound
 * ooziums got the correct move sound
-* several unit sprites got some pixel errors fixed. Big thx to Everglass for his work here.
 
 # Bug fixes
 * fixed multiturn pathing allowing to cross enemy units. No more sneaking around here
@@ -39,6 +38,8 @@ In Progress
 * fixed a bug which prevented startOfTurn script actions happening when day to day screen was permanent
 * fixed the player and co selection for aw2 missin "great sea battle". You can now correctly select the co's the ai is set to human for player 2 and 3 and they're your allies.
 * fixed a minor memory leak when entering the map editor
+* fixed a bug that the minimap showed unit positions and captured buildings when a dialog is present a the start of a map. No more cheating here
+* several unit sprites got some pixel errors fixed. Big thx to Everglass for his work here. Thx Everglass for your work here
 
 # Other
 * improved debug outputs in case of crashes
