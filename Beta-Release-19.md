@@ -26,6 +26,7 @@ In Progress
 * battle animations got a lot more sounds increasing the joy of watching them
 * crystals now play a healing sound
 * ooziums got the correct move sound
+* added an option to adda custom fullscreen battle background image. Checkout the game/res.xml
 
 # Bug fixes
 * fixed multiturn pathing allowing to cross enemy units. No more sneaking around here
@@ -41,6 +42,8 @@ In Progress
 * fixed a minor memory leak when entering the map editor
 * fixed a bug that the minimap showed unit positions and captured buildings when a dialog is present a the start of a map. No more cheating here
 * several unit sprites got some pixel errors fixed. Big thx to Everglass for his work here. Thx Everglass for your work here
+* fixed a problem which showed some pixel of the next frame on the left border of an image. This was mainly noticeable during dialogs and there for the CO-face. The fix effects everything that gets rendered so less weird pixels for you.
+* fixed a problem with the console showing the text inputed not fully when having a large log history.
 
 # Other
 * improved debug outputs in case of crashes
