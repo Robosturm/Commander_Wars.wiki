@@ -19,6 +19,7 @@ In Progress
 * added a lot more sound effects to the game and improved some sound effect handling
 * added "fullscreen" options for battleanimations which upscale the normal battleanimation. You can still use the old variants.
 * added an initial loading screen to the game when starting so instead of getting an unresponsive task commander wars now loads more responsive.
+* increased the speed at which the ai builds units mainly when transporters are needed or the map is very large.
 
 # Modding
 * replaceTerrainOnly got an additional argument allowing you to not delete the unit on the given terrain
