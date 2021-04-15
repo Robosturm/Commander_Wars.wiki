@@ -28,6 +28,7 @@ In Progress
 * crystals now play a healing sound
 * ooziums got the correct move sound
 * added an option to adda custom fullscreen battle background image. Checkout the game/res.xml
+* you can disable loading of the base game music in menu's by calling audio.setLoadBaseGameFolders(false). (This doesn't work during the initial loading screen /starting of the game)
 
 # Bug fixes
 * fixed multiturn pathing allowing to cross enemy units. No more sneaking around here
