@@ -20,14 +20,15 @@ In Progress
 * added "fullscreen" options for battleanimations which upscale the normal battleanimation. You can still use the old variants.
 * added an initial loading screen to the game when starting so instead of getting an unresponsive task commander wars now loads more responsive.
 * increased the speed at which the ai builds units mainly when transporters are needed or the map is very large.
+* battle animations got a lot more sounds increasing the joy of watching them
+* crystals now play a healing sound
+* ooziums got the correct move sound
+* added costs for units to the wiki page
 
 # Modding
 * replaceTerrainOnly got an additional argument allowing you to not delete the unit on the given terrain
 * startOfTurn functions for buildings/co's players units now get called for defeated players when there theoretical turn takes part. This is to allow to clean up things that may have been set via the unit, player co etc. For code that should not be executed for a defeated player you need to check getIsDefeated() for the player. This may affect co's and buildings.
 * extended the interface for icon loading so an icon sticks on a unit for a given duration.
-* battle animations got a lot more sounds increasing the joy of watching them
-* crystals now play a healing sound
-* ooziums got the correct move sound
 * added an option to adda custom fullscreen battle background image. Checkout the game/res.xml
 * you can disable loading of the base game music in menu's by calling audio.setLoadBaseGameFolders(false). (This doesn't work during the initial loading screen /starting of the game)
 
