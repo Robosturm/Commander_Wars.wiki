@@ -49,6 +49,7 @@ In Progress
 * fixed a problem which showed some pixel of the next frame on the left border of an image. This was mainly noticeable during dialogs and there for the CO-face. The fix effects everything that gets rendered so less weird pixels for you.
 * fixed a problem with the console showing the text inputed not fully when having a large log history.
 * fixed a crash happening when hovering a map which was be won with a co not available right cause the mod has been disabled
+* fixed that the chat disappears after a certain amount of messages
 
 # Other
 * improved debug outputs in case of crashes
