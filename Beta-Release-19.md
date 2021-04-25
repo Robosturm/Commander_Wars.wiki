@@ -24,6 +24,7 @@ In Progress
 * crystals now play a healing sound
 * ooziums got the correct move sound
 * added costs for units to the wiki page
+* animations at the start of turn now happen after the initial day to day screen and no longer happen at once but are queued like in AW. (Still can be skipped ofc)
 
 # Modding
 * replaceTerrainOnly got an additional argument allowing you to not delete the unit on the given terrain
@@ -31,6 +32,7 @@ In Progress
 * extended the interface for icon loading so an icon sticks on a unit for a given duration.
 * added an option to adda custom fullscreen battle background image. Checkout the game/res.xml
 * you can disable loading of the base game music in menu's by calling audio.setLoadBaseGameFolders(false). (This doesn't work during the initial loading screen /starting of the game)
+* if you modded some of the vanilla actions it's highly recommended to check for changes in the vanilla version. Since a lot of those actions got sounds or some code for the start of turn queueing of animations same goes for the refuelling via buildings. Ignoring this won't break your mod but will remove new the queueing or sound effects
 
 # Bug fixes
 * fixed multiturn pathing allowing to cross enemy units. No more sneaking around here
