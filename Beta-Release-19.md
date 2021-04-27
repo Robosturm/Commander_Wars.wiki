@@ -41,14 +41,14 @@ In Progress
 * fixed black holefactories being unaffected by unit banns. Lash disaprooves this fix.
 * fixed a bug making entered text in texbox invisble if the text exceeded a given length.
 * fixed changing the random map generator made changing unit spawn chances invisible
-* fixed unit sop item working inverted to the intended behaviour
+* fixed unit shop item working inverted to the intended behaviour
 * fixed a bug which caused colors of buildings not always updating
 * fixed a bug causing players to select one perk less than setup in the rule selection
 * fixed a bug which prevented startOfTurn script actions happening when day to day screen was permanent
 * fixed the player and co selection for aw2 missin "great sea battle". You can now correctly select the co's the ai is set to human for player 2 and 3 and they're your allies.
 * fixed a minor memory leak when entering the map editor
 * fixed a bug that the minimap showed unit positions and captured buildings when a dialog is present a the start of a map. No more cheating here
-* several unit sprites got some pixel errors fixed. Big thx to Everglass for his work here. Thx Everglass for your work here
+* several unit sprites got some pixel errors fixed. Big thx to Everglass for his work here.
 * fixed a problem which showed some pixel of the next frame on the left border of an image. This was mainly noticeable during dialogs and there for the CO-face. The fix effects everything that gets rendered so less weird pixels for you.
 * fixed a problem with the console showing the text inputed not fully when having a large log history.
 * fixed a crash happening when hovering a map which was be won with a co not available right cause the mod has been disabled
