@@ -25,6 +25,7 @@ In Progress
 * ooziums got the correct move sound
 * added costs for units to the wiki page
 * animations at the start of turn now happen after the initial day to day screen and no longer happen at once but are queued like in AW. (Still can be skipped ofc)
+* added option for scripts to add a permanent or a timed marker on the map to mark a map goal etc.
 
 # Modding
 * replaceTerrainOnly got an additional argument allowing you to not delete the unit on the given terrain
@@ -52,6 +53,7 @@ In Progress
 * fixed a problem with the console showing the text inputed not fully when having a large log history.
 * fixed a crash happening when hovering a map which was be won with a co not available right cause the mod has been disabled
 * fixed that the chat disappears after a certain amount of messages
+* fixed a very rare case in which the savegame didn't contain the complete state of the last performed action (when saving while an action is running.)
 
 # Other
 * improved debug outputs in case of crashes
