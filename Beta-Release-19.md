@@ -25,7 +25,8 @@ In Progress
 * ooziums got the correct move sound
 * added costs for units to the wiki page
 * animations at the start of turn now happen after the initial day to day screen and no longer happen at once but are queued like in AW. (Still can be skipped ofc)
-* added option for scripts to add a permanent or a timed marker on the map to mark a map goal etc.
+* added option for scripts to add a permanent or a timed marker on the map to mark a map goal etc. Terrain-Function to use: 
+void addTerrainOverlay(QString id, qint32 x, qint32 y, QColor color = Qt::white, qint32 duration = -1, float scale = 1.0f)
 
 # Modding
 * replaceTerrainOnly got an additional argument allowing you to not delete the unit on the given terrain
