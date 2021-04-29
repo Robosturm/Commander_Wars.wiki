@@ -27,6 +27,7 @@ In Progress
 * animations at the start of turn now happen after the initial day to day screen and no longer happen at once but are queued like in AW. (Still can be skipped ofc)
 * added option for scripts to add a permanent or a timed marker on the map to mark a map goal etc. Terrain-Function to use: 
 void addTerrainOverlay(QString id, qint32 x, qint32 y, QColor color = Qt::white, qint32 duration = -1, float scale = 1.0f)
+* added option for having synchronized building and unit animations.
 
 # Modding
 * replaceTerrainOnly got an additional argument allowing you to not delete the unit on the given terrain
@@ -35,7 +36,7 @@ void addTerrainOverlay(QString id, qint32 x, qint32 y, QColor color = Qt::white,
 * added an option to adda custom fullscreen battle background image. Checkout the game/res.xml
 * you can disable loading of the base game music in menu's by calling audio.setLoadBaseGameFolders(false). (This doesn't work during the initial loading screen /starting of the game)
 * if you modded some of the vanilla actions it's highly recommended to check for changes in the vanilla version. Since a lot of those actions got sounds or some code for the start of turn queueing of animations same goes for the refuelling via buildings. Ignoring this won't break your mod but will remove new the queueing or sound effects
-* added a developer mode ingame commands starting with game:. Now only work once setDeveloperMode(true) was called via the console. This also changes how campaigns can be tested. (All campaign maps should be playable and co's and map setup can be changed before starting a map)
+* added a developer mode ingame commands starting with game:. Now only work once setDeveloperMode(true) was called via the console. This also changes how campaigns can be tested and enables debug console output. (All campaign maps should be playable and co's and map setup can be changed before starting a map).
 
 # Bug fixes
 * fixed multiturn pathing allowing to cross enemy units. No more sneaking around here
