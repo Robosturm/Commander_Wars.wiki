@@ -4,6 +4,7 @@ After some thinking through. I came up with a solution that is possible since se
 Step by steup walk through:
 1) Give a unit the ability to ignore unit collision. See oozium-code for an example.
 2) Go to the movement table used by the given unit and add the following code:
+
     var currentUnit = terrain.getUnit();
     if ((currentUnit !== null) &&
         (unit.getOwner().isAlly(currentUnit .getOwner())))
