@@ -7,11 +7,14 @@ Step by steup walk through:
 
 >     var currentUnit = terrain.getUnit();
 >     if ((currentUnit !== null) &&
->         (unit.getOwner().isAlly(currentUnit .getOwner())))
+>         (unit.getOwner().isEnemy(currentUnit .getOwner())))
 >     {
->         if (unit should not cross this currentUnit condition)
+>         if (!currentUnit.isStealthed(unit.getOwner()))
 >         {
->             return -1;
+>             if (unit should not cross this currentUnit condition)
+>             {
+>                 return -1;
+>             }
 >         }
 >     }
 3. Replace the pseudo code for when a unit should not cross through the other unit. E.g. an air unit should cross another air unit or a sea unit another sea unit etc. Be creative.
