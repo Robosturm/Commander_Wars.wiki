@@ -1,5 +1,5 @@
 # Commander Wars
-
+![](https://i.redd.it/61mcwen38mw51.png)
 Commander Wars is an Advance Wars Clone using a different damage chart and modified co system.
 However the engine is designed to add mods to change the gameplay to an advance wars battle system.:)
 
