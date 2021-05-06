@@ -39,6 +39,7 @@ void addTerrainOverlay(QString id, qint32 x, qint32 y, QColor color = Qt::white,
 * added a developer mode ingame commands starting with game:. Now only work once setDeveloperMode(true) was called via the console. This also changes how campaigns can be tested and enables debug console output. (All campaign maps should be playable and co's and map setup can be changed before starting a map).
 * added option to mod in air units moving over ground units for example. See https://github.com/Robosturm/Commander_Wars/wiki/Modding-Movement-through-units
 * several stats of units like max ammo, max fuel or weapons are now part of a savegame. So you don't need to hack around that anymore. Also those values get loaded depending wether it's a savegame or a mod, so modified units get proberly loaded if the map is loaded with a different mod.
+* actions got a new function telling the game if the action requires an empty space or not. By default this is false and only true for loading and oozium movements. Please check your mod if it has actions that need that flag to be true when moving with a unit.
 
 # Bug fixes
 * fixed multiturn pathing allowing to cross enemy units. No more sneaking around here
@@ -59,7 +60,9 @@ void addTerrainOverlay(QString id, qint32 x, qint32 y, QColor color = Qt::white,
 * fixed a crash happening when hovering a map which was be won with a co not available right cause the mod has been disabled
 * fixed that the chat disappears after a certain amount of messages
 * fixed a very rare case in which the savegame didn't contain the complete state of the last performed action (when saving while an action is running.)
+* fixed several offset errors in battleanimations. --> They still need some work but every release we get better here. :)
 
 # Other
 * improved debug outputs in case of crashes
 * improved audio handling / music engine creation
+* improved / fixed several parts of the memory management of CoW. Game runs now even more stable when before/if it crashes it's less random.
