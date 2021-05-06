@@ -130,6 +130,6 @@ How to find the correct position of an fire animation like the mg-fire.
 1. Determine the general offset position of one model e.g. ModelPos(-20, 5)
 2. Determine the position of the machine gun in the model using a drawing tool from the lower left corner. e.g. MgPos(40, 20)
 3. Determine the position of the mg fire position using a drawing tool from the lower left corner e.g. MgFirePos(0, 5)
-4. Calculate the X-Coordinate which is ModelPos.X + MgPos.X + MgFirePos.X
+4. Calculate the X-Coordinate which is ModelPos.X + MgPos.X - MgFirePos.X
 5. Calculate the Y-Coordinate which is ModelPos.Y + MgPos.Y - MgFirepos.Y
 
