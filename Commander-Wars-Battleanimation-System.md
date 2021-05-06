@@ -120,3 +120,16 @@ The "sprite" object of the callbacks provides the following functions for loadin
      * @param delay before this sound is played after this function was called
      */
     void loadSound(QString file, qint32 loops, QString folder = "resources/sounds/", qint32 delay = 0);
+
+# Battleanimation Coordinate System and how to find the required positions for sprites.
+
+The main thing to remember is that the coordinates point (0/0) is in the lower left corner of the battleanimation screen.
+This is contrary to tools like paint, gimp etc. where the coordinates point (0/0) is in the upper left corner.
+
+How to find the correct position of an fire animation like the mg-fire.
+1. Determine the general offset position of one model e.g. ModelPos(-20, 5)
+2. Determine the position of the machine gun in the model using a drawing tool from the lower left corner. e.g. MgPos(40, 20)
+3. Determine the position of the mg fire position using a drawing tool from the lower left corner e.g. MgFirePos(0, 5)
+4. Calculate the X-Coordinate which is ModelPos.X + MgPos.X + MgFirePos.X
+5. Calculate the Y-Coordinate which is ModelPos.Y + MgPos.Y - MgFirepos.Y
+
