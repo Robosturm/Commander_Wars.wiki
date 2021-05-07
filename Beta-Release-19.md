@@ -40,6 +40,7 @@ void addTerrainOverlay(QString id, qint32 x, qint32 y, QColor color = Qt::white,
 * added option to mod in air units moving over ground units for example. See https://github.com/Robosturm/Commander_Wars/wiki/Modding-Movement-through-units
 * several stats of units like max ammo, max fuel or weapons are now part of a savegame. So you don't need to hack around that anymore. Also those values get loaded depending wether it's a savegame or a mod, so modified units get proberly loaded if the map is loaded with a different mod.
 * actions got a new function telling the game if the action requires an empty space or not. By default this is false and only true for loading and oozium movements. Please check your mod if it has actions that need that flag to be true when moving with a unit.
+* added a vanilla mod which allows air units to move through air and sea units and vice versa
 
 # Bug fixes
 * fixed multiturn pathing allowing to cross enemy units. No more sneaking around here
