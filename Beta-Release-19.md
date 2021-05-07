@@ -36,7 +36,7 @@ void addTerrainOverlay(QString id, qint32 x, qint32 y, QColor color = Qt::white,
 * added an option to adda custom fullscreen battle background image. Checkout the game/res.xml
 * you can disable loading of the base game music in menu's by calling audio.setLoadBaseGameFolders(false). (This doesn't work during the initial loading screen /starting of the game)
 * if you modded some of the vanilla actions it's highly recommended to check for changes in the vanilla version. Since a lot of those actions got sounds or some code for the start of turn queueing of animations same goes for the refuelling via buildings. Ignoring this won't break your mod but will remove new the queueing or sound effects
-* added a developer mode ingame commands starting with game:. Now only work once setDeveloperMode(true) was called via the console. This also changes how campaigns can be tested and enables debug console output. (All campaign maps should be playable and co's and map setup can be changed before starting a map).
+* added a developer mode ingame commands starting with game:. Now only work once setDeveloperMode(true) was called via the console. This also changes how campaigns can be tested and enables debug console output. (All campaign maps should be playable and co's and map setup can be changed before starting a map). Also the console output level is set to debug.
 * added option to mod in air units moving over ground units for example. See https://github.com/Robosturm/Commander_Wars/wiki/Modding-Movement-through-units
 * several stats of units like max ammo, max fuel or weapons are now part of a savegame. So you don't need to hack around that anymore. Also those values get loaded depending wether it's a savegame or a mod, so modified units get proberly loaded if the map is loaded with a different mod.
 * actions got a new function telling the game if the action requires an empty space or not. By default this is false and only true for loading and oozium movements. Please check your mod if it has actions that need that flag to be true when moving with a unit.
@@ -51,18 +51,19 @@ void addTerrainOverlay(QString id, qint32 x, qint32 y, QColor color = Qt::white,
 * fixed a bug which caused colors of buildings not always updating
 * fixed a bug causing players to select one perk less than setup in the rule selection
 * fixed a bug which prevented startOfTurn script actions happening when day to day screen was permanent
-* fixed the player and co selection for aw2 missin "great sea battle". You can now correctly select the co's the ai is set to human for player 2 and 3 and they're your allies.
+* fixed the player and co selection for aw2 mission "great sea battle". You can now correctly select the co's the ai is set to human for player 2 and 3 and they're your allies.
 * fixed a minor memory leak when entering the map editor
 * fixed a bug that the minimap showed unit positions and captured buildings when a dialog is present a the start of a map. No more cheating here
 * several unit sprites got some pixel errors fixed. Big thx to Everglass for his work here.
 * fixed a problem which showed some pixel of the next frame on the left border of an image. This was mainly noticeable during dialogs and there for the CO-face. The fix effects everything that gets rendered so less weird pixels for you.
-* fixed a problem with the console showing the text inputed not fully when having a large log history.
-* fixed a crash happening when hovering a map which was be won with a co not available right cause the mod has been disabled
+* fixed a problem with the console showing the text inserted not fully when having a large log history.
+* fixed a crash happening when hovering a map which was won with a co not available right cause the mod has been disabled
 * fixed that the chat disappears after a certain amount of messages
 * fixed a very rare case in which the savegame didn't contain the complete state of the last performed action (when saving while an action is running.)
 * fixed several offset errors in battleanimations. --> They still need some work but every release we get better here. :)
+* and probably a lot more which i forgot to mention
 
 # Other
 * improved debug outputs in case of crashes
 * improved audio handling / music engine creation
-* improved / fixed several parts of the memory management of CoW. Game runs now even more stable when before/if it crashes it's less random.
+* improved / fixed several parts of the memory management of CoW. Game runs now even more stable when before and if it crashes it's less random.
