@@ -1,4 +1,5 @@
-In Progress
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_19
+
 # Features
 * added option for selecting perks at random
 * added option to save and load a perk selection.
