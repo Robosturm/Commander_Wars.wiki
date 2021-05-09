@@ -72,3 +72,4 @@ void addTerrainOverlay(QString id, qint32 x, qint32 y, QColor color = Qt::white,
 * improved debug outputs in case of crashes
 * improved audio handling / music engine creation
 * improved / fixed several parts of the memory management of CoW. Game runs now even more stable when before and if it crashes it's less random.
+* a functional test version of an ui generator based on a xml is available. check it out in the resource folder under ui. If you want to add some additional ui items
