@@ -7,6 +7,8 @@ For debugging and testing take a look [here](https://github.com/Robosturm/Comman
 
 For Variable Support take a look [here](https://github.com/Robosturm/Commander_Wars/wiki/Using-Script-Variables)
 
+For a general tutorial on JavaScript visit: https://www.w3schools.com/js/
+
 # Modding Concept
 Commander Wars uses Qt's Qml-Engine to extend and provide unit, co, terrain, building etc. data to the core C++-Engine.
 Making it easy to add new functionality to the game by providing a javascript.
