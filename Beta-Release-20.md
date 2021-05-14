@@ -3,10 +3,12 @@ In progress
 # Features
 * Tanks battle animation is now smoother
 * capture animations are slightly faster and the infantry now makes a jump sound
-* added co-units: AT-Cycle, Siege Cannon, Tank Hunter
+* added co-units: AT-Cycle, Siege Cannon, Tank Hunter, Intel Truck
 
 # Bug fixes
 * fixed a bug that prevented loading userdata from a previous release when entering the username in the start menu
+* the cloack system was in the game but never worked as intented with the introduction of several co units, this has been fixed and the system has been extended
 
 # Modding
 * added an additional option to sort the units inside a unit group
+* several  previous static information like description, defense stars, vision etc. now get called with the unit, terrain or building which asks for the information. This should further extend the modding options of CoW.
