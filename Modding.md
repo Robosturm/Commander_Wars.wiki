@@ -33,6 +33,11 @@ This is a list of global objects that are additionally provided by the game in a
 * GameConsole -> the ingame console reachable via F1
 * audio -> the audio engine use it to play cool sounds and music. Let's rock.
 * globals -> variable containing static functions provided to the engine -> like randInt
+* coSpriteManager -> access for removing and manipulating some co data from the game
+* unitSpriteManager -> access for removing units from the game
+* buildingSpriteManager -> access for removing buildings from the game
+* terrainSpriteManager -> access for removing terrains from the game
+* coPerkSpriteManager -> access for removing perks from the game
 * Global -> pointer object to the global javascript object which owns everything
     * Using this object is key to access certain information from anywhere in the game.
 The object contains all loaded javascripts in a table accessing one of the scripts can be done by the following line:
