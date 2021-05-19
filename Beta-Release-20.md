@@ -10,6 +10,7 @@ In progress
 * fixed a bug that prevented loading userdata from a previous release when entering the username in the start menu
 * the cloack system was in the game but never worked as intented with the introduction of several co units, this has been fixed and the system has been extended
 * fixed the loading lists for several co units
+* fixed a crash when killing a unit with an oozium
 
 # Modding
 * added an additional option to sort the units inside a unit group
