@@ -5,6 +5,9 @@ In progress
 * capture animations are slightly faster and the infantry now makes a jump sound
 * added co-units: AT-Cycle, Siege Cannon, Tank Hunter, Intel Truck, Commando, Smuggler
 * more aw dc campaign scripts
+* added option to smaller the ingame menu size 
+* added scrollbars to the ingame menu
+* added auto adjustments to the ingame menu to go to adding scrollbars if the menu doesn't fit onto the screen
 
 # Bug fixes
 * fixed a bug that prevented loading userdata from a previous release when entering the username in the start menu
