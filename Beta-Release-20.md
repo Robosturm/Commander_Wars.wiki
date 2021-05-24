@@ -12,6 +12,7 @@ In progress
     * Smuggler recon type unit that can repair for free everywhere and refuel units
     * Logistic Truck a resupply unit that grants money for resuppling
     * Chaperon anti-air unit that can negate one indirect attack on own units per turn
+    * Partisan a unit that makes enemy capturing around it a lot harder
 * more aw dc campaign scripts
 * added option to smaller the ingame menu size 
 * added scrollbars to the ingame menu
