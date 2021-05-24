@@ -3,7 +3,15 @@ In progress
 # Features
 * Tank battle animations are now smoother
 * capture animations are slightly faster and the infantry now makes a jump sound
-* added co-units: AT-Cycle, Siege Cannon, Tank Hunter, Intel Truck, Commando, Smuggler
+* added co-units:
+    * AT-Cycle
+    * Siege Cannon long range artillery which gains firepower when it doesn't move
+    * Tank Hunter a tank that destroys fuel of attacked units.
+    * Intel Truck a unit that can cloak allied units
+    * Commando special infantry that gets cloaked in mountains
+    * Smuggler recon type unit that can repair for free everywhere and refuel units
+    * Logistic Truck a resupply unit that grants money for resuppling
+    * Chaperon anti-air unit that can negate one indirect attack on own units per turn
 * more aw dc campaign scripts
 * added option to smaller the ingame menu size 
 * added scrollbars to the ingame menu
@@ -14,7 +22,9 @@ In progress
 * the cloack system was in the game but never worked as intented with the introduction of several co units, this has been fixed and the system has been extended
 * fixed the loading lists for several co units
 * fixed a crash when killing a unit with an oozium
+* fixed a bug in how postBattle-Events get called the gotAttacked flag was set wrong here.
 
 # Modding
 * added an additional option to sort the units inside a unit group
 * several  previous static information like description, defense stars, vision etc. now get called with the unit, terrain or building which asks for the information. This should further extend the modding options of CoW.
+* extended options for action_fire and offensive/defensive bonus. However this makes old mods which changed code in the ACTION_FIRE-script incompatible with this release.
