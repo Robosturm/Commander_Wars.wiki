@@ -17,6 +17,7 @@ In progress
 * added option to smaller the ingame menu size 
 * added scrollbars to the ingame menu
 * added auto adjustments to the ingame menu to go to adding scrollbars if the menu doesn't fit onto the screen
+* the minimap in the right upper corner now automatically focuses on the field your viewing. If the minimap doesn't fit in the area.
 
 # Bug fixes
 * fixed a bug that prevented loading userdata from a previous release when entering the username in the start menu
