@@ -13,6 +13,7 @@ In progress
     * Logistic Truck a resupply unit that grants money for resuppling
     * Chaperon anti-air unit that can negate one indirect attack on own units per turn
     * Partisan a unit that makes enemy capturing around it a lot harder
+    * Hot Tank a recon type unit that gains firepower based on the distance moved.
 * more aw dc campaign scripts
 * added option to smaller the ingame menu size 
 * added scrollbars to the ingame menu
