@@ -14,6 +14,7 @@ In progress
     * Chaperon anti-air unit that can negate one indirect attack on own units per turn
     * Partisan a unit that makes enemy capturing around it a lot harder
     * Hot Tank a recon type unit that gains firepower based on the distance moved.
+    * Auto Tank a light tank unit that can attack twice each turn but only move once.
 * more aw dc campaign scripts
 * added option to smaller the ingame menu size 
 * added scrollbars to the ingame menu
