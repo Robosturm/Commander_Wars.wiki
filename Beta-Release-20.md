@@ -27,6 +27,7 @@ In progress
 * fixed the loading lists for several co units
 * fixed a crash when killing a unit with an oozium
 * fixed a bug in how postBattle-Events get called the gotAttacked flag was set wrong here.
+* fixed a couple of ui glitches
 
 # Modding
 * added an additional option to sort the units inside a unit group
