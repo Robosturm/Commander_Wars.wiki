@@ -29,6 +29,7 @@ In progress
 * fixed a bug in how postBattle-Events get called the gotAttacked flag was set wrong here.
 * fixed a couple of ui glitches
 * fixed war room co selection now only allows you to play with co's already bought
+* fixed a crash when using detailed transparent battle animation mode
 
 # Modding
 * added an additional option to sort the units inside a unit group
