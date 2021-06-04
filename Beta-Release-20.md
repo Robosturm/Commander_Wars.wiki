@@ -30,6 +30,8 @@ In progress
 * fixed a couple of ui glitches
 * fixed war room co selection now only allows you to play with co's already bought
 * fixed a crash when using detailed transparent battle animation mode
+* fixed colins power not activating
+* fixed lost basin in war room campaign not having a victory condition
 
 # Modding
 * added an additional option to sort the units inside a unit group
