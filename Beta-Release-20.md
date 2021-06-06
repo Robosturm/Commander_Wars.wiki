@@ -37,3 +37,5 @@ In progress
 * added an additional option to sort the units inside a unit group
 * several  previous static information like description, defense stars, vision etc. now get called with the unit, terrain or building which asks for the information. This should further extend the modding options of CoW.
 * extended options for action_fire and offensive/defensive bonus. However this makes old mods which changed code in the ACTION_FIRE-script incompatible with this release. Also of bug fixes have been done to functions previously not used by vanilla CoW
+* added option to save and read variables to a seperated file
+* added option to transform a unit into another one
