@@ -21,6 +21,8 @@ In progress
 * added auto adjustments to the ingame menu to go to adding scrollbars if the menu doesn't fit onto the screen
 * the minimap in the right upper corner now automatically focuses on the field your viewing. If the minimap doesn't fit in the area.
 * improved autosaving and enabled it by default. Maps are saved at the start of every humanplayers turn and override the oldest file. Campaign progress is automatically saved everytime you enter the campaign menu after finishing a map. You can change the amount of backups per save in the options
+* Pressing the cancel key or the right mouse key now correctly skips the current dialog and queued animations correctly. Contrary to left clicking/accepting which fast forwards the text to the next break point.
+* added preprocessing for mask and images which removes same very rare pixel errors.
 
 # Bug fixes
 * fixed a bug that prevented loading userdata from a previous release when entering the username in the start menu
@@ -40,3 +42,4 @@ In progress
 * extended options for action_fire and offensive/defensive bonus. However this makes old mods which changed code in the ACTION_FIRE-script incompatible with this release. Also of bug fixes have been done to functions previously not used by vanilla CoW
 * added option to save and read variables to a seperated file
 * added option to transform a unit into another one
+* disabling the newly added preprocessing for mask images can be done by setting the attribute maskExtend=false for an mask image. This shouldn't be needed
