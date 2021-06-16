@@ -6,3 +6,9 @@ Since Beta Release 19 you need to call setDeveloperMode(true) before and setDeve
 **2. Which OS are supported?**
 
 Currently Commander Wars supports windows. However you can compile the game for UNIX or IOS yourself.
+
+**3. How do i upgrade to a new version?
+1. Delete the resource-folder, the vanilla mods and the vanilla maps and copy over the new release
+2. Start the new version and use the import button and select the older release
+3. Copy the user.dat and ini-file and the mods/maps you want to
+Note: These rather complicate steps will be improved in the future and the answers changed once. Those are live.
