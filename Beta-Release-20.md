@@ -23,6 +23,7 @@ In progress
 * improved autosaving and enabled it by default. Maps are saved at the start of every humanplayers turn and override the oldest file. Campaign progress is automatically saved everytime you enter the campaign menu after finishing a map. You can change the amount of backups per save in the options
 * Pressing the cancel key or the right mouse key now correctly skips the current dialog and queued animations correctly. Contrary to left clicking/accepting which fast forwards the text to the next break point.
 * added preprocessing for mask and images which removes same very rare pixel errors. They have been very common with mods on my android tests
+* optimized auto capturing. It now also auto captures if an infantry got no orders and is on an enemy property
 
 # Bug fixes
 * fixed a bug that prevented loading userdata from a previous release when entering the username in the start menu
@@ -35,6 +36,7 @@ In progress
 * fixed a crash when using detailed transparent battle animation mode
 * fixed colins power not activating
 * fixed lost basin in war room campaign not having a victory condition
+* fixed some mod handling for required mods and incompatible mod tags
 
 # Modding
 * added an additional option to sort the units inside a unit group
