@@ -24,6 +24,8 @@ In progress
 * Pressing the cancel key or the right mouse key now correctly skips the current dialog and queued animations correctly. Contrary to left clicking/accepting which fast forwards the text to the next break point.
 * added preprocessing for mask and images which removes same very rare pixel errors. They have been very common with mods on my android tests
 * optimized auto capturing. It now also auto captures if an infantry got no orders and is on an enemy property
+* added aw-co mod
+* added aw 2-co mod
 
 # Bug fixes
 * fixed a bug that prevented loading userdata from a previous release when entering the username in the start menu
