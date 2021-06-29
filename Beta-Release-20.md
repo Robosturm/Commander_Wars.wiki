@@ -26,6 +26,7 @@ In progress
 * optimized auto capturing. It now also auto captures if an infantry got no orders and is on an enemy property
 * added aw-co mod
 * added aw 2-co mod
+* added several aw-ds maps ported by HammerGuy. Thx for your work here. 👍 
 
 # Bug fixes
 * fixed a bug that prevented loading userdata from a previous release when entering the username in the start menu
