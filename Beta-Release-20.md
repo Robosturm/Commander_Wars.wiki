@@ -40,6 +40,9 @@ In progress
 * fixed colins power not activating
 * fixed lost basin in war room campaign not having a victory condition
 * fixed some mod handling for required mods and incompatible mod tags
+* loosing units by hq victory no longer counts against you in tech score or unit statistics
+* ai no longer attacks neutral buildings when no neutral attack rule for the ai is active
+* the ai should be spam less transporter units and maintain a more healthy ratio to units deployed on the map.
 
 # Modding
 * added an additional option to sort the units inside a unit group
@@ -48,3 +51,6 @@ In progress
 * added option to save and read variables to a seperated file
 * added option to transform a unit into another one
 * disabling the newly added preprocessing for mask images can be done by setting the attribute maskExtend=false for an mask image. This shouldn't be needed
+
+# Other
+* error handling should create more specific log messages in the console etc.
