@@ -27,6 +27,9 @@ In progress
 * added aw-co mod
 * added aw 2-co mod
 * added several aw-ds maps ported by HammerGuy. Thx for your work here. 👍 
+* added option to disable mouse warping to the next menu entry etc. if you don't like it.
+* added a more detailed battle forecast for pc-versions which can be disabled in the options if you prefer the old aw version. Also removed the scaling of the damage info with the map zoom level.
+
 
 # Bug fixes
 * fixed a bug that prevented loading userdata from a previous release when entering the username in the start menu
