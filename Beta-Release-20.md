@@ -45,7 +45,7 @@ In progress
 * fixed some mod handling for required mods and incompatible mod tags
 * loosing units by hq victory no longer counts against you in tech score or unit statistics
 * ai no longer attacks neutral buildings when no neutral attack rule for the ai is active
-* the ai should be spam less transporter units and maintain a more healthy ratio to units deployed on the map.
+* the ai should be less likely to spam transporter units and maintain a more healthy ratio to units deployed on the map.
 
 # Modding
 * added an additional option to sort the units inside a unit group
@@ -57,3 +57,6 @@ In progress
 
 # Other
 * error handling should create more specific log messages in the console etc.
+* Upgraded to Qt 6.2
+* Vanilla resources are now compiled into the exe instead of floating around. You use the console command extractResources() to extract them into a folder if you need inspirations for modding.
+* Sounds should now play more synchronous to the animations
