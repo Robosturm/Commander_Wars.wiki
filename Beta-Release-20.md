@@ -2,7 +2,7 @@ In progress
 
 # Features
 * Tank battle animations are now smoother
-* capture animations are slightly faster and the infantry now makes a jump sound
+* capture animations are slightly faster and the infantry now makes a jump sound, also improved the overall animation to look way way better.
 * added co-units:
     * AT-Cycle
     * Siege Cannon long range artillery which gains firepower when it doesn't move
@@ -29,7 +29,8 @@ In progress
 * added several aw-ds maps ported by HammerGuy. Thx for your work here. 👍 
 * added option to disable mouse warping to the next menu entry etc. if you don't like it.
 * added a more detailed battle forecast for pc-versions which can be disabled in the options if you prefer the old aw version. Also removed the scaling of the damage info with the map zoom level.
-
+* added the original advance wars turn limit victory rule as capture race
+* added a new victory rule letting the player or team win with the highest tech and power score
 
 # Bug fixes
 * fixed a bug that prevented loading userdata from a previous release when entering the username in the start menu
