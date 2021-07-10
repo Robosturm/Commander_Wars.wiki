@@ -55,6 +55,7 @@ In progress
 * added option to save and read variables to a seperated file
 * added option to transform a unit into another one
 * disabling the newly added preprocessing for mask images can be done by setting the attribute maskExtend=false for an mask image. This shouldn't be needed
+* changed base image size from 24 pixels to 32 pixels. This effects mainly Walking sprites here the scaling doesn't get adjusted automatically and other animations like that of powers. This is a relative simple task by searching for 1.5 in the scripts in most cases and replace it with 2.
 
 # Other
 * error handling should create more specific log messages in the console etc.
