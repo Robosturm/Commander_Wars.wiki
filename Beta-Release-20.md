@@ -31,6 +31,7 @@ In progress
 * added a more detailed battle forecast for pc-versions which can be disabled in the options if you prefer the old aw version. Also removed the scaling of the damage info with the map zoom level.
 * added the original advance wars turn limit victory rule as capture race
 * added a new victory rule letting the player or team win with the highest tech and power score
+* some performance improvements.... e.g. achievement menu will be a lot less laggy
 
 # Bug fixes
 * fixed a bug that prevented loading userdata from a previous release when entering the username in the start menu
