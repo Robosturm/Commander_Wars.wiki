@@ -15,7 +15,7 @@ In progress
     * Partisan a unit that makes enemy capturing around it a lot harder
     * Hot Tank a recon type unit that gains firepower based on the distance moved.
     * Auto Tank a light tank unit that can attack twice each turn but only move once.
-* more aw dc campaign scripts
+* aw dc campaign is now playable minus the last mission sunrise.
 * added option to smaller the ingame menu size 
 * added scrollbars to the ingame menu
 * added auto adjustments to the ingame menu to go to adding scrollbars if the menu doesn't fit onto the screen
@@ -49,6 +49,7 @@ In progress
 * loosing units by hq victory no longer counts against you in tech score or unit statistics
 * ai no longer attacks neutral buildings when no neutral attack rule for the ai is active
 * the ai should be less likely to spam transporter units and maintain a more healthy ratio to units deployed on the map.
+* fixed a bug leading to sounds being played at the wrong time during animations if the animation speed is greater than 1
 
 # Modding
 * added an additional option to sort the units inside a unit group
@@ -64,4 +65,4 @@ In progress
 * error handling should create more specific log messages in the console etc.
 * Upgraded to Qt 6.2
 * Vanilla resources are now compiled into the exe instead of floating around. You use the console command extractResources() to extract them into a folder if you need inspirations for modding.
-* Sounds should now play more synchronous to the animations
+* Sounds and music are loaded faster
