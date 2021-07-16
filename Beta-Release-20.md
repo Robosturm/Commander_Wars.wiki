@@ -1,6 +1,7 @@
 In progress
 
 # Features
+* the biggest one of all the changes is support for android devices.
 * Tank battle animations are now smoother
 * capture animations are slightly faster and the infantry now makes a jump sound, also improved the overall animation to look way way better.
 * added co-units:
