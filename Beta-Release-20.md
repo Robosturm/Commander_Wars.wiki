@@ -33,6 +33,7 @@ In progress
 * added a new victory rule letting the player or team win with the highest tech and power score
 * some performance improvements.... e.g. achievement menu will be a lot less laggy
 * oilrigs can be placed on land
+* improved ai speed on larger maps
 
 # Bug fixes
 * fixed a bug that prevented loading userdata from a previous release when entering the username in the start menu
@@ -50,6 +51,7 @@ In progress
 * ai no longer attacks neutral buildings when no neutral attack rule for the ai is active
 * the ai should be less likely to spam transporter units and maintain a more healthy ratio to units deployed on the map.
 * fixed a bug leading to sounds being played at the wrong time during animations if the animation speed is greater than 1
+* fixed a bug leading to a freeze when achieving an achievement
 
 # Modding
 * added an additional option to sort the units inside a unit group
