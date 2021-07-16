@@ -8,19 +8,19 @@ Since Beta Release 19 you need to call setDeveloperMode(true) before and setDeve
 Currently Commander Wars supports windows. However you can compile the game for UNIX or IOS yourself.
 Since Beta Release 20 Android is supported as well.
 
-**3. Where do i get fanmade custom stuff?
+**3. Where do i get fanmade custom stuff?**
 
 Most fanmade mods and maps can be found on the discord server https://discord.gg/ZqExNgm
 
-**4 How do i install custom mods?
+**4 How do i install custom mods?**
 
 Simply download it and place it in the mods folder. Afterwards you can activate the mod in the option menu under mods.
 
-**5 How do i install custom maps?
+**5 How do i install custom maps?**
 
 Simply download it and place it in the maps folder.
 
-**6. How do i upgrade to a new version?
+**6. How do i upgrade to a new version?**
 
 1. Delete the resource-folder, the vanilla mods and the vanilla maps and copy over the new release
 2. Start the new version and use the import button and select the older release
