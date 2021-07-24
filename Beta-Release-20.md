@@ -63,6 +63,7 @@ In progress
 * disabling the newly added preprocessing for mask images can be done by setting the attribute maskExtend=false for an mask image. This shouldn't be needed
 * changed base image size from 24 pixels to 32 pixels. This effects mainly Walking sprites here the scaling doesn't get adjusted automatically and other animations like that of powers. This is a relative simple task by searching for 1.5 in the scripts in most cases and replace it with 2.
 * overworld battle animations are now fully moddable
+* all action list, loading list functions etc. have been reworked to have an array that can be extended instead of having to mod the whole function making it easier to create cross compatible mods
 
 # Other
 * error handling should create more specific log messages in the console etc.
