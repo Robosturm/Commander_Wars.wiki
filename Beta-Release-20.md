@@ -35,6 +35,8 @@ In progress
 * some performance improvements.... e.g. achievement menu will be a lot less laggy
 * oilrigs can be placed on land
 * improved ai speed on larger maps
+* added mist of war a weaker version of fog of war.
+* several changes to certain co's
 
 # Bug fixes
 * fixed a bug that prevented loading userdata from a previous release when entering the username in the start menu
@@ -64,6 +66,7 @@ In progress
 * changed base image size from 24 pixels to 32 pixels. This effects mainly Walking sprites here the scaling doesn't get adjusted automatically and other animations like that of powers. This is a relative simple task by searching for 1.5 in the scripts in most cases and replace it with 2.
 * overworld battle animations are now fully moddable
 * all action list, loading list functions etc. have been reworked to have an array that can be extended instead of having to mod the whole function making it easier to create cross compatible mods
+* you can now check for the luck mode requested by the game for the damage calculations
 
 # Other
 * error handling should create more specific log messages in the console etc.
