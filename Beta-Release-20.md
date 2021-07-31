@@ -55,6 +55,7 @@ In progress
 * the ai should be less likely to spam transporter units and maintain a more healthy ratio to units deployed on the map.
 * fixed a bug leading to sounds being played at the wrong time during animations if the animation speed is greater than 1
 * fixed a bug leading to a freeze when achieving an achievement
+* fixed ai attacking pipe seams in the aw2 campaign
 
 # Modding
 * added an additional option to sort the units inside a unit group
