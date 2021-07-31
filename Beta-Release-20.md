@@ -37,6 +37,7 @@ In progress
 * improved ai speed on larger maps
 * added mist of war a weaker version of fog of war.
 * several changes to certain co's
+* normal ai should be more passive and be better with units when retreating with units
 
 # Bug fixes
 * fixed a bug that prevented loading userdata from a previous release when entering the username in the start menu
