@@ -37,7 +37,9 @@ Visit the dicsord server to get several fan made mods which add new CO's, new Un
 * AW/DoR like Units go to options and mods to swap them
 * Singleplayer vs several different ai strengths.
 * Multiplayer (no Game Server exists yet) but you can play via a VLAN like Hamachi or host your own server to play a multiplayer game.
-* game rules
+* huge customization options for game rules and the option to quickly save and load your favorite ruleset
+* animations for powers, unit walking, black hole buildings
+* battle animations
 * * All AW/DS, AW/DoR Rules including Ban-Lists for Units and an option to save and load a custom list
 * * weather forecast showing you the weather for the next turns
 * * more or less balanced random weather compared to AW-Games. Weather always remains the same for all players for a turn
