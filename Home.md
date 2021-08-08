@@ -73,6 +73,7 @@ Visit the dicsord server to get several fan made mods which add new CO's, new Un
 * Advance Wars 2 Normal Campaign
 * zooming in and out of the map
 * Achievements
+* co-perks like in aw ds
 * hachi's shop unlock co's maps and perks while playing the game
 * Ingame-Script-Editor for Maps for those who aren't good with javascript programming. Here you can create custom events, dialogs etc, for a map
 * Creating of own Campaigns including Dialogs, spawning units additional victory conditions and a lot more is supported.
