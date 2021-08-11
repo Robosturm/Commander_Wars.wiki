@@ -38,6 +38,7 @@ In progress
 * added mist of war a weaker version of fog of war.
 * several changes to certain co's
 * normal ai should be more passive and be better with units when retreating with units
+* the map editor got two toggeable overlay grids which should make map creating a lot easier
 
 # Bug fixes
 * fixed a bug that prevented loading userdata from a previous release when entering the username in the start menu
@@ -57,6 +58,7 @@ In progress
 * fixed a bug leading to sounds being played at the wrong time during animations if the animation speed is greater than 1
 * fixed a bug leading to a freeze when achieving an achievement
 * fixed ai attacking pipe seams in the aw2 campaign
+* fixed several vanilla memory leaks in js and c++
 
 # Modding
 * added an additional option to sort the units inside a unit group
@@ -69,6 +71,7 @@ In progress
 * overworld battle animations are now fully moddable
 * all action list, loading list functions etc. have been reworked to have an array that can be extended instead of having to mod the whole function making it easier to create cross compatible mods
 * you can now check for the luck mode requested by the game for the damage calculations
+* added a small memory tracking system resulting in an error message upon closing the game if memory got leaked by one of the current active mods
 
 # Other
 * error handling should create more specific log messages in the console etc.
