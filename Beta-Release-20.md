@@ -41,6 +41,7 @@ In progress
 * the map editor got two toggeable overlay grids which should make map creating a lot easier
 * several ui's got a facelift
 * general performance improvement
+* several vanilla mods have been transformed to vanilla features which can be enabled/disabled
 
 # Bug fixes
 * fixed a bug that prevented loading userdata from a previous release when entering the username in the start menu
@@ -61,6 +62,7 @@ In progress
 * fixed a bug leading to a freeze when achieving an achievement
 * fixed ai attacking pipe seams in the aw2 campaign
 * fixed several vanilla memory leaks in js and c++
+* flares no longer can move and fire a flare rocket
 
 # Modding
 * added an additional option to sort the units inside a unit group
