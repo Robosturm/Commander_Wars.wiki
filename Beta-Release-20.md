@@ -39,6 +39,8 @@ In progress
 * several changes to certain co's
 * normal ai should be more passive and be better with units when retreating with units
 * the map editor got two toggeable overlay grids which should make map creating a lot easier
+* several ui's got a facelift
+* general performance improvement
 
 # Bug fixes
 * fixed a bug that prevented loading userdata from a previous release when entering the username in the start menu
@@ -72,6 +74,7 @@ In progress
 * all action list, loading list functions etc. have been reworked to have an array that can be extended instead of having to mod the whole function making it easier to create cross compatible mods
 * you can now check for the luck mode requested by the game for the damage calculations
 * added a small memory tracking system resulting in an error message upon closing the game if memory got leaked by one of the current active mods
+* a lot of previous hard to mod functions which directly returned an array now return an array which is easily moddable e.g. for actions a unit can perform etc.
 
 # Other
 * error handling should create more specific log messages in the console etc.
