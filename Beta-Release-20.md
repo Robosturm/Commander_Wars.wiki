@@ -42,6 +42,10 @@ In progress
 * several ui's got a facelift
 * general performance improvement
 * several vanilla mods have been transformed to vanilla features which can be enabled/disabled
+    * the unloading mod has been transfered into the game rule "transporter refresh"
+    * flares never get the option to move and launch it's flare and the corresponding mod has been removed
+    * Sell and Unit Transfer mod have been moved to the vanilla game and those actions are disabled by default in addition the resell value can be adjusted in the rules menu.
+    * the debuff perk mod has been moved to the vanilla game
 
 # Bug fixes
 * fixed a bug that prevented loading userdata from a previous release when entering the username in the start menu
