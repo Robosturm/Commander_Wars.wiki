@@ -81,6 +81,9 @@ In progress
 * you can now check for the luck mode requested by the game for the damage calculations
 * added a small memory tracking system resulting in an error message upon closing the game if memory got leaked by one of the current active mods
 * a lot of previous hard to mod functions which directly returned an array now return an array which is easily moddable e.g. for actions a unit can perform etc.
+* With the change to qt 6.2 the sound effect system got a major rework. Due to this change the interface for playing sounds has changed.
+    * Previously the optional argument to the sound folder was needed to be added. In most cases this was "resources/sounds/" This argument has been removed. This effects mostly battleanimations which used an delay for playing it's sounds. Mods with sounds in the battleanimations may not work.
+    * The game now caches all sounds during the startup of the game making playing sounds more smoother and faster. Each sound can be cached up to 10 times (might change in the future if needed). By default a sound is cached 10 times. To improve loading speed and memory usage it's recommended to add a res.xml file to custom sounds. See the vanilla res.xml for sounds as a base
 
 # Other
 * error handling should create more specific log messages in the console etc.
