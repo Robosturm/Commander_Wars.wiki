@@ -47,6 +47,7 @@ In progress
     * Sell and Unit Transfer mod have been moved to the vanilla game and those actions are disabled by default in addition the resell value can be adjusted in the rules menu.
     * the debuff perk mod has been moved to the vanilla game
     * awds movement mod. you can now select if ships can move through briges placed on sea tiles in the rule selection. Turned on by default
+* added more options for customize how a co gains power
 
 # Bug fixes
 * fixed a bug that prevented loading userdata from a previous release when entering the username in the start menu
