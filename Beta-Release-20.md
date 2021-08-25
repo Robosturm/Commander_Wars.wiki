@@ -48,6 +48,7 @@ In progress
     * the debuff perk mod has been moved to the vanilla game
     * awds movement mod. you can now select if ships can move through briges placed on sea tiles in the rule selection. Turned on by default
 * added more options for customize how a co gains power
+* improved power animations ans unit spawnig for yukio and sensei powers
 
 # Bug fixes
 * fixed a bug that prevented loading userdata from a previous release when entering the username in the start menu
@@ -69,6 +70,7 @@ In progress
 * fixed ai attacking pipe seams in the aw2 campaign
 * fixed several vanilla memory leaks in js and c++
 * flares no longer can move and fire a flare rocket
+* fixed awbw map importer disliking some pipe welds
 
 # Modding
 * added an additional option to sort the units inside a unit group
