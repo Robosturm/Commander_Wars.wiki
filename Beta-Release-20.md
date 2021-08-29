@@ -71,6 +71,7 @@ In progress
 * fixed several vanilla memory leaks in js and c++
 * flares no longer can move and fire a flare rocket
 * fixed awbw map importer disliking some pipe welds
+* fixed rendering of buttons and the vertical scrollbar
 
 # Modding
 * added an additional option to sort the units inside a unit group
@@ -88,6 +89,7 @@ In progress
 * With the change to qt 6.2 the sound effect system got a major rework. Due to this change the interface for playing sounds has changed.
     * Previously the optional argument to the sound folder was needed to be added. In most cases this was "resources/sounds/" This argument has been removed. This effects mostly battleanimations which used an delay for playing it's sounds. Mods with sounds in the battleanimations may not work.
     * The game now caches all sounds during the startup of the game making playing sounds more smoother and faster. Each sound can be cached up to 10 times (might change in the future if needed). By default a sound is cached 10 times. To improve loading speed and memory usage it's recommended to add a res.xml file to custom sounds. See the vanilla res.xml for sounds as a base
+* added support for using a matrix as colortable instead of a single table row.
 
 # Other
 * error handling should create more specific log messages in the console etc.
