@@ -49,6 +49,10 @@ In progress
     * awds movement mod. you can now select if ships can move through briges placed on sea tiles in the rule selection. Turned on by default
 * added more options for customize how a co gains power
 * improved power animations ans unit spawnig for yukio and sensei powers
+* hovercraft changes
+    * hovercrafts can no longer be produced in harbours
+    * hovercrafts lost 1 movementpoint across the board. Making them a good choice to start attacks across rivers but a bad unit on open terrain
+    * hovercrafts can no longer move freely over sea tiles. Instead the sea tile needs to be in a radius of 2 of a land tile which is treated as a coast-tile
 
 # Bug fixes
 * fixed a bug that prevented loading userdata from a previous release when entering the username in the start menu
