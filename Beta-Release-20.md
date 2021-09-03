@@ -52,7 +52,7 @@ In progress
 * hovercraft changes
     * hovercrafts can no longer be produced in harbours
     * hovercrafts lost 1 movementpoint across the board. Making them a good choice to start attacks across rivers but a bad unit on open terrain
-    * hovercrafts can no longer move freely over sea tiles. Instead the sea tile needs to be in a radius of 2 of a land tile which is treated as a coast-tile
+    * hovercrafts can no longer move freely over sea tiles. Instead the sea tile needs to be in a radius of 3 of a land tile which is treated as a coast-tile
     * the changes/nerfs should give hovercrafts the unique use-case to attack over chokepoints created by rivers but without being overall a better solution than their ground units counterpart
 * the rule-selection features an advance checkbox to toggle between the most common rules to change and all available options
 * co power gaining can be customized in several ways in the rule selection. Allowing several combinations of aw-dc and aw 1-3 rule sets.
