@@ -1,4 +1,5 @@
 **1. I don't want to unlock everything via the shop what can i do?**
+Since beta 20 click the version info on the main menu fast for 10 times.
 
 Simply start a game (you need to play a map) press F1 to open the console and enter game:userdata.unlockAllShopItems(true). This will unlock everything.
 Since Beta Release 19 you need to call setDeveloperMode(true) before and setDeveloperMode(false) after entering the unlock command
