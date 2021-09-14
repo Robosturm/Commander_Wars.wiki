@@ -26,3 +26,9 @@ Simply download it and place it in the maps folder.
 2. Start the new version and use the import button and select the older release
 3. Copy the user.dat and ini-file and the mods/maps you want to
 Note: These rather complicate steps will be improved in the future and the answers changed once. Those are live.
+
+** 7. How do i install Commander Wars on Android?**
+Make sure you have an android with at least version 6.0 and with armeabi-7 or higher (mostlikely having the first grants you the later)
+1. Download the apk
+2. Copy the apk to your phone
+3. Go to own folder select install apk and install Commander Wars on Adroid
