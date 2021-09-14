@@ -1,6 +1,6 @@
 # Setting up Commander Wars Build for Windows
 * CMake at least version 3.1.0
-* Download Qt 5.15.0 (with mingw32) and Qt-Creator 
+* Download Qt 6.2.0 (with mingw32 or mingw64) and Qt-Creator 
 * (Optional) Build SDL2 in the 3rd-Party-Project according to the Oxygine Readme Cmake documentation. Copy the compiled libs to the libs-folder -> not required for windows build normally since i did it before hand.
 * Open the CmakeLists-Project with Qt-Creator. 
 * Select Mingw32 as compiler-toolchain. 
