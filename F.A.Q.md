@@ -15,7 +15,9 @@ Most fanmade mods and maps can be found on the discord server https://discord.gg
 
 **4 How do i install custom mods?**
 
-Simply download it and place it in the mods folder. Afterwards you can activate the mod in the option menu under mods.
+Simply download it and place it in the mods folder or create a mods-folder first if it doesn't exist. Afterwards you can activate the mod in the 
+option menu under mods.
+For android the game folder is located here: Android\data\org.robosturm.commander_wars\files\Documents\commander_wars
 
 **5 How do i install custom maps?**
 
