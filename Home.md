@@ -90,6 +90,9 @@ Please don't post Bugs\Feature Request in any forum use the issues link.
 * Other people can find easily out if there issue has been adressed and fixed or if they need to post it and if it's duplicated i can easily link to the other issue.
 * You get feedback when or if a bug has been fixed and if i need more information.
 
+For a short new unit and co overview:
+See (CO-and-new-Unit-Overview)[https://github.com/Robosturm/Commander_Wars/wiki/CO-and-new-Unit-Overview]
+
 ## **Modding**
 Commander Wars adds a huge part of modding support by using Qt's JavaScript Engine Qml.
 1. adding changing Units\Terrains\Buildings\CO's
