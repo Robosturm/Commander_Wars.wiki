@@ -91,7 +91,7 @@ Please don't post Bugs\Feature Request in any forum use the issues link.
 * You get feedback when or if a bug has been fixed and if i need more information.
 
 For a short new unit and co overview:
-See (CO-and-new-Unit-Overview)[https://github.com/Robosturm/Commander_Wars/wiki/CO-and-new-Unit-Overview]
+See [CO-and-new-Unit-Overview](https://github.com/Robosturm/Commander_Wars/wiki/CO-and-new-Unit-Overview)
 
 ## **Modding**
 Commander Wars adds a huge part of modding support by using Qt's JavaScript Engine Qml.
