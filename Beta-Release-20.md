@@ -1,4 +1,4 @@
-In progress
+https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_20
 
 # Features
 * the biggest one of all the changes is support for android devices.
