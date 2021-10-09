@@ -1,4 +1,5 @@
 **1. I don't want to unlock everything via the shop what can i do?**
+
 Since beta 20 click the version info on the main menu fast for 10 times.
 
 Simply start a game (you need to play a map) press F1 to open the console and enter game:userdata.unlockAllShopItems(true). This will unlock everything.
@@ -31,7 +32,12 @@ Simply download it and place it in the maps folder.
 Note: These rather complicate steps will be improved in the future and the answers changed once. Those are live.
 
 ** 7. How do i install Commander Wars on Android?**
+
 Make sure you have an android with at least version 6.0 and with armeabi-7 or higher (mostlikely having the first grants you the later)
 1. Download the apk
 2. Copy the apk to your phone
 3. Go to own folder select install apk and install Commander Wars on Adroid
+
+** 8. How can i see the resources used in the game? **
+
+In the game press F1 enter extractResources() and wait till the game extract all files into the folder extracted Resources.
