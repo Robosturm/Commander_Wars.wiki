@@ -1,7 +1,12 @@
 in progress
 
 # Features
-* Overworld and Battle Animations can be enabled seperatly
+* added more battle backdrops for certain weathers (Big thx K'Braid)
+* overall more animated battle animations for the new factions (Big thx K'Braid)
+* added more sounds to battle animations
 
 # Bugs
-* Replays no longer mess around with replay speed and animation options
+* normal ai didn't build transport units correctly
+
+#Modding
+* calling GameConsole.printObjectDetails allows you to see the functions available in js of an object
