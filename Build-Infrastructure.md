@@ -13,6 +13,7 @@ Disclaimer: The Screenshots are taken from an older version of CoW. So please us
 * * Select the latest MingW version 32bit or 64bit or higher or msvc
 * * Select CMake in the Tools
 * * minimum setup for Commander Wars see picutre below
+* * you'll need to select the multimedia plugin as well, since Beta 20
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Setup.png)
 * Restart the PC after installing CMake and Qt.
 * Select CMake in the Kits-Menu reachable via the Extras -> Settings in Qt-Creator
