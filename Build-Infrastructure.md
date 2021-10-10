@@ -10,7 +10,7 @@
 # Step by Step Setup
 Disclaimer: The Screenshots are taken from an older version of CoW. So please use the information given in the texts. For Version and Tools. 
 * Download and Install Qt 6.2.0 from [Qt](https://www.qt.io/) 
-* * Select the latest MingW version 32bit or 64bit or higher
+* * Select the latest MingW version 32bit or 64bit or higher or msvc
 * * Select CMake in the Tools
 * * minimum setup for Commander Wars see picutre below
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Setup.png)
