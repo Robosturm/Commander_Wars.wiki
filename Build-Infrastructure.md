@@ -1,9 +1,8 @@
 # Setting up Commander Wars Build for Windows
 * CMake at least version 3.1.0
-* Download Qt 6.2.0 (with mingw32 or mingw64) and Qt-Creator 
-* (Optional) Build SDL2 in the 3rd-Party-Project according to the Oxygine Readme Cmake documentation. Copy the compiled libs to the libs-folder -> not required for windows build normally since i did it before hand.
+* Download Qt 6.2.0 (with mingw32 or mingw64 or msvc) and Qt-Creator 
 * Open the CmakeLists-Project with Qt-Creator. 
-* Select Mingw32 as compiler-toolchain. 
+* Select the compiler-toolchain. 
 * (Optional) Change the Install-Folder in the build settings
 * add a build step which builds the target Commander_Wars_translations to auto generate the translation files
 * build the project
