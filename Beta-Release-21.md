@@ -4,9 +4,26 @@ in progress
 * added more battle backdrops for certain weathers (Big thx K'Braid)
 * overall more animated battle animations for the new factions (Big thx K'Braid)
 * added more sounds to battle animations
+* added waste as a terrain type
+* added new hq looks. Thx HammerGuy
+* Carriers now repair loaded units in CoW and AW-DC mode
+* updated the initial junk of co descriptions. Thx Creed
+* You can now filter for maps in the map selection screen and add filter flags to maps. Note: This doesn't retro apply to maps made before this release. So filtering for bases etc. won't work for them. You can still play them
 
 # Bugs
-* normal ai didn't build transport units correctly
+* Sophie SCOP now works as intended
+* fixed some rendering issues for android and pc
+* fixed a crash when zooming in and out during ai turns
+* fixed a crash when 
+* AI no longer attacks neutral buildings if it deals no damage to them
+* Single HQ Victory Condition now works as intended
+* Setting unit build limits now works as intended
 
 #Modding
 * calling GameConsole.printObjectDetails allows you to see the functions available in js of an object
+* You'll be able to show custom co info stats and show the default unit stats. Or you can disable one of them. By default the normal unit stats are shown. Also the stat changes so icons and texts are fully moddable.
+* co.getBuildings now allows for searching for a specific building type
+
+#Mods
+* Advance Wars Darc Conflict terrains are no longer supported via mod to reduce the overall workload
+
