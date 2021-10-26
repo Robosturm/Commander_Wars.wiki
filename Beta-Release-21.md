@@ -23,6 +23,7 @@ in progress
 * calling GameConsole.printObjectDetails allows you to see the functions available in js of an object
 * You'll be able to show custom co info stats and show the default unit stats. Or you can disable one of them. By default the normal unit stats are shown. Also the stat changes so icons and texts are fully moddable.
 * co.getBuildings now allows for searching for a specific building type
+* icon for firing has been renamed from "fire" to "icon_fire" to be able to distinguish the terrain and the icon on wikipages
 
 #Mods
 * Advance Wars Darc Conflict terrains are no longer supported via mod to reduce the overall workload
