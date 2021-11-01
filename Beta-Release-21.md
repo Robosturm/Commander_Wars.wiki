@@ -8,10 +8,12 @@ in progress
 * added new hq looks. Thx HammerGuy
 * added improved terrain sprites for several terrains. Thx Hammerguy and K'Braid
 * buildings now get a snow effect during the weather snow. Thx Hammerguy
+* added a small weather transition animation similar to aw games.
 * Carriers now repair loaded units in CoW and AW-DC mode
 * updated the initial junk of co descriptions. Thx Creed
 * You can now filter for maps in the map selection screen and add filter flags to maps. Note: This doesn't retro apply to maps made before this release. So filtering for bases etc. won't work for them. You can still play them
 * added more alternate co skins and more alternate options.  (Big thx K'Braid)
+* improved performance for event handling. Highly noticeable on Android. Scrolling the map is now 1000 times smoother
 
 # Bugs
 * Sophie SCOP now works as intended
