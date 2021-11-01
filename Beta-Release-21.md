@@ -16,6 +16,7 @@ in progress
 * improved performance for event handling. Highly noticeable on Android. Scrolling the map is now 1000 times smoother
 * added initial version of Ion's CO Cairn.
 * added an initial version of Davis
+* added a new advanced game rule for enabling/disabling reduced terrain defense impact like in the original aw games. Default is on
 
 # Bugs
 * Sophie SCOP now works as intended
