@@ -17,6 +17,7 @@ in progress
 * added initial version of Ion's CO Cairn.
 * added an initial version of Davis
 * added a new advanced game rule for enabling/disabling reduced terrain defense impact like in the original aw games. Default is on
+* campaigns can now be configured to select the color of the co currently selected as first co.
 
 # Bugs
 * Sophie SCOP now works as intended
@@ -32,7 +33,9 @@ in progress
 * You'll be able to show custom co info stats and show the default unit stats. Or you can disable one of them. By default the normal unit stats are shown. Also the stat changes so icons and texts are fully moddable.
 * co.getBuildings now allows for searching for a specific building type
 * icon for firing has been renamed from "fire" to "icon_fire" to be able to distinguish the terrain and the icon on wikipages
+* hidding in terrain and getting defense from terrain are now to seperate functions
 
 #Mods
 * Advance Wars Darc Conflict terrains are no longer supported via mod to reduce the overall workload
 * weather effects are no longer loaded automatically you need to call "map.getGameRules().onWeatherChanged();" either directly in the weathers activate function or via an animation call like the vanilla weathers do.
+
