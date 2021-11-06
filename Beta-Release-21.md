@@ -34,6 +34,7 @@ in progress
 * co.getBuildings now allows for searching for a specific building type
 * icon for firing has been renamed from "fire" to "icon_fire" to be able to distinguish the terrain and the icon on wikipages
 * hidding in terrain and getting defense from terrain are now to seperate functions
+* the default chance for weathers is now moddable for maps which get newly created.
 
 #Mods
 * Advance Wars Darc Conflict terrains are no longer supported via mod to reduce the overall workload
