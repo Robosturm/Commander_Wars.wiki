@@ -18,6 +18,8 @@ in progress
 * added an initial version of Davis
 * added a new advanced game rule for enabling/disabling reduced terrain defense impact like in the original aw games. Default is on
 * campaigns can now be configured to select the color of the co currently selected as first co.
+* added support for campaign maps
+* ai is more likely to attack with co-units and should be more conservative with them
 
 # Bugs
 * Sophie SCOP now works as intended
