@@ -20,6 +20,8 @@ in progress
 * campaigns can now be configured to select the color of the co currently selected as first co.
 * added support for campaign maps
 * ai is more likely to attack with co-units and should be more conservative with them
+* Darc Conflicts Creeper has infested Commander Wars stay away from this viurs tile or loose health while staying on it
+* The weather mist has been added which creates fog of mist when active if no fog of war was selected.
 
 # Bugs
 * Sophie SCOP now works as intended
