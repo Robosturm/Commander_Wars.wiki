@@ -39,6 +39,8 @@ in progress
 * icon for firing has been renamed from "fire" to "icon_fire" to be able to distinguish the terrain and the icon on wikipages
 * hidding in terrain and getting defense from terrain are now to seperate functions
 * the default chance for weathers is now moddable for maps which get newly created.
+* separated terrain hide and terrain defense for units
+* fixed some typos in the general-folder api
 
 # Mods
 * Advance Wars Darc Conflict terrains are no longer supported via mod to reduce the overall workload
