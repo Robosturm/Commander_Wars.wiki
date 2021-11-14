@@ -22,12 +22,12 @@ in progress
 * ai is more likely to attack with co-units and should be more conservative with them
 * Darc Conflicts Creeper has infested Commander Wars stay away from this viurs tile or loose health while staying on it
 * The weather mist has been added which creates fog of mist when active if no fog of war was selected.
+* added support for gamepads which are supported by xinput. Mainly Xbox 360 or XBox one controllers etc.
 
 # Bugs
 * Sophie SCOP now works as intended
 * fixed some rendering issues for android and pc
 * fixed a crash when zooming in and out during ai turns
-* fixed a crash when 
 * AI no longer attacks neutral buildings if it deals no damage to them
 * Single HQ Victory Condition now works as intended
 * Setting unit build limits now works as intended
