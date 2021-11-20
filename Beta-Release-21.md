@@ -23,6 +23,7 @@ in progress
 * Darc Conflicts Creeper has infested Commander Wars stay away from this viurs tile or loose health while staying on it
 * The weather mist has been added which creates fog of mist when active if no fog of war was selected.
 * added support for gamepads which are supported by xinput. Mainly Xbox 360 or XBox one controllers etc.
+* added multiple alternate terrain styles with the help of Hammerguy and K'Braid
 
 # Bugs
 * Sophie SCOP now works as intended
