@@ -43,6 +43,7 @@ in progress
 * separated terrain hide and terrain defense for units
 * fixed some typos in the general-folder api
 * weather effects are no longer loaded automatically you need to call "map.getGameRules().onWeatherChanged();" either directly in the weathers activate function or via an animation call like the vanilla weathers do.
+* added option to make a co hide unit ranks and co-zones
 
 # Mods
 * Advance Wars Darc Conflict terrains are no longer supported via mod to reduce the overall workload
