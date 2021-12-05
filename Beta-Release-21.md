@@ -24,7 +24,7 @@ in progress
 * The weather mist has been added which creates fog of mist when active if no fog of war was selected.
 * added support for gamepads which are supported by xinput. Mainly Xbox 360 or XBox one controllers etc.
 * added multiple alternate terrain styles with the help of Hammerguy and K'Braid
-* added experimen4al support for iOS and ubuntu
+* added experimental support for iOS and ubuntu
 
 # Bugs
 * Sophie SCOP now works as intended
