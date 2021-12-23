@@ -1,4 +1,5 @@
-in progress
+Released:
+[Beta-Release-21](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_21_4)
 
 # Features
 * added more battle backdrops for certain weathers (Big thx K'Braid)
