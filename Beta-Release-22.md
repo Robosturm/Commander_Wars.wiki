@@ -10,6 +10,7 @@ In progress
 # Bugs
 * fixed some ai calculations
 * fixed some co enemy callbacks
+* fixed fixed sprites not loading correctly
 
 # Modding
 * added custom post load option for files starting with 3 _ e.g.  ___Test
