@@ -5,7 +5,7 @@ In progress
     * inlucding join capturing
 * Some mg weapons are less effective vs infantries. Forcing you to either build high tech units or anti-air/recons to one shot them
 * Added option to select when supply warnings for units show up.
-* 
+* added option to mute sound and music maintaining the volumes after unmuting
 
 # Bugs
 * fixed some ai calculations
@@ -13,3 +13,4 @@ In progress
 
 # Modding
 * added custom post load option for files starting with 3 _ e.g.  ___Test
+* added option to modify transport lists for co's and perks
