@@ -11,7 +11,8 @@ In progress
 # Bugs
 * fixed some ai calculations
 * fixed some co enemy callbacks
-* fixed fixed sprites not loading correctly
+* fixed fixed-sprites not loading correctly
+* fixed virtual keyboard in board for android and tablet devices
 
 # Modding
 * added custom post load option for files starting with 3 _ e.g.  ___Test
