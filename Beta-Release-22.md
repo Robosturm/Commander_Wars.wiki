@@ -7,6 +7,7 @@ In progress
 * Added option to select when supply warnings for units show up.
 * added option to mute sound and music maintaining the volumes after unmuting
 * added acutal fps support. Mainly useful for smartphones to reduce power consumption
+* added support to print the current map into a png file default key F6
 
 # Bugs
 * fixed some ai calculations
