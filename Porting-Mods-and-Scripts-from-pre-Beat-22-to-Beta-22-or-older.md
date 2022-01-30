@@ -12,10 +12,10 @@ Replace the left side with the right side:
 # Step 2
 Next you can search and replace for the following script types:
 ## Gamescripts
-"actionDone = function(action)" --> "actionDone = function(action, map)"
-"victory = function(team)" --> "victory = function(team, map)"
-"turnStart = function(turn, player)" --> "turnStart = function(turn, player, map)"
-"gameStart = function()" --> "gameStart = function(map)"
+* "actionDone = function(action)" --> "actionDone = function(action, map)"
+* "victory = function(team)" --> "victory = function(team, map)"
+* "turnStart = function(turn, player)" --> "turnStart = function(turn, player, map)"
+* "gameStart = function()" --> "gameStart = function(map)"
 
 ## For CO's
 * "gameStart = function()" --> "gameStart = function(map)"
