@@ -14,6 +14,12 @@ In progress
 * fixed some co enemy callbacks
 * fixed fixed-sprites not loading correctly
 * fixed virtual keyboard in board for android and tablet devices
+* fixed snow road auto-routing
+* fixed condition reading for building captured
+* fixed a crash when entering the wiki from the main menu
+* fixed multiplayer games with ai
+* fixed terrain tile edit feature
+* fixed auto color selection 
 
 # Modding
 * added custom post load option for files starting with 3 _ e.g.  ___Test
