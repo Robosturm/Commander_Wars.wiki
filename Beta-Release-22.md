@@ -9,6 +9,8 @@ In progress
 * added acutal fps support. Mainly useful for smartphones to reduce power consumption
 * added support to print the current map into a png file default key F6
 * improved ai speed during the attack phase
+* Note all mods and map/campaign scripts from older release are incompatible with this release. 
+    * See the porting page for help https://github.com/Robosturm/Commander_Wars/wiki/Porting-Mods-and-Scripts-from-pre-Beat-22-to-Beta-22-or-older
 
 # Bugs
 * fixed some ai calculations
@@ -27,3 +29,4 @@ In progress
 * added option to modify transport lists for co's and perks
 * mods touching the action_fire.js are highly incompatible. See ai-speed improvement
 * weapon type both no means a unit can use the weapon for direct and indirect attacks. If you want to restrict an indirect unit to indirect attacks the weapon type must be changed accordingly. See vanilla indirect units
+
