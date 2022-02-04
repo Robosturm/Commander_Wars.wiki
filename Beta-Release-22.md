@@ -13,6 +13,8 @@ In progress
     * See the porting page for help https://github.com/Robosturm/Commander_Wars/wiki/Porting-Mods-and-Scripts-from-pre-Beat-22-to-Beta-22-or-older
 * added more sorting and filtering options for the achievement menu. (Note: mod achievements should update the corresponding achievement creation) 
     * achievement progress isn't lost by this change
+* added new battle animation sprites for  amber corona and golden sun (Thx K'Braid)
+* added topbar cancel button mainly for touch-screen devices to add an alternativ to canceling via long press
 
 # Bugs
 * fixed some ai calculations
@@ -25,6 +27,7 @@ In progress
 * fixed multiplayer games with ai
 * fixed terrain tile edit feature
 * fixed auto color selection 
+* fixed sfx not playing on android
 
 # Modding
 * added custom post load option for files starting with 3 _ e.g.  ___Test
