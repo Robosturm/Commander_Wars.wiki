@@ -11,6 +11,8 @@ In progress
 * improved ai speed during the attack phase
 * Note all mods and map/campaign scripts from older release are incompatible with this release. 
     * See the porting page for help https://github.com/Robosturm/Commander_Wars/wiki/Porting-Mods-and-Scripts-from-pre-Beat-22-to-Beta-22-or-older
+* added more sorting and filtering options for the achievement menu. (Note: mod achievements should update the corresponding achievement creation) 
+    * achievement progress isn't lost by this change
 
 # Bugs
 * fixed some ai calculations
