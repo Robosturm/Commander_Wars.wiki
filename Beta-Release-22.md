@@ -8,6 +8,7 @@ In progress
 * added option to mute sound and music maintaining the volumes after unmuting
 * added acutal fps support. Mainly useful for smartphones to reduce power consumption
 * added support to print the current map into a png file default key F6
+* improved ai speed during the attack phase
 
 # Bugs
 * fixed some ai calculations
@@ -24,3 +25,5 @@ In progress
 # Modding
 * added custom post load option for files starting with 3 _ e.g.  ___Test
 * added option to modify transport lists for co's and perks
+* mods touching the action_fire.js are highly incompatible. See ai-speed improvement
+* weapon type both no means a unit can use the weapon for direct and indirect attacks. If you want to restrict an indirect unit to indirect attacks the weapon type must be changed accordingly. See vanilla indirect units
