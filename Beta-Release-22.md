@@ -29,4 +29,4 @@ In progress
 * added option to modify transport lists for co's and perks
 * mods touching the action_fire.js are highly incompatible. See ai-speed improvement
 * weapon type both no means a unit can use the weapon for direct and indirect attacks. If you want to restrict an indirect unit to indirect attacks the weapon type must be changed accordingly. See vanilla indirect units
-
+* added option to make a unit weather immune similar to the co weather immune effect. See ooziums as a reference
