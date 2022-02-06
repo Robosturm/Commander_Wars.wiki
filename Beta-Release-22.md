@@ -15,6 +15,7 @@ In progress
     * achievement progress isn't lost by this change
 * added new battle animation sprites for  amber corona and golden sun (Thx K'Braid)
 * added topbar cancel button mainly for touch-screen devices to add an alternativ to canceling via long press
+* added damage calculator
 
 # Bugs
 * fixed some ai calculations
