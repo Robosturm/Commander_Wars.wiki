@@ -16,6 +16,7 @@ In progress
 * added new battle animation sprites for  amber corona and golden sun (Thx K'Braid)
 * added topbar cancel button mainly for touch-screen devices to add an alternativ to canceling via long press
 * added damage calculator
+* added shadow sprites based on underground, made by K'Braid
 
 # Bugs
 * fixed some ai calculations
