@@ -17,12 +17,12 @@ This approach uses a predefined colortable to recolor the mask.
 In the first part i'll describe the specifications for the colortable.
 And in the second part the specification for the mask.
 ## Colortable
-The colortable has to have a width 256 pixel and a heigth of 1.
+The colortable has to have a width 256 pixel and a heigth of 256.
 The first pixel of the colortable has to be transparent.
 The next three pixel always represent a new color. So their is a maximum of 85 colors for a colortable.
 This means the pixels 1, 2, 3 need to be the same colors the pixels 4, 5, 6 have the next same color.
 ## Mask
-The engine uses the Red-Color channel to determine with which color it needs to replace the mask color from the colortable.
+The engine uses the Red-Color and Green-Color channel to determine with which color it needs to replace the mask color from the colortable.
 In a normal RGB range from 0 to 255.
 The Red-Value 0 replaces a mask color with transparent.
 
@@ -32,7 +32,7 @@ The Red Value 5 replaces a mask color with the second color.
 
 etc.
 
-The Green and Blue Color of the mask can have any value you like.
+The Blue Color of the mask can have any value you like.
 However i recommend to have them represent a similar darkness like the resulting ingame image will have.
 So it's easier to visually see how the mask will look ingame.
 
