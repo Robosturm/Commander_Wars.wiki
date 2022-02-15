@@ -17,6 +17,7 @@ In progress
 * added topbar cancel button mainly for touch-screen devices to add an alternativ to canceling via long press
 * added damage calculator
 * added shadow sprites based on underground, made by K'Braid
+* added option to observe a multiplayer game (requires to join while the game is still in the co selection + gamerules need to set to allow observation). Currently no restrictions apply for FoW games.
 
 # Bugs
 * fixed some ai calculations
@@ -30,6 +31,7 @@ In progress
 * fixed terrain tile edit feature
 * fixed auto color selection 
 * fixed sfx not playing on android
+* fixed robo-andy's cop/scop not dealing damage on suicide attacks
 
 # Modding
 * added custom post load option for files starting with 3 _ e.g.  ___Test
