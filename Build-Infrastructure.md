@@ -1,6 +1,6 @@
 # Setting up Commander Wars Build for Windows
 * CMake at least version 3.1.0
-* Download Qt 6.2.0 (with mingw32 or mingw64 or msvc) and Qt-Creator 
+* Download Qt 6.2.3 (with mingw32 or mingw64 or msvc) and Qt-Creator 
 * Open the CmakeLists-Project with Qt-Creator. 
 * Select the compiler-toolchain. 
 * (Optional) Change the Install-Folder in the build settings
@@ -9,7 +9,7 @@
 
 # Step by Step Setup
 Disclaimer: The Screenshots are taken from an older version of CoW. So please use the information given in the texts. For Version and Tools. 
-* Download and Install Qt 6.2.0 from [Qt](https://www.qt.io/) 
+* Download and Install Qt 6.2.3 from [Qt](https://www.qt.io/) 
 * * Select the latest MingW version 32bit or 64bit or higher or msvc
 * * Select CMake in the Tools
 * * minimum setup for Commander Wars see picutre below
