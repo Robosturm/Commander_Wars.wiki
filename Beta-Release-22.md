@@ -18,6 +18,7 @@ In progress
 * added damage calculator
 * added shadow sprites based on underground, made by K'Braid
 * added option to observe a multiplayer game (requires to join while the game is still in the co selection + gamerules need to set to allow observation). Currently no restrictions apply for FoW games.
+* added a sound effect when it's the start of a human player. Serving as a notifcation.
 
 # Bugs
 * fixed some ai calculations
