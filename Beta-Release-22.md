@@ -41,3 +41,4 @@ In progress
 * mods touching the action_fire.js are highly incompatible. See ai-speed improvement
 * weapon type both no means a unit can use the weapon for direct and indirect attacks. If you want to restrict an indirect unit to indirect attacks the weapon type must be changed accordingly. See vanilla indirect units
 * added option to make a unit weather immune similar to the co weather immune effect. See ooziums as a reference
+* added option to hide units/terrains/buildings from being shown in the editor. Default is getting shown
