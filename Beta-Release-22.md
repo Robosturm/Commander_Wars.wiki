@@ -20,6 +20,7 @@ In progress
 * added option to observe a multiplayer game (requires to join while the game is still in the co selection + gamerules need to set to allow observation). Currently no restrictions apply for FoW games.
 * added a sound effect when it's the start of a human player. Serving as a notifcation.
 * Several minor ui adjustments and improvements
+* tank hunters now deal extra damage against heavy tanks, neotanks, heavy hovercrafts and megatanks.
 
 # Bugs
 * fixed some ai calculations
