@@ -3,12 +3,14 @@ In progress
 # Features
 * more normal ai improvement
     * inlucding join capturing
+    * ai should spam less infantries
+    * improved ai speed during the attack phase
+    * ai will focus on less bases to produce units on maps with a lot of them like aw vanilla maps
 * Some mg weapons are less effective vs infantries. Forcing you to either build high tech units or anti-air/recons to one shot them
 * Added option to select when supply warnings for units show up.
 * added option to mute sound and music maintaining the volumes after unmuting
 * added acutal fps support. Mainly useful for smartphones to reduce power consumption
 * added support to print the current map into a png file default key F6
-* improved ai speed during the attack phase
 * Note all mods and map/campaign scripts from older release are incompatible with this release. 
     * See the porting page for help https://github.com/Robosturm/Commander_Wars/wiki/Porting-Mods-and-Scripts-from-pre-Beat-22-to-Beta-22-or-older
 * added more sorting and filtering options for the achievement menu. (Note: mod achievements should update the corresponding achievement creation) 
