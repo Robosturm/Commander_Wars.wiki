@@ -23,6 +23,9 @@ In progress
 * added a sound effect when it's the start of a human player. Serving as a notifcation.
 * Several minor ui adjustments and improvements
 * tank hunters now deal extra damage against heavy tanks, neotanks, heavy hovercrafts and megatanks.
+* K'Braid went into the bullet shop and bought some bullet animations. Several bullets and impact animations have been added
+* Battleanimation sounds have been improved
+* Sounds have an new replay option in terminating previous sounds if needed used for anti-airs firing
 
 # Bugs
 * fixed some ai calculations
