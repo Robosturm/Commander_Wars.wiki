@@ -42,6 +42,7 @@ In progress
 * fixed robo-andy's cop/scop not dealing damage on suicide attacks
 * fixed the semi global firerange keys 1 and 2 while having a unit selected.
 * Fuel can get negativ anymore
+* fixed a bug which allowed playing multiplayer games with different mod version leading to asynchorn behaviour
 
 # Modding
 * added custom post load option for files starting with 3 _ e.g.  ___Test
