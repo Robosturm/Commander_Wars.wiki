@@ -10,6 +10,7 @@ Special thanks for this release go to K'Braid for adding several sounds and spri
     * ai will focus on less bases to produce units on maps with a lot of them like aw vanilla maps
     * ai is more aggresiv and passiv at the same time. Depending on the influence of it in certain areas.
     * ai is better at transporting units across the same island and also is more likely to do transport assault attacks
+    * ai is better at selecting a good position for unloading troops
 * Some mg weapons are less effective vs infantries. Forcing you to either build high tech units or anti-air/recons to one shot them
 * Added option to select when supply warnings for units show up.
 * added option to mute sound and music maintaining the volumes after unmuting
