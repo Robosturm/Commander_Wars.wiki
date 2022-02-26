@@ -1,5 +1,7 @@
 In progress
 
+Special thanks for this release go to K'Braid for adding several sounds and sprites
+
 # Features
 * more normal ai improvement
     * inlucding join capturing
@@ -26,6 +28,9 @@ In progress
 * K'Braid went into the bullet shop and bought some bullet animations. Several bullets and impact animations have been added
 * Battleanimation sounds have been improved
 * Sounds have an new replay option in terminating previous sounds if needed used for anti-airs firing
+* improved sounds/animation replay of watermines
+* added a couple of alternate styles for some buildings
+* initial version of caulders nest (currently only a visual feature)
 
 # Bugs
 * fixed some ai calculations
@@ -43,6 +48,12 @@ In progress
 * fixed the semi global firerange keys 1 and 2 while having a unit selected.
 * Fuel can get negativ anymore
 * fixed a bug which allowed playing multiplayer games with different mod version leading to asynchorn behaviour
+* several text fixes
+* fixed bm mech battleanimation
+* fixed a crash when using edit terrain in the editor on neutral buildings
+* fixed music not playing for mods on android
+* fixed hachi not able to deploy piperunners on towns
+* fixed automatic color selection for armies in the war room
 
 # Modding
 * added custom post load option for files starting with 3 _ e.g.  ___Test
