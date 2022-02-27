@@ -35,6 +35,10 @@ Special thanks for this release go to K'Braid for adding several sounds and spri
 * added a couple of alternate styles for some buildings
 * initial version of caulders nest (currently only a visual feature)
 
+# Adjustments
+* snipers deal overall less damage to infantries
+* heavy tanks got more tanky. Neotanks are faster less tanky, Heavy tanks are slower but more tanky, Megatanks are the ground power house.
+
 # Bugs
 * fixed some ai calculations
 * fixed some co enemy callbacks
