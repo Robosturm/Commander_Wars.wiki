@@ -34,10 +34,17 @@ Special thanks for this release go to K'Braid for adding several sounds and spri
 * improved sounds/animation replay of watermines
 * added a couple of alternate styles for some buildings
 * initial version of caulders nest (currently only a visual feature)
+* Replays (Note replays of older versions aren't compatible with the new build)
+    * Added a Rewind day action
+    * Added access to the local info menu and options by clicking on the map --> just like in a normal game
+    * Added option to hide/show the replay bar
+    * On replay end the game doesn't automatically switch to the victory menu
+* added two more zoom out levels for maps
 
 # Adjustments
 * snipers deal overall less damage to infantries
-* heavy tanks got more tanky. Neotanks are faster less tanky, Heavy tanks are slower but more tanky, Megatanks are the ground power house.
+* heavy tanks got more tanky. Current Unit comparsion: Neotanks are faster less tanky, Heavy tanks are slower but more tanky, Megatanks are the ground power house. Hovercrafts are your river/water assault tanks
+* added 
 
 # Bugs
 * fixed some ai calculations
