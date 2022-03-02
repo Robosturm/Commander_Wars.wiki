@@ -48,13 +48,14 @@ Special thanks for this release go to K'Braid for adding several sounds and spri
 * fixed condition reading for building captured
 * fixed a crash when entering the wiki from the main menu
 * fixed multiplayer games with ai
+* fixed a bug which allowed playing multiplayer games with different mod version leading to asynchorn behaviour
+* fixed a rare multiplayer bug causing asynchron behaviour when starting a game with an infantry on an enemy building
 * fixed terrain tile edit feature
 * fixed auto color selection 
 * fixed sfx not playing on android
 * fixed robo-andy's cop/scop not dealing damage on suicide attacks
 * fixed the semi global firerange keys 1 and 2 while having a unit selected.
 * Fuel can get negativ anymore
-* fixed a bug which allowed playing multiplayer games with different mod version leading to asynchorn behaviour
 * several text fixes
 * fixed bm mech battleanimation
 * fixed a crash when using edit terrain in the editor on neutral buildings
