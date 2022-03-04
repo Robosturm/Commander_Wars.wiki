@@ -13,16 +13,16 @@ Here’s a list of the most important ones:
 How do I use those variables?
 If you have a object that supports script variables call the getScriptVariables () function
 For example:
->     var variables = co.getScriptVariables();
+>     var variables = co.getVariables();
 You can now access the variables either with createVariable(“VarName”) which will create the variable 
 if it doesn’t exist else returns the existing one or
 getVariable(“VarName”) which may return a nullptr,but is a little bit faster.
 For example:
->     var variables = co.getScriptVariables();
+>     var variables = co.getVariables();
 >     var counter = variables. createVariable(“counter”);
 Will create the variable counter or return the existing variable.
 Accessing data from the variable:
->     var variables = co.getScriptVariables();
+>     var variables = co.getVariables();
 >     var counter = variables. createVariable(“counter”);
 >     var value = counter.readDataInt32();
 >     value = value + 1;
