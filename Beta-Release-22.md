@@ -41,6 +41,7 @@ Special thanks for this release go to K'Braid for adding several sounds and spri
     * On replay end the game doesn't automatically switch to the victory menu
 * added two more zoom out levels for maps
 * added a damage table to the wiki
+* some icons have been updated. Big Thx to Cairn
 
 # Adjustments
 * snipers deal overall less damage to infantries
