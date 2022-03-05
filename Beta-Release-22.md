@@ -40,11 +40,14 @@ Special thanks for this release go to K'Braid for adding several sounds and spri
     * Added option to hide/show the replay bar
     * On replay end the game doesn't automatically switch to the victory menu
 * added two more zoom out levels for maps
+* added a damage table to the wiki
 
 # Adjustments
 * snipers deal overall less damage to infantries
 * heavy tanks got more tanky. Current Unit comparsion: Neotanks are faster less tanky, Heavy tanks are slower but more tanky, Megatanks are the ground power house. Hovercrafts are your river/water assault tanks
-* added 
+* Davis only gets luck or missfortune based on allied units vs. most enemy teams unit count
+* All weather co's (minus penny) change the weather for one day instead of 2.
+* tank hunters deal supstential more damage against expensive tanks
 
 # Bugs
 * fixed some ai calculations
