@@ -1,4 +1,5 @@
-In progress
+Can be found here
+https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-22
 
 Special thanks for this release go to K'Braid for adding several sounds and sprites
 
