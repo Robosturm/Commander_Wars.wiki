@@ -3,6 +3,10 @@ https://github.com/Robosturm/Commander_Wars/wiki/Beta-Release-22
 
 Special thanks for this release go to K'Braid for adding several sounds and sprites
 
+# Incompatible Warning
+* map scripts, campaign scripts and mods created with 21.4 or older are incompatible with this version.
+See the porting guide further down 
+
 # Features
 * more normal ai improvement
     * inlucding join capturing
