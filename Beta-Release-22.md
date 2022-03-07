@@ -1,5 +1,5 @@
 Can be found here
-https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_22_2_Update
+https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_22_2_v2
 
 Special thanks for this release go to K'Braid for adding several sounds and sprites
 
