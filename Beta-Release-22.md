@@ -1,6 +1,20 @@
 Can be found here
-Patched version from 10.03.2022
 https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_22_3_1
+
+Patched version from 10.03.2022 contains the following changes
+* Fixed a crash for the ai when playing on maps with multiple islands
+* improved map scrolling etc. during ai turns
+* fixed custom player colors not loading correctly
+* fixed visual glitch related to the map editor
+* improved ai speed
+* small ai adjustments on what to build and when
+* adjusted heavy tank/megatank stats slightly
+* changed icy retreat so no player 1 or 2 can escape instead of player 1
+* fixed a crash when finishing the one and only CoW campaign map --> Still need someone to add more maps. :(
+* fixed a ui bug for updating drop down menus on the fly
+* fixed the setting for disabling autosaves
+* changed rendering to skip frames instead of trying to repeat them. Mainly improves the performance when placing a large area in the editor
+
 
 Special thanks for this release go to K'Braid for adding several sounds and sprites
 
