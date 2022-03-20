@@ -1,5 +1,5 @@
 Can be found here
-https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_22_3_1
+https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_22_5_v2
 
 Patched version from 10.03.2022 contains the following changes
 * Fixed a crash for the ai when playing on maps with multiple islands
