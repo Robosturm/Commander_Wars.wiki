@@ -1,6 +1,22 @@
 Can be found here
 https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_22_5_v2
 
+Patched version from 20.03.2022
+* Upgrade to Qt 6.2.4
+* Fixed crashes related to multiplayer playing --> Timer timeout
+* Fixed animations not skipping correctly under certain conditions
+* performance improvement for loading/creating maps. Average increase is around the map height. So a map with 20 height will load or generate 20 times faster
+* ai performance improvement --> several step by step memory allocations have been reworked to one large allocation making everything a lot faster
+* fixed a crash when loading a game vs the ai
+* increased the responsive to key/mouse events in several locations
+* fixed some visual glitches. Looking at weird health bar pixel during battle animations.
+* added some tweaks for where the ai produces unit. You shouldn't be able to abuse missile logs of airports for example
+* ai should build more units which can attack units the ai has not a lot of units to fight against e.g. anti-air units
+* fixed an issue with joining multiplayer games with custom mods
+* fixed an issue with joining multiplayer maps with different os due to line ending problems. in the script files 
+* and some minor tweaks  and improvements
+https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_22_5_v2
+
 Patched version from 10.03.2022 contains the following changes
 * Fixed a crash for the ai when playing on maps with multiple islands
 * improved map scrolling etc. during ai turns
