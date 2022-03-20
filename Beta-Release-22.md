@@ -15,7 +15,6 @@ Patched version from 20.03.2022
 * fixed an issue with joining multiplayer games with custom mods
 * fixed an issue with joining multiplayer maps with different os due to line ending problems. in the script files 
 * and some minor tweaks  and improvements
-https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_22_5_v2
 
 Patched version from 10.03.2022 contains the following changes
 * Fixed a crash for the ai when playing on maps with multiple islands
