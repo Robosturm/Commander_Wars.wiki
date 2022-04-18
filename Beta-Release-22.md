@@ -1,5 +1,5 @@
 Can be found here
-https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_25_6
+[Release Beta_22_6](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_25_6)
 
 Patched version from 20.03.2022
 * Upgrade to Qt 6.2.4
