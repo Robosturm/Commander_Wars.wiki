@@ -2,6 +2,8 @@ In development
 
 # Features
 * added an option for default unit bannlist when saving a custom list
+* added unit/building preview to player color selection
+* added info for base movement costs to terrains with no unit on them
 
 # Bug Fixes
 * fixed a crash when opening a unit wiki page
