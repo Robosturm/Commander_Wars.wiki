@@ -4,6 +4,7 @@ In development
 * added an option for default unit bannlist when saving a custom list
 * added unit/building preview to player color selection
 * added info for base movement costs to terrains with no unit on them
+* added information to unit statistics which units got destroyed by whom and to whom you lost units.
 
 # Bug Fixes
 * fixed a crash when opening a unit wiki page
