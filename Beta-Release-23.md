@@ -5,6 +5,9 @@ In development
 * added unit/building preview to player color selection
 * added info for base movement costs to terrains with no unit on them
 * added information to unit statistics which units got destroyed by whom and to whom you lost units.
+* added option to reconnect to multiplayer games
+    * Note: Client names need to be unique from this version on
+* added option to connect to games running on a server including games with an ai
 
 # Bug Fixes
 * fixed a crash when opening a unit wiki page
