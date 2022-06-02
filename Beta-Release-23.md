@@ -8,6 +8,7 @@ In development
 * added option to reconnect to multiplayer games
     * Note: Client names need to be unique from this version on
 * added option to connect to games running on a server including games with an ai
+* added editor view to see the amount of buildings, units, terrains placed on a map (ui is fully moddable)
 
 # Bug Fixes
 * fixed a crash when opening a unit wiki page
