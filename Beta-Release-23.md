@@ -1,4 +1,4 @@
-In development
+Release is Beta 23.0 which can be found here: [CoW Beta 23.0](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_23)
 
 # Features
 * added an option for default unit bannlist when saving a custom list
