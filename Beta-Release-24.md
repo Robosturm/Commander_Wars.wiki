@@ -12,3 +12,4 @@ This release heavily evolves around making hosting a dedicated server so several
 # Bug Fixes
 * Fixed Alexis, Joey and Sanjuro in AW1, AW2 and AW DS mods.
 * Fixed a crash realted to long loading times of a savegame
+* Fixed an asychron issue related to multiplayer actions recevied at the exact time of an action getting finished
