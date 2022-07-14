@@ -10,6 +10,6 @@ The printed information can be viewn in the game by pressing **F1**.
 
 Another option is to open the console and call a function directly to test it leading the command with **game:** for example:
     
-    game:map.getPlayer(0).getCO(0).setPowerFilled(10)
+    game:game.getMap().getPlayer(0).getCO(0).setPowerFilled(10)
 
 This would set the power bar of the first co of the first player to 10 stars or the maximum if it's smaller.
