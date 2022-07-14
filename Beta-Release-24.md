@@ -8,8 +8,12 @@ This release heavily evolves around making hosting a dedicated server so several
 * added option to send mails for hosted dedicated server to reset passwords on a server
 * added a database (sqllite) to store userdata for dedicated server hosting
 * added option to select default audio output instead of a dedicated device
+* added option to load a savegame while playing a match
 
 # Bug Fixes
 * Fixed Alexis, Joey and Sanjuro in AW1, AW2 and AW DS mods.
 * Fixed a crash realted to long loading times of a savegame
 * Fixed an asychron issue related to multiplayer actions recevied at the exact time of an action getting finished
+
+# Modding
+* added option to change luck/misfortune for enemy players via a co or perk or tagpower
