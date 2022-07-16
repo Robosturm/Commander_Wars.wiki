@@ -14,6 +14,7 @@ This release heavily evolves around making hosting a dedicated server so several
 * Fixed Alexis, Joey and Sanjuro in AW1, AW2 and AW DS mods.
 * Fixed a crash realted to long loading times of a savegame
 * Fixed an asychron issue related to multiplayer actions recevied at the exact time of an action getting finished
+* fixed Robosturm's cop/scop names finally :D
 
 # Modding
 * added option to change luck/misfortune for enemy players via a co or perk or tagpower
