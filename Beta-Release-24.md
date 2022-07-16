@@ -17,3 +17,4 @@ This release heavily evolves around making hosting a dedicated server so several
 
 # Modding
 * added option to change luck/misfortune for enemy players via a co or perk or tagpower
+* added option to mod the power animation screen
