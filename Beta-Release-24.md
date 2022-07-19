@@ -1,4 +1,4 @@
-in progress
+Release is Beta 24.0 which can be found here: [CoW Beta 24.0](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_24)
 
 This release heavily evolves around making hosting a dedicated server so several games can be played at the same time with different people and doesn't add a lot of single player content.
 
