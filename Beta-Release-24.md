@@ -9,6 +9,7 @@ Fixes and changes:
 * Added option to queue events for the last loaded sprite of an animation. So you can have sequences like moving in -> wait -> moving out
 * CO-Styling now updates the selected color when changing which color you want to modify for a co
 * Fixed an issue on client side for processing dedicated server login events
+* swapped from msvc to mingw-compiler. This means less dependencies you may need to install (Looking at you windows redistributable). Also from my experience the mingw buildshave a better performance than the msvc build.
 
 This release heavily evolves around making hosting a dedicated server so several games can be played at the same time with different people and doesn't add a lot of single player content.
 
