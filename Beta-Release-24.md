@@ -1,4 +1,13 @@
-Release is Beta 24.0 which can be found here: [CoW Beta 24.0](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_24)
+Release is Beta 24.1 which can be found here: [CoW Beta 24.1](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_24_1)
+
+Hotfix 24.1 is out.
+Fixes and changes:
+* Fixed a crash when deleting units in the map editor
+* Fixed a crash when trying to copy+paste a unit in the editor
+* Fixed some special char handling the following signs & < > " ' should be processed and shown correctly in the ui when entering text
+* Added some more options for modding animations see the GameEnums.cpp file for related animation speed processing options like out quad etc. --> see the qt documentation for the exact curve behaviour
+* Added option to queue events for the last loaded sprite of an animation. So you can have sequences like moving in -> wait -> moving out
+* CO-Styling now updates the selected color when changing which color you want to modify for a co
 
 This release heavily evolves around making hosting a dedicated server so several games can be played at the same time with different people and doesn't add a lot of single player content.
 
