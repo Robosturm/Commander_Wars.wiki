@@ -6,6 +6,7 @@ Patch 24.2
 * fixed correct loading screen size on android under certain scenarios
 * added initial pf mission
 * added ac and ti bomber sprites
+* android apk's are now signed and build via github actions
 
 Hotfix 24.1 is out.
 Fixes and changes:
