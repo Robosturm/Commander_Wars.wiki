@@ -1,4 +1,11 @@
-Release is Beta 24.1 which can be found here: [CoW Beta 24.1](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_24_1)
+Release is Beta 24.2 which can be found here: [CoW Beta 24.1](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_24_2)
+
+Patch 24.2
+* fixed a bug with ai routing for predefined ai's
+* fixed some script editor import issues
+* fixed correct loading screen size on android under certain scenarios
+* added initial pf mission
+* added ac and ti bomber sprites
 
 Hotfix 24.1 is out.
 Fixes and changes:
