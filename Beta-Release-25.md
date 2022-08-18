@@ -7,6 +7,7 @@
 * added option to compile game without any windows
 * added script condition to check if a specific co was selected
 * added the building power plant which when captured increases the power charge rate of your co's.
+* changed forest defense to that of AW-DoR (3) instead of (2) stars
 
 # Bug Fixes
 * fixed a bug for aw 1,2, ds colin
