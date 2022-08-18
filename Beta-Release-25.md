@@ -1,3 +1,5 @@
+In development
+
 # Feature
 * menu's have been redesigned for easier navigation
 * watermines now only explode upon trapping and deal 5 damage to the trapped unit.
