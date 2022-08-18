@@ -8,6 +8,7 @@
 * added script condition to check if a specific co was selected
 * added the building power plant which when captured increases the power charge rate of your co's.
 * changed forest defense to that of AW-DoR (3) instead of (2) stars
+* updated depot-sprites. Thx to K'Braid. Decreased depot defense and give it the ability to resupply any unit parking on it at the start of each day (not player turn but day start)
 
 # Bug Fixes
 * fixed a bug for aw 1,2, ds colin
@@ -18,3 +19,4 @@
 
 # Modding
 * changing the power charge rate has been updated. See added for an example the old version still works, but the new one is simpler and more stream lined and stacks in a better way
+* you can now modify how a building repairs / resupplies units on a higher level. See the depot for an example.
