@@ -6,7 +6,13 @@
 * added several air unit battle animation sprites. Thx to general wadaling
 * added option to compile game without any windows
 * added script condition to check if a specific co was selected
+* added the building power plant which when captured increases the power charge rate of your co's.
 
 # Bug Fixes
 * fixed a bug for aw 1,2, ds colin
 * fixed formating of custom code when saving map scripts
+* fixed weld's missing a fraction of their background
+* fixed music reporting an error in the log --> only a logging issue
+
+# Modding
+* changing the power charge rate has been updated. See added for an example the old version still works, but the new one is simpler and more stream lined and stacks in a better way
