@@ -4,7 +4,7 @@
 * cruisers can now disarm watermines and take no damage from getting trapped by watermines
 * added caulders nest as functional version
 * added several air unit battle animation sprites. Thx to general wadaling
-* added option to compile game without any windows
+* added option to compile game without any window support.
 * added script condition to check if a specific co was selected
 * added the building power plant which when captured increases the power charge rate of your co's.
 * changed forest defense to that of AW-DoR (3) instead of (2) stars
@@ -16,6 +16,7 @@
 * fixed weld's missing a fraction of their background
 * fixed music reporting an error in the log --> only a logging issue
 * fixed a crash when trying to access player statistics in the victory menu
+* fixed using F6 to make a map shot cutting of rendered content till the game restarts
 
 # Modding
 * changing the power charge rate has been updated. See added for an example the old version still works, but the new one is simpler and more stream lined and stacks in a better way
