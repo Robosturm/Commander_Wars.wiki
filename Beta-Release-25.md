@@ -13,6 +13,7 @@
 * fixed formating of custom code when saving map scripts
 * fixed weld's missing a fraction of their background
 * fixed music reporting an error in the log --> only a logging issue
+* fixed a crash when trying to access player statistics in the victory menu
 
 # Modding
 * changing the power charge rate has been updated. See added for an example the old version still works, but the new one is simpler and more stream lined and stacks in a better way
