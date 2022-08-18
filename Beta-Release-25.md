@@ -11,6 +11,7 @@ In development
 * added the building power plant which when captured increases the power charge rate of your co's.
 * changed forest defense to that of AW-DoR (3) instead of (2) stars
 * updated depot-sprites. Thx to K'Braid. Decreased depot defense and give it the ability to resupply any unit parking on it at the start of each day (not player turn but day start)
+* it's now possible to change the sprite of a terrain tile on the fly via map scripts (needs hand written code)
 
 # Bug Fixes
 * fixed a bug for aw 1,2, ds colin
