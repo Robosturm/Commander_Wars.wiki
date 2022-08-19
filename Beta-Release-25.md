@@ -24,3 +24,4 @@ In development
 # Modding
 * changing the power charge rate has been updated. See added for an example the old version still works, but the new one is simpler and more stream lined and stacks in a better way
 * you can now modify how a building repairs / resupplies units on a higher level. See the depot for an example.
+* added end of turn callback to units, buildings, players and co's. Gets called before units gets unwaited
