@@ -20,6 +20,11 @@ In development
 * fixed music reporting an error in the log --> only a logging issue
 * fixed a crash when trying to access player statistics in the victory menu
 * fixed using F6 to make a map shot cutting of rendered content till the game restarts
+* fixed a crash for changing the co style for co's without a co-mini
+* fixed visual representation of loaded selected perks/perk bannlist
+* fixed a crasg when loading  a map with terrains of a mod not currently active --> Terrain gets correctly replaced with plains now
+* fixed a multiplayer bug where player colors are displayed incorrectly in the player selection menu
+* fixed missing background for broken weld tiles
 
 # Modding
 * changing the power charge rate has been updated. See added for an example the old version still works, but the new one is simpler and more stream lined and stacks in a better way
