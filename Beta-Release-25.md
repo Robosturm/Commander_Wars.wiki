@@ -25,6 +25,8 @@ In development
 * fixed a crasg when loading  a map with terrains of a mod not currently active --> Terrain gets correctly replaced with plains now
 * fixed a multiplayer bug where player colors are displayed incorrectly in the player selection menu
 * fixed missing background for broken weld tiles
+* fixed andy's firepower during cop and scop
+* fixed amy's cop description should have been 30% cost reduction not 80%
 
 # Modding
 * changing the power charge rate has been updated. See added for an example the old version still works, but the new one is simpler and more stream lined and stacks in a better way
