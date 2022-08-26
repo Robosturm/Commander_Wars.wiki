@@ -12,6 +12,7 @@ In development
 * changed forest defense to that of AW-DoR (3) instead of (2) stars
 * updated depot-sprites. Thx to K'Braid. Decreased depot defense and give it the ability to resupply any unit parking on it at the start of each day (not player turn but day start)
 * it's now possible to change the sprite of a terrain tile on the fly via map scripts (needs hand written code)
+* dedicated server hosting has been improved/finalized so it's working
 
 # Bug Fixes
 * fixed a bug for aw 1,2, ds colin
@@ -32,3 +33,7 @@ In development
 * changing the power charge rate has been updated. See added for an example the old version still works, but the new one is simpler and more stream lined and stacks in a better way
 * you can now modify how a building repairs / resupplies units on a higher level. See the depot for an example.
 * added end of turn callback to units, buildings, players and co's. Gets called before units gets unwaited
+
+# Other 
+* performance optimization
+* heavy ai work
