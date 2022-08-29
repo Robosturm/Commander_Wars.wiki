@@ -13,6 +13,8 @@ In development
 * updated depot-sprites. Thx to K'Braid. Decreased depot defense and give it the ability to resupply any unit parking on it at the start of each day (not player turn but day start)
 * it's now possible to change the sprite of a terrain tile on the fly via map scripts (needs hand written code)
 * dedicated server hosting has been improved/finalized so it's working
+* Aira's cop/scop will change the weather to sun for one day
+* added a marker to indigate the start of the next day to the co info bar
 
 # Bug Fixes
 * fixed a bug for aw 1,2, ds colin
