@@ -15,6 +15,8 @@ In development
 * dedicated server hosting has been improved/finalized so it's working
 * Aira's cop/scop will change the weather to sun for one day
 * added a marker to indigate the start of the next day to the co info bar
+* changed font rendering from sprite based to ttf-file rendering (ttf is the most common font format used in most text tools).
+    * The current font doesn't look very good and it would be highly appreciated if a better variant will be submitted to me. Thx in advance
 
 # Bug Fixes
 * fixed a bug for aw 1,2, ds colin
