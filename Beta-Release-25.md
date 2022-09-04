@@ -18,6 +18,7 @@ In development
 * changed font rendering from sprite based to ttf-file rendering (ttf is the most common font format used in most text tools).
     * The current font doesn't look very good and it would be highly appreciated if a better variant will be submitted to me. Thx in advance
 * added automatic updater to the game checking for the latest release and updating to it. (Can be disabled in the options)
+* a lot of dedicated server work has been done.
 
 # Bug Fixes
 * fixed a bug for aw 1,2, ds colin
