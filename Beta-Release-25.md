@@ -6,6 +6,7 @@ In development
 * cruisers can now disarm watermines and take no damage from getting trapped by watermines
 * added caulders nest as functional version
 * added several air unit battle animation sprites. Thx to general wadaling
+* added new gs tank animations. Thx to general wadaling
 * added option to compile game without any window support.
 * added script condition to check if a specific co was selected
 * added the building power plant which when captured increases the power charge rate of your co's.
@@ -15,7 +16,8 @@ In development
 * dedicated server hosting has been improved/finalized so it's working
 * Aira's cop/scop will change the weather to sun for one day
 * added a marker to indigate the start of the next day to the co info bar
-* changed font rendering from sprite based to ttf-file rendering (ttf is the most common font format used in most text tools).
+* changed font rendering from sprite based to ttf/otf-file rendering (ttf is the most common font format used in most text tools).
+    * added the option to make several text appearance to use different fonts/different font configurations. --> See the fonts res.xml for details
     * The current font doesn't look very good and it would be highly appreciated if a better variant will be submitted to me. Thx in advance
 * added automatic updater to the game checking for the latest release and updating to it. (Can be disabled in the options)
 * a lot of dedicated server work has been done.
@@ -37,12 +39,13 @@ In development
 * fixed amy's cop description should have been 30% cost reduction not 80%
 
 # Modding
-* changing the power charge rate has been updated. See added for an example the old version still works, but the new one is simpler and more stream lined and stacks in a better way
+* changing the power charge rate has been updated. See adder for an example the old version still works, but the new one is simpler and more stream lined and stacks in a better way with perks etc.
 * you can now modify how a building repairs / resupplies units on a higher level. See the depot for an example.
 * added end of turn callback to units, buildings, players and co's. Gets called before units gets unwaited
 * added option to get an explored path finding system using A* for a unit and a given payer view from js. Object needs to be deleted by the js environment to avoid memory leaks
 * added option to create a walking animation with a given movepath instead of a full action
 * added option to changed the fixed style of terrains/overlays of them via modding or scripts during a match
+* extened first strike argument list
 
 # Other 
 * performance optimization
