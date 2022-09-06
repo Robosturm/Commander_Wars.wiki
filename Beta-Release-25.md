@@ -19,6 +19,7 @@ In development
     * The current font doesn't look very good and it would be highly appreciated if a better variant will be submitted to me. Thx in advance
 * added automatic updater to the game checking for the latest release and updating to it. (Can be disabled in the options)
 * a lot of dedicated server work has been done.
+* added option to select custom overlays for terrains
 
 # Bug Fixes
 * fixed a bug for aw 1,2, ds colin
@@ -39,6 +40,8 @@ In development
 * changing the power charge rate has been updated. See added for an example the old version still works, but the new one is simpler and more stream lined and stacks in a better way
 * you can now modify how a building repairs / resupplies units on a higher level. See the depot for an example.
 * added end of turn callback to units, buildings, players and co's. Gets called before units gets unwaited
+* added option to get an explored path finding system using A* for a unit and a given payer view from js. Object needs to be deleted by the js environment to avoid memory leaks
+* added option to create a walking animation with a given movepath instead of a full action
 
 # Other 
 * performance optimization
