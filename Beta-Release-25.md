@@ -42,6 +42,7 @@ In development
 * added end of turn callback to units, buildings, players and co's. Gets called before units gets unwaited
 * added option to get an explored path finding system using A* for a unit and a given payer view from js. Object needs to be deleted by the js environment to avoid memory leaks
 * added option to create a walking animation with a given movepath instead of a full action
+* added option to changed the fixed style of terrains/overlays of them via modding or scripts during a match
 
 # Other 
 * performance optimization
