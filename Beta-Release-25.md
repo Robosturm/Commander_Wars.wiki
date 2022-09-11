@@ -22,6 +22,7 @@ In development
 * added automatic updater to the game checking for the latest release and updating to it. (Can be disabled in the options)
 * a lot of dedicated server work has been done.
 * added option to select custom overlays for terrains
+* added hp information to battle animations
 
 # Bug Fixes
 * fixed a bug for aw 1,2, ds colin
@@ -37,6 +38,7 @@ In development
 * fixed missing background for broken weld tiles
 * fixed andy's firepower during cop and scop
 * fixed amy's cop description should have been 30% cost reduction not 80%
+* fixed some perk 
 
 # Modding
 * changing the power charge rate has been updated. See adder for an example the old version still works, but the new one is simpler and more stream lined and stacks in a better way with perks etc.
