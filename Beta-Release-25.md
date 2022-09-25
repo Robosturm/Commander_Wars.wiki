@@ -1,4 +1,4 @@
-In development
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_25
 
 # Feature
 * menu's have been redesigned for easier navigation
