@@ -1,4 +1,4 @@
-Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_25
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_25_1
 
 # Feature
 * menu's have been redesigned for easier navigation
