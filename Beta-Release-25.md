@@ -1,4 +1,15 @@
-Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_25_5
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_25_1_official
+
+Hotifx 1:
+
+* Upgraded to Qt 6.4
+
+# Bugs
+* Fixed ruin description placed on other tiles than plains
+* Fixed android screen resolution handling / added workaround for qt bug
+
+# Modding
+* removed requirement to call remove, the function has no impact anymore. --> Objects are now automatically deleted by the c++ memory handler
 
 # Feature
 * menu's have been redesigned for easier navigation
