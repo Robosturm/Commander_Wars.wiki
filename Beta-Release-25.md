@@ -1,4 +1,4 @@
-Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_25_1_official
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_25_5
 
 Hotifx 1:
 
