@@ -1,6 +1,6 @@
-Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_25_5
+Get it here: [Beta-Release-25.1](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_25_1_AndroidTest1)
 
-Hotifx 1:
+# Hotifx 1:
 
 * Upgraded to Qt 6.4
 
