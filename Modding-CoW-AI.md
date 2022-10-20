@@ -45,6 +45,22 @@ There are 3 steps in which the ai tries to build a unit which can be manipulated
 
 * The ai will build units based on the unit group it's missing the most units to reach the target distribution however if it can't build a unit of that group it will build units of the next group it's missing a distribution. E.g. if it should build a high tier unit and it's missing funds it'lll build a low tier unit for example. This leads to the ai to spam infantry-group units if it can't build other units. To prevent that the seventh argument is the maximum distribution the ai will aim to build with a unit. E.g. a value of 0.3 means the ai will not have more than 30% units of that group on the battlefield.
 
+* The final table you may want to modify is the table which determines which tables defined previously are active.
+You can add or remove entries in the following table:
+
+`fundsModes : [[0,    0,  0, 0],
+                  [2, 12000, 0, 1],
+                  [3, 9000,  0, 1],
+                  [3, 18000, 0, 2],
+                  [0, 22000, 0, 3],
+                  [6, 22000, 1, 3],
+                  [6, 30000, 2, 3],],`
+
+* The first value is the minium match day for a column to be active
+* The second is the minimum funds the ai needs to have
+* The third is the minimum active mode defined in the  which a group needs to have to be used by the ai
+* The fourth is the maximum active mode defined in the which a group needs to have to be used by the ai
+
 The ai is programmed to build landers and naval/air units on a higher rate once it detects that ground units can't reach the enemy around turn 3 and on going. It'll also build infantry transporters (t-copter, blackboats) if it finds enemey/neutral buildings on islands and tries to capture them with those copters in most cases.
 
 Refer to the coreai.js to the vanilla groups or to get an idea on how to mod the build system
