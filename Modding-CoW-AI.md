@@ -50,5 +50,6 @@ There are 3 steps in which the ai tries to build a unit which can be manipulated
 The ai is programmed to build landers and naval/air units on a higher rate once it detects that ground units can't reach the enemy around turn 3 and on going. It'll also build infantry transporters (t-copter, blackboats) if it finds enemey/neutral buildings on islands and tries to capture them with those copters in most cases.
 
 Refer to the coreai.js to the vanilla groups or to get an idea on how to mod the build system
-  
+Refer to the header file SimpleProductionSystem.h to see which functions you can use to influence the ai-build system  
+
 # Understanding and modding what the ai does with a unit
