@@ -84,3 +84,5 @@ The greater the distance multiplier the less likely the ai will move towards tha
 The returned path finding system can be used to let the move towards targets further away.
 
 Both functions need to return true in order to execute the action or false to skip it and do nothing with that unit for now.
+
+As reference for which functions you can call. You can use the file coreai.h.
