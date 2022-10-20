@@ -1,0 +1,49 @@
+Note this page requires CoW Beta Release 26 or newer.
+
+# Understanding and modding what units the ai builds
+In previous releases the ai was able to build all units from custom mods.
+In the new system you need to tell the ai when to build your new units.
+
+The ai has 3 callback routines you can mod/customize either for a map or for your mod.
+Those functions are:
+* initializeSimpleProductionSystem : function(system, ai, map)
+
+   This function is called at the start of a match and must return true if the ai should use this system or fallback to the build system of the earlier releases
+* onNewBuildQueue : function(system, ai, buildings, units, enemyUnits, enemyBuildings, map)
+   
+   This function is called at the beginning of each production cycle and can be used to customize what the ai should prioritize to build
+   
+* buildUnitSimpleProductionSystem : function(system, ai, buildings, units, enemyUnits, enemyBuildings, map)
+
+   This function is called every time the ai should build a unit and must return true if a unit was build or false otherwise normally you stick with the default implementation here
+
+There are 3 steps in which the ai tries to build a unit which can be manipulated via the js-scripts.
+* Step 1 is the initial production you can tell the ai to build a given amount of units from a certain type ignoring all following rules
+
+   system.addInitialProduction(["INFANTRY"], 6);
+   
+   This call forces the ai to build 6 infantry over everything else, till it has build 6 infantries. This production is maintained over savegames and only removed from the build stack once all given units where build.
+
+* Step 2 if it was unable to build a  unit from the inital production or this list is empty the ai tries to build units from the forced production list.
+
+   system.addForcedProduction(["FLAK", "FIGHTER", "MISSILE"], -1, -1);
+
+   The first argument is an array of units which are tried to be produced from left to right. The ai will try to build an anti-air (FLAK) if this wasn't possible it tries to build a fighter(FIGHTER) and so on. The next two arguments are the position at which the ai will try to build the unit -1 or no arguments means the ai will try to build the unit at any production building on the map. 
+
+   Once a unit from the list was build the forced production will be popped from the build stack. The list of forced productions is reset at the start of each production cycle. So you can safely force the ai to build anti air units for a turn and the ai will default back to the normal production the next turn.
+
+* Step 3 This is the most complex step and also the easiest to manipulate. The script coreai.js contains several groups like the following, which can be extended via modding or a map script.
+
+`    infantryGroup : ["INFANTRY_GROUP", ["INFANTRY", "MECH", "SNIPER", "MOTORBIKE", "ZCOUNIT_PARTISAN", "ZCOUNIT_COMMANDO", "ZCOUNIT_RANGER", "ZCOUNIT_AT_CYCLE"],
+                                       [70,         10,     20,       30,          10,                 30,                 10,               10],
+                     40, 0, "", 0.3],`
+
+* The first entry is a fixed string that can be used to identity the group in the c++ code.
+* The second entry is a list of units assigned to the group
+* The third entry is the chance for each unit to be build. Those values are influenced by the co meaning max will build more tanks and grit more artilleries. The ai rolls a dice against the sum of all entries and builds the rolled unit. E.g. 20 40 40 means the ai will build the first unit with chance of 20% the second unit with a chance of 40 % and the third unit with a chance of 40%. If a unit can't be build by the ai e.g. cause it's a co unit not buildable by the co the chance for that unit is set to 0.
+* The fourth argument is the distribution of this group for the whole army. E.g. if the ai has 4 groups with a value of 50. The ai will try to have the same distribution of each group in the army. Groups can be disabled e.g. naval units won't be build on ground units meaning the value sin't representing a percentage. 
+* The fived argument is the build mode this is used for a simple activation/deactivation of a group based on the income and current day.
+* The sixth argument is the name of a js-function which can be used for a more complex activation/deactivation of a group normally you can set this to an empty string.
+* The seventh argument is the max
+  
+# Understanding and modding what the ai does with a unit
