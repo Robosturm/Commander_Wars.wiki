@@ -75,4 +75,12 @@ The following would make the ai move the unit to the coordinates given by target
 action.setActionID("ACTION_WAIT");
 action.setMovepath(path, pfs.getCosts(path));`
 
+Another useful ai function is the following, which is used by the ai to move towards targets which are more than 1 turn away.
+
+`var pfs = ai.createTargetedPfs(unit, [Qt.vector3d(0, 0, 1), Qt.vector3d(1, 1, 2)])`
+
+Each Qt.vector3d(0, 0, 1) call is a pair of x,y coordinates and a virtual distance multiplier greater or equal to 1.
+The greater the distance multiplier the less likely the ai will move towards that target,
+The returned path finding system can be used to let the move towards targets further away.
+
 Both functions need to return true in order to execute the action or false to skip it and do nothing with that unit for now.
