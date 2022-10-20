@@ -34,9 +34,7 @@ There are 3 steps in which the ai tries to build a unit which can be manipulated
 
 * Step 3 This is the most complex step and also the easiest to manipulate. The script coreai.js contains several groups like the following, which can be extended via modding or a map script.
 
-`    infantryGroup : ["INFANTRY_GROUP", ["INFANTRY", "MECH", "SNIPER", "MOTORBIKE", "ZCOUNIT_PARTISAN", "ZCOUNIT_COMMANDO", "ZCOUNIT_RANGER", "ZCOUNIT_AT_CYCLE"],
-                                       [70,         10,     20,       30,          10,                 30,                 10,               10],
-                     40, 0, "", 0.3],`
+`infantryGroup : ["INFANTRY_GROUP", ["INFANTRY", "MECH", "SNIPER", "MOTORBIKE", "ZCOUNIT_PARTISAN", "ZCOUNIT_COMMANDO", "ZCOUNIT_RANGER", "ZCOUNIT_AT_CYCLE"], [70,         10,     20,       30,          10,                 30,                 10,               10], 40, 0, "", 0.3]`
 
 * The first entry is a fixed string that can be used to identity the group in the c++ code.
 * The second entry is a list of units assigned to the group
@@ -53,3 +51,28 @@ Refer to the coreai.js to the vanilla groups or to get an idea on how to mod the
 Refer to the header file SimpleProductionSystem.h to see which functions you can use to influence the ai-build system  
 
 # Understanding and modding what the ai does with a unit
+
+You can mod/overwrite what the ai does with any unit using the predefined ai behaviour, by implementing one of the following or both functions either for a map script or in the corresponding ai-script.
+
+* GenericPredefinedUnitMapScriptBehaviour : function(ai, action, unit, enemies, enemyBuildings, map)
+
+   This overwrites the behaviour of any unit using the default ai. If no move is done with the unit the ai will default to it's normal behaviour
+
+* PredefinedUnitMapScriptBehaviour = function(ai, action, unit, enemies, enemyBuildings, map)
+
+   This overwrites/defines the behaviour of units assigned with the predefined ai behaviour. 
+
+In both functions you can do the same things the only difference is the timing and context when one of those functions gets called.
+
+The following functions allow you to get all points to which the ai can move with a unit in this turn:
+
+`var pfs = unit.createUnitPathFindingSystem(unit.getOwner());
+    var points = pfs.getAllQmlVectorPoints();`
+
+The following would make the ai move the unit to the coordinates given by target and let it wait there:
+
+`var path = pfs.getPath(target.x, target.y);
+action.setActionID("ACTION_WAIT");
+action.setMovepath(path, pfs.getCosts(path));`
+
+Both functions need to return true in order to execute the action or false to skip it and do nothing with that unit for now.
