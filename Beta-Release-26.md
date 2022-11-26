@@ -1,4 +1,4 @@
-In development
+Get [Beta-Release-26](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_26_Build-1) here
 
 # Featues
 * Added several new naval units. Big  thx to K'Braid and General Wadaling for their work
