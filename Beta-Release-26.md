@@ -14,6 +14,7 @@ In development
 * submarines and stealthbombers are now builded stealthed like in dor
 * ai is now more aggressiv against units capturing the hq if an own unit is in attack range
 * initial work for improved power and superpower animations. Big thx to XnKradst
+* ai is more likely to capture buildings on islands
 
 # Modding
 * AI is now highly moddable
