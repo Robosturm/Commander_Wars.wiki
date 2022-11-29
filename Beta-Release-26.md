@@ -9,6 +9,7 @@ Patch 26.1:
 * Fixed a bug in the damage calculator related to forced direct weapons
 * Fixed some errors appearing in the log which didn't have any impact on the gameplay
 * Fixed missing movement entries for new amphibious factory
+* Fixed a bug preventing the ai from building more naval and air units on maps build around them
 
 # Featues
 * Added several new naval units. Big  thx to K'Braid and General Wadaling for their work
