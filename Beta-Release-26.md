@@ -8,6 +8,7 @@ Patch 26.1:
 * Fixed several missing translations directives preventing texts to be translated
 * Fixed a bug in the damage calculator related to forced direct weapons
 * Fixed some errors appearing in the log which didn't have any impact on the gameplay
+* Fixed missing movement entries for new amphibious factory
 
 # Featues
 * Added several new naval units. Big  thx to K'Braid and General Wadaling for their work
