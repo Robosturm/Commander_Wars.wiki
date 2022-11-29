@@ -1,4 +1,13 @@
-Get [Beta-Release-26](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_26_Build-1) here
+Get [Beta-Release-26.1](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_26_1_Build-5) here
+
+Patch 26.1:
+* Fixed asynchron behaviour and deadlocks in the ai. If you still have issues disable the ai process feature in the video settings
+* Fixed a crash related to the updater without internet connection
+* added option for adding translations to mods and translations via mods
+* Fixed several visual glitches / wrongly placed items
+* Fixed several missing translations directives preventing texts to be translated
+* Fixed a bug in the damage calculator related to forced direct weapons
+* Fixed some errors appearing in the log which didn't have any impact on the gameplay
 
 # Featues
 * Added several new naval units. Big  thx to K'Braid and General Wadaling for their work
