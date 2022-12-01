@@ -1,6 +1,6 @@
 # Basics
 Commander Wars uses Qt's translation tools and translation process.
-Please refer to qt's  Linquist manual for example: https://doc.qt.io/qt-6/linguist-manager.html
+Please refer to qt's  Linquist manual for example: https://doc.qt.io/qt-6/qtlinguist-index.html
 On how to use lupdate and qt's inquist tools.
 
 The tools search for text which can have one of the following syntaxes:
