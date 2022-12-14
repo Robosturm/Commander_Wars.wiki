@@ -1,6 +1,6 @@
 # Setting up Commander Wars Build for Windows
 * CMake at least version 3.1.0
-* Download Qt 6.2.3 (with mingw32 or mingw64 or msvc) and Qt-Creator 
+* Download Qt normally latest Version (with mingw32 or mingw64 or msvc) and Qt-Creator 
 * Open the CmakeLists-Project with Qt-Creator. 
 * Select the compiler-toolchain. 
 * (Optional) Change the Install-Folder in the build settings
@@ -9,7 +9,7 @@
 
 # Step by Step Setup
 Disclaimer: The Screenshots are taken from an older version of CoW. So please use the information given in the texts. For Version and Tools. 
-* Download and Install Qt 6.2.3 from [Qt](https://www.qt.io/) 
+* Download and Install from [Qt](https://www.qt.io/) 
 * * Select the latest MingW version 32bit or 64bit or higher or msvc
 * * Select CMake in the Tools
 * * minimum setup for Commander Wars see picutre below
@@ -21,7 +21,7 @@ Disclaimer: The Screenshots are taken from an older version of CoW. So please us
 * You may need to add CMake to your Kit
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-CMake-Kit.png)
 * Open the CMake-File of Commander Wars using Open -> File or Project 
-* Next select as Kit 6.2.0 Mingw + Version number. Select the Builds you want and where Qt should build Commander Wars Afterwars press Configure Project
+* Next select as Kit Mingw + Version number. Select the Builds you want and where Qt should build Commander Wars Afterwars press Configure Project
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Project-Config.png)
 * Go to the Project Setup in Qt
 * * Change the Install Path to whereever you want and where a Compiler has write access -> not a windows path
