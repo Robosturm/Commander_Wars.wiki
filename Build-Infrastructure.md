@@ -3,7 +3,7 @@
 * Download Qt normally latest Version (with mingw32 or mingw64 or msvc) and Qt-Creator 
 * Open the CmakeLists-Project with Qt-Creator. 
     * Select the compiler-toolchain. 
-    * Add the openssl-info to the cmake configuration for windows. You can use the following line where you replace {Qt-Path} with your qt-path
+    * Add the openssl-info to the cmake configuration. You can use the following line where you replace {Qt-Path} with your qt-path for windows builds
         * -DOPENSSL_ROOT_DIR={Qt-Path}/Tools/OpenSSL/Win_x64
 
 * (Optional) Change the Install-Folder in the build settings
@@ -21,6 +21,8 @@ Disclaimer: The Screenshots are taken from an older version of CoW. So please us
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Setup.png)
 * Restart the PC after installing CMake and Qt.
 * Select CMake in the Kits-Menu reachable via the Extras -> Settings in Qt-Creator
+    * Add the openssl-info to the cmake configuration. You can use the following line where you replace {Qt-Path} with your qt-path for windows builds
+        * -DOPENSSL_ROOT_DIR={Qt-Path}/Tools/OpenSSL/Win_x64
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/CMake-Setup_Qt.png)
 * You may need to add CMake to your Kit
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-CMake-Kit.png)
