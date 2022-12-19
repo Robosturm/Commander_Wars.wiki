@@ -2,7 +2,10 @@
 * CMake at least version 3.1.0
 * Download Qt normally latest Version (with mingw32 or mingw64 or msvc) and Qt-Creator 
 * Open the CmakeLists-Project with Qt-Creator. 
-* Select the compiler-toolchain. 
+    * Select the compiler-toolchain. 
+    * Add the openssl-info to the cmake configuration for windows. You can use the following line where you replace {Qt-Path} with your qt-path
+        * -DOPENSSL_ROOT_DIR={Qt-Path}/Tools/OpenSSL/Win_x64
+
 * (Optional) Change the Install-Folder in the build settings
 * add a build step which builds the target Commander_Wars_translations to auto generate the translation files
 * build the project
@@ -10,10 +13,11 @@
 # Step by Step Setup
 Disclaimer: The Screenshots are taken from an older version of CoW. So please use the information given in the texts. For Version and Tools. 
 * Download and Install from [Qt](https://www.qt.io/) 
-* * Select the latest MingW version 32bit or 64bit or higher or msvc
-* * Select CMake in the Tools
-* * minimum setup for Commander Wars see picutre below
-* * you'll need to select the multimedia plugin as well, since Beta 20
+    * Select the latest MingW version 32bit or 64bit or higher or msvc
+    * Select CMake in the tools
+    * minimum setup for Commander Wars see picutre below
+    * you'll need to select the multimedia plugin as well, since Beta 20
+    * Select Open-Ssl in the tools
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Setup.png)
 * Restart the PC after installing CMake and Qt.
 * Select CMake in the Kits-Menu reachable via the Extras -> Settings in Qt-Creator
@@ -24,18 +28,18 @@ Disclaimer: The Screenshots are taken from an older version of CoW. So please us
 * Next select as Kit Mingw + Version number. Select the Builds you want and where Qt should build Commander Wars Afterwars press Configure Project
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Project-Config.png)
 * Go to the Project Setup in Qt
-* * Change the Install Path to whereever you want and where a Compiler has write access -> not a windows path
-* * Add another Build Step and select Commander_Wars_translations as target
-* * The second Build Step must be install
+    * Change the Install Path to whereever you want and where a Compiler has write access -> not a windows path
+    * Add another Build Step and select Commander_Wars_translations as target
+    * The second Build Step must be install
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Build-Setup.png)
 * Build\Compile Commander Wars by using the Build-Button
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Compile.png)
 * Go back to the Project View
-* * Select Execute
-* * Add a custom executable as target configuration
-* * Select the created Commander_Wars.exe from the previous step. It should be located in the install directory under your selected build type e.g. "Debug" or "Release
-* * Select the execution folder which is the folder where Commander Wars has been installed
-* * Press Debug Commander Wars
+    * Select Execute
+    * Add a custom executable as target configuration
+    * Select the created Commander_Wars.exe from the previous step. It should be located in the install directory under your selected build type e.g. "Debug" or "Release
+    * Select the execution folder which is the folder where Commander Wars has been installed
+    * Press Debug Commander Wars
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Setup-Debugger.png)
 * For Debugging and Programming with Qt-Creator -> Please check out the Qt-Wiki\Documentation pages. Qt has a very good documentation covering nearly everything required to work with Qt and\or Qt-Creator
 
