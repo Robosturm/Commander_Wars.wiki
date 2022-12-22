@@ -22,7 +22,7 @@ Or join the Commander Wars Discord Chat Server:
 
 Checkout the Wiki-Pages for each release for screenshots and features of the game
 
-* [Beta-Release-27](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_27_Build1)
+* [Beta-Release-27](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta27_Build3)
 * [Beta-Release-26.1](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_26_1_Build-5)
 * [Beta-Release-25.1](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_25_1_AndroidTest1)
 * [Beta-Release-25](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_25_5)
