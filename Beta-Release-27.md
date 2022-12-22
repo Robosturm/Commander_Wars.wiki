@@ -1,3 +1,5 @@
+Get it here https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_27_Build1
+
 # Features
 * Added destroyed gate building mainly for visuals --> Sprite credits go to UOcelot16
 * Kirov now moves up and down like other air units
