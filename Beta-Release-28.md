@@ -4,6 +4,7 @@
 * Perks no have a cost and game rules allow to set an amount of costs and maximum number of perks, so you can have more balanced setups with perks
 * Improved some layouts of menus
 * Added option to delete several bannlist. Also added confirmation messages when overwriting and deleting them.
+* Added option to reset all co's during the player selection phase
 
 # Bug fixes:
 * Fixed some soft locks in the game
