@@ -1,3 +1,5 @@
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta28_Build2
+
 # Features:
 * Added option to leave a multiplayer game in the lobby and still be part of the game. --> So you can join multiple games at once and asynchron.
 * Editor got some sounds when placing terrain/buildings
