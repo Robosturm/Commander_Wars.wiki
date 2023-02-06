@@ -33,9 +33,9 @@ Disclaimer: The Screenshots are taken from an older version of CoW. So please us
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Project-Config.png)
 * Go to the Project Setup in Qt
     * Change the Install Path to whereever you want and where a Compiler has write access -> not a windows path
-    * Add another Build Step and select Commander_Wars_translations as target
-    * The second Build Step must be install
-![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Build-Setup.png)
+    * Build Step must be install
+    * the -j argument is the number of parallel threads used to build the game. Choose a value according to your kernel count
+![grafik](https://user-images.githubusercontent.com/48879701/217039837-bc6b4a2d-e3e7-4354-abba-552e9da8091f.png)
 * Build\Compile Commander Wars by using the Build-Button
 ![](https://github.com/Robosturm/Commander_Wars_Images/blob/master/Qt-Compile.png)
 * Go back to the Project View
