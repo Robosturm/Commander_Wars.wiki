@@ -1,4 +1,4 @@
-TO be released
+[Get it here](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_29_Build2)
 
 # Features
 * added improved missile animation
