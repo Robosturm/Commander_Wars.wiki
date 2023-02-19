@@ -1,4 +1,12 @@
-[Get it here](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_29_Build2)
+[Get it here](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_29_1_Build1)
+
+Patch notes:
+* Fixed is something in area condition for scripts. Mainly affects dc missions
+* Fixed campaigns not working as intended
+* Fixed mod preset list crashing the game
+* Fixed changing victory rules not working as intended
+* Fixed several issues where the map hashing, lead to desync game status, where the game was totally fine.
+* Fixed selecting ai's in multiplayer games on dedicated servers making it impossible for players to join.
 
 # Features
 * added improved missile animation
