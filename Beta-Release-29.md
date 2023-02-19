@@ -7,6 +7,7 @@ Patch notes:
 * Fixed changing victory rules not working as intended
 * Fixed several issues where the map hashing, lead to desync game status, where the game was totally fine.
 * Fixed selecting ai's in multiplayer games on dedicated servers making it impossible for players to join.
+* Fixed dedicated server crashing due to trying to update the game once a new release is out. (Only works from this release on going)
 
 # Features
 * added improved missile animation
