@@ -1,6 +1,12 @@
-[Get it here](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_29_1_Build1)
+[Get it here](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_29_2_Build1)
 
-Patch notes:
+Patch 2 notes:
+* Fixed an issue with race condition desync messages popping up when they shouldn't
+* Fixed a crash related to opening the perk menu
+* Fixed abort button for deleting an account not working
+* Fixed an issue with a race condition stopping the ai when using the sub process version for smoother gameplay
+
+Patch 1 notes:
 * Fixed is something in area condition for scripts. Mainly affects dc missions
 * Fixed campaigns not working as intended
 * Fixed mod preset list crashing the game
