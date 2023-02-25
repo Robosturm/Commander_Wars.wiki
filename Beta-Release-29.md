@@ -1,5 +1,10 @@
 [Get it here](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_29_2_Build1)
 
+Patch 3 notes:
+* Fixed tank hunter reducing fuel to a negative fuel
+* Fixed doing a local action making a game no longer playable
+* Added message box from server versions on going informing about a different server version
+
 Patch 2 notes:
 * Fixed an issue with race condition desync messages popping up when they shouldn't
 * Fixed a crash related to opening the perk menu
