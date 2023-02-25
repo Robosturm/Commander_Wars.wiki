@@ -1,4 +1,4 @@
-[Get it here](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_29_2_Build1)
+[Get it here](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_29_3_Build1)
 
 Patch 3 notes:
 * Fixed tank hunter reducing fuel to a negative fuel
