@@ -1,4 +1,4 @@
-Get it here: https://github.com/Robosturm/Commander_Wars/releases/edit/Beta_30_1_Build1
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_30_1_Build1
 
 # Features
 * added support for terrain palettes. Meaning you can play the same map with different styles
