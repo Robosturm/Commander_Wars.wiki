@@ -12,6 +12,7 @@ Patch 1 Notes:
 * added initial code to save and reload the dedicated server --> currently under test for feature updates of the server. 
     * So running games can be migrated to a new version
 * small boats can now cross river bridges
+* updated to qt 6.4.3. This should fix a couple of issues related to windows sound replaying
 
 # Features
 * added support for terrain palettes. Meaning you can play the same map with different styles
