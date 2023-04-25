@@ -1,0 +1,23 @@
+# Features
+* improved rendering of buildings and added support to use shadows based on the terrain palette
+* added tool to mass edit palettes and biomes in the map editor
+* Reduced default value for multi turn planning to current turn
+* Reworked replay format and added option to auto continue adding data when continuing from a savegame. -> Note: Old replay formats won't be supported by newer versions
+* added option to view multiplayer match details by double clicking on a match in the lobby allowing you to view the players and a minimap of that game.
+* added icon to view if a player is online or offline
+* added option to observe already running games by joining them once they got started
+
+# Bug Fixes
+* Fixed a couple of auto route problem with rivers leading to wrongly displayed river tiles
+* Fixed material refill rule not correctly selectable
+* Fixed nell's co sprite
+* Fixed co powers being able to kill units
+* Fixed save time intervall not changeable
+* fixed several issues which lead to desycns or stucked ai
+* fixed mina's super power dealing 4 instead of 5 hp
+* Fixed first strike not being simulated correctly making units unattackable if the first strike would kill you
+* Fixed some issues which slowed down the ai heavily and lead to memory leak crashes
+* Fixed some ai issues moving towards transporters instead of moving towards buildings to capture them
+* Fixed sime rendering of beaches
+* Improved some issues related to rendering with odd windows selections to display scaling for apps.
+* Fixed some issues related to map shots not getting rendered correctly into images
