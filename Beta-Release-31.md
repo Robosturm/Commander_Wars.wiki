@@ -7,7 +7,7 @@
 * added icon to view if a player is online or offline
 * added option to observe already running games by joining them once they got started
 * added fortified hq. An hq that needs to be destroyed before it can be captured instead of placing black boats or landers on hq to give hq a certain staying power.
-* 
+* transport planes can now unload nearly everywhere while still only be able to load units on streets, bridges and airports
 
 # Bug Fixes
 * Fixed a couple of auto route problem with rivers leading to wrongly displayed river tiles
@@ -26,3 +26,4 @@
 * Fixed duplicated units in some build lists
 * Fixed layering of some drop down menus in the map script editor for creating dialogues
 * Fixed siege cannon icon wrongly appearing after loading a save game under certain conditions
+* Fixed a bug which slowed down the ai heavily and lead to crashes on larger maps and/or certain conditions
