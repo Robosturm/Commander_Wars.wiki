@@ -6,6 +6,8 @@
 * added option to view multiplayer match details by double clicking on a match in the lobby allowing you to view the players and a minimap of that game.
 * added icon to view if a player is online or offline
 * added option to observe already running games by joining them once they got started
+* added fortified hq. An hq that needs to be destroyed before it can be captured instead of placing black boats or landers on hq to give hq a certain staying power.
+* 
 
 # Bug Fixes
 * Fixed a couple of auto route problem with rivers leading to wrongly displayed river tiles
@@ -21,3 +23,6 @@
 * Fixed sime rendering of beaches
 * Improved some issues related to rendering with odd windows selections to display scaling for apps.
 * Fixed some issues related to map shots not getting rendered correctly into images
+* Fixed duplicated units in some build lists
+* Fixed layering of some drop down menus in the map script editor for creating dialogues
+* Fixed siege cannon icon wrongly appearing after loading a save game under certain conditions
