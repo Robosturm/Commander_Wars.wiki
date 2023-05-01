@@ -1,3 +1,5 @@
+Get it here: [Beta-Release-31.0](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_31_0_Build1)
+
 # Features
 * improved rendering of buildings and added support to use shadows based on the terrain palette
 * added tool to mass edit palettes and biomes in the map editor
