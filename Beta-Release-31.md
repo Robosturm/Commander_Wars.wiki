@@ -8,6 +8,7 @@
 * added option to observe already running games by joining them once they got started
 * added fortified hq. An hq that needs to be destroyed before it can be captured instead of placing black boats or landers on hq to give hq a certain staying power.
 * transport planes can now unload nearly everywhere while still only be able to load units on streets, bridges and airports
+* replaced aw 1-3 damage formula mod with a game rule
 
 # Bug Fixes
 * Fixed a couple of auto route problem with rivers leading to wrongly displayed river tiles
