@@ -1,4 +1,14 @@
-Get it here: [Beta-Release-31.0](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_31_0_Build1)
+Get it here: [Beta-Release-31.0](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_31_1_Build3)
+
+Patch 1 Fixes:
+* Fixed mass edit tool deleting units
+* Fixed small boats not able to move over river bridges
+* Fixed an issue where actions were wrongly able possible or not possible to excecute
+* Fixed a couple of visual glitches
+* Fixed a couple of crashes when the game tries to restart e.g.g after updating the game or switching mods
+* Fixed ai not building units
+* Fixed a desync issue which prevented the subprocess ai from working
+* Fixed a issue where terrain and buildings were not attackable
 
 # Features
 * improved rendering of buildings and added support to use shadows based on the terrain palette
