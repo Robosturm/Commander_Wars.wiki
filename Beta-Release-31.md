@@ -1,4 +1,12 @@
-Get it here: [Beta-Release-31.0](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_31_1_Build3)
+Get it here: [Beta-Release-31.2](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_31_2_Build2)
+
+Patch 2 Fixes:
+* Rivers with fixed layout don't load correctly
+* AI-Subprocess Pipe for faster gameplay doesn't work when continuing from a savegame
+* Oilrig, Gate and Fortified hq info and moving over them will work as intended.
+* Units can't attack when using none detailed battle forecast
+* Added chinese language
+* improved ai production system (ai now uses the map flags to determine if it should build sea and air units on top of detecting real islands for units)
 
 Patch 1 Fixes:
 * Fixed mass edit tool deleting units
