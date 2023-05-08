@@ -7,6 +7,7 @@ Patch 2 Fixes:
 * Units can't attack when using none detailed battle forecast
 * Added chinese language
 * improved ai production system (ai now uses the map flags to determine if it should build sea and air units on top of detecting real islands for units)
+* fixed a visual glitch with lights for buildings
 
 Patch 1 Fixes:
 * Fixed mass edit tool deleting units
