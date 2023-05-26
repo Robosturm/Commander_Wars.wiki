@@ -6,7 +6,7 @@
 * Added new script event to let a volcan fire at a given set of targets. Essentially allowing you to define cusotm volcan fire patterns
 * Adjusted some ai behaviours
 * Improved sound playing on all platforms --> should be faster so less lacks should happen.
-* Added wiggly animated text option to the xml text parsing. USed for animating the text power, superpower and tagpower. This should be a lot more visual pleasing experience. Example: <wiggly speed=\"60\" advance=\"2\">Superpower</wiggly> speed defines how fast colors change and advance how much the color changes from letter to letter.
+* Added wiggly animated text option to the xml text parsing. USed for animating the text power, superpower and tagpower. This should be a lot more visual pleasing experience. Example: <wiggly speed=\"60\" advance=\"2\" maxY=\"7\">Superpower</wiggly> speed defines how fast colors change and advance how much the color changes from letter to letter. maxY defines how high each letter jumps up in a sinus curve.
 
 # Bug Fixes:
 * Fixed ai trying to attack allied buildings
