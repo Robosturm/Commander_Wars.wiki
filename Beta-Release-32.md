@@ -1,3 +1,5 @@
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_32_0_Build1
+
 # Features
 * Reworked all co descriptions (initial version) to contain the important values a co changes
 * Reworked all co to be easier moddable and removed a lot of duplicated code
