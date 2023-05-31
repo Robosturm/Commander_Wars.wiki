@@ -1,4 +1,10 @@
-Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_32_1_Build2
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_32_2_Build1
+
+Patch 2:
+* Fixing/adding a workaround for qt not cleaning up all sound data resulting in weird noises
+* Fixing delayed sounds not working e.g. text sounds for power animations
+* Fixing Perks not working
+* Fixing Colin, Adder, Cairn
 
 # Features
 * Reworked all co descriptions (initial version) to contain the important values a co changes
