@@ -22,13 +22,14 @@ Or join the Commander Wars Discord Chat Server:
 
 Checkout the Wiki-Pages for each release for screenshots and features of the game
 
+* [Beta-Release-33](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_33_0_Build2)
 * [Beta-Release-32](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_32_2_Build1)
 * [Beta-Release-31](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_31_2_Build2)
 * [Beta-Release-30](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_30_2_Build1)
 * [Beta-Release-29](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_29_3_Build1)
 * [Beta-Release-28](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta28_Build2)
 * [Beta-Release-27](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta27_Build3)
-* [Beta-Release-26.1](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_26_1_Build-5)
+
 
 ## **Fan made Commander Wars Mods**
 Visit the dicsord server to get several fan made mods which add new CO's, new Units, new Terrain, complete different playstyle and more.
