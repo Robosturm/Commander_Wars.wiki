@@ -1,4 +1,4 @@
-Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_33_0_Build2
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_33_1_Build1
 
 # New Features / Changes
 * Improved how and where the ai builds units
