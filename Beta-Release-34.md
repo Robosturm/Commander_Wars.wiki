@@ -16,6 +16,12 @@ In progress
 * Added option to rotate the the upper left quarter and lower right corner into the adjusting quarter
 * Improved handling when placing the same terrain on the same tile
 * Improved ai speed by adding more branch cutting
+* Lobby no goes back to the main menu if the connection to the server was lost.
+* upgraded to openssl 3.0 for security
+* changed network protocalls to always use tls for more secure multiplayer connections
+* added option to vote for a draw in multiplayer games
+* added option to select custom zoom steps. Note: This may lead to imperfect rendering and this won't be fixed. Use this feature on your own risk
+* Improved overall js speed handling which should make the game faster overall especially the ai
 
 # Dedicated server
 * Added option to upload and download maps.  (Can be disabled in the server ini)
@@ -25,6 +31,7 @@ In progress
 
 # Modding
 * enhanced weather modding interface to affect specific units instead of all
+* added option to delete a script variable
 
 # Bug fixes
 * AI no uses silos again
