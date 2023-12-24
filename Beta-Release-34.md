@@ -1,4 +1,4 @@
-In progress
+Get it here [Beta-Release-34](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_34_0_Build1)
 
 # Features
 * Reworked memory management for more stability and less memory leaks (Hopefully none)
