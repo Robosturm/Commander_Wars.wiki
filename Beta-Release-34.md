@@ -1,4 +1,9 @@
-Get it here [Beta-Release-34](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_34_0_Build1)
+Get it here [Beta-Release-34](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_34_1_Build1)
+
+Hotfix 34.1
+* Fixed the zoom modifier value printing an error during startup if the value was set to maximum.
+* Hopefully fixed at least improved audio issues with sounds creating a weird sound on the speakers + as far as i would say a crash created inside qt, related to said sound issue
+* added damage information for neutral terrain/buildings to the unit info pages.
 
 # Features
 * Reworked memory management for more stability and less memory leaks (Hopefully none)
