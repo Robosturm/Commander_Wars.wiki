@@ -1,4 +1,9 @@
-Get it here [Beta-Release-34](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_34_1_Build1)
+Get it here [Beta-Release-34](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_34_2_Build2)
+
+Hotfix 34.2
+* Fixed a crash related to moving the cursor while cleaning up or allocating memory in the background
+* Fixed optimize player assigning wrong player ids and thus rendering a map useless. (E.g. when importing a map from awbw)
+* Optimized some ui's and ui behaviour to be less laggy
 
 Hotfix 34.1
 * Fixed the zoom modifier value printing an error during startup if the value was set to maximum.
