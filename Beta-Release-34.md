@@ -6,6 +6,7 @@ Hotfix 34.3
 * Fixed chaperon beeing unable to attack stealthed stealth fighters
 * Fixed restarting the game after changing the mods didn't restart the game due to a crash
 * Added downloading maps from awbw by copying the map id (This includes the units)
+* Fixed a bug which made the ai not build units if it had a lot of funds
 * Some performance improvement
 
 Hotfix 34.2
