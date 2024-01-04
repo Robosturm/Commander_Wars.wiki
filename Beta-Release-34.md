@@ -1,4 +1,12 @@
-Get it here [Beta-Release-34](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_34_2_Build2)
+Get it here [Beta-Release-34](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_34_3_Build3)
+
+Hotfix 34.3
+* Fixed campaign maps not starting correctly under certain situations
+* Fixed a crash related to moving the cursor
+* Fixed chaperon beeing unable to attack stealthed stealth fighters
+* Fixed restarting the game after changing the mods didn't restart the game due to a crash
+* Added downloading maps from awbw by copying the map id (This includes the units)
+* Some performance improvement
 
 Hotfix 34.2
 * Fixed a crash related to moving the cursor while cleaning up or allocating memory in the background
