@@ -1,4 +1,8 @@
-Get it here [Beta-Release-34](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_34_3_Build3)
+Get it here [Beta-Release-34](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_34_4_Build1)
+
+Hotfix 34.3
+* Fixed some issues with palettes for terrains
+* Fixed replays not working/leading to a crash
 
 Hotfix 34.3
 * Fixed campaign maps not starting correctly under certain situations
