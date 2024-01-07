@@ -1,4 +1,11 @@
-Get it here [Beta-Release-34](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_34_4_Build1)
+Get it here [Beta-Release-34](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_34_5_Build2)
+
+Hotfix 34.5
+* Fixed animations not getting queued correctly
+* Fixed awbw map downloader not handling errors correctly
+* removed blink effects from unit statistic views when the cop/scop of the player is active
+* added option to change the cursor update frequency not smaller values in combination with moving the cursor during ai turns will slow down the ai. This always happens but with a a higher update rate you're essentially stealing computing time from the ai
+* Reduced task priorities for less context switches which should improve the performance of the game
 
 Hotfix 34.4
 * Fixed some issues with palettes for terrains
