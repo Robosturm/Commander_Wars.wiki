@@ -1,4 +1,4 @@
-Get it here: [Beta-Release-36](https://github.com/Robosturm/Commander_Wars/releases/edit/Beta_36_0_Build1)
+Get it here: [Beta-Release-36](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_36_0_Build1)
 
 # New Features
 * New game rule which allows toggling between AW4 fog of war vision for moving units and the AW1-3 version.
