@@ -1,3 +1,5 @@
+Get it here: [Beta-Release-36](https://github.com/Robosturm/Commander_Wars/releases/edit/Beta_36_0_Build1)
+
 # New Features
 * New game rule which allows toggling between AW4 fog of war vision for moving units and the AW1-3 version.
 * New game rule allowing you to toggle between special actions like launching a missile, black hole buildings, watermines being able to kill units or taking them down to the minimum hp
