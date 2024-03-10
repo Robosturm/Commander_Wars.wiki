@@ -1,4 +1,10 @@
-Get it here: [Beta-Release-36](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_36_0_Build1)
+Get it here: [Beta-Release-36](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_36_1_Build1)
+
+# Patch 36.1
+* Animation settings no longer get reset if leaving the replay menu in certain situations
+* Animations no get skipped correctly if they are deactivated
+* The AI code had a bug which made it ignore indirect counter attacks on fields, which made it more reckless when intended
+* The AI should be more passive and aggressive around balls of units against less units
 
 # New Features
 * New game rule which allows toggling between AW4 fog of war vision for moving units and the AW1-3 version.
