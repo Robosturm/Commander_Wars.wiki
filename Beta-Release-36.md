@@ -1,5 +1,10 @@
 Get it here: [Beta-Release-36](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_36_1_Build1)
 
+# Patch 36.2
+* Fixed a bug making the game get stuck with certain animation settings
+* Golden Sun infatries get their red hair back when moving
+* Max no longer bufffs transporters
+
 # Patch 36.1
 * Animation settings no longer get reset if leaving the replay menu in certain situations
 * Animations no get skipped correctly if they are deactivated
