@@ -1,4 +1,21 @@
-Get it here: [Beta-Release-36](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_36_1_Build1)
+Get it here: [Beta-Release-36](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_36_3_Build5)
+
+Patch 36.3
+* Fixed stealth wiki info
+* improved ai resupply code to make units resupply earlier and don't get distract by possible attacks
+* Fixed potential crash when skipping certain animations
+* Fixed aw2 mod olaf values
+* Fixed wrong default option for gateway hosting when hosting a game locally
+* Added getOtherMovementModifier to the CO-API
+* Fixed getDamageReduction calls in js argument order was wrong
+* Added option to download replays from awbw in COW if you know the game-id, download happens to the CoW-Replay-Folder
+* Linux builds now link dynamically against openssl cause the static github version leads to crashes
+* Made Lin closer to the orignal AW4 version
+* Added modding option to show the CO-Range during powers
+* Added option to continue CO-music instead of always starting at the beginning
+* Fixed an issue where games get asynchron during voting for a draw
+* Fixed message printing for unsupported rand function in the modding api
+* Fixed unloading for units in certain situations
 
 # Patch 36.2
 * Fixed a bug making the game get stuck with certain animation settings
