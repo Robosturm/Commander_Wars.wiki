@@ -1,4 +1,12 @@
-Get it here: [Beta-Release-36](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_36_3_Build5)
+Get it here: [Beta-Release-36](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_36_4_Build1)
+
+Patch 36.4
+* Fixed error for loading achievements and units in certain situations
+* reworked repair function to offer more options and fixing co unit repairing on them. Thx MrDuck557
+* Fixed crash when tryin to host a game on the game server
+* Fixed drakes co zone not buffing ground units
+* Several language improvements. Thx FruityGumGuiltyFruit
+* Fixed some animations were visible in FoW where they shouldn't be visible
 
 Patch 36.3
 * Fixed stealth wiki info
