@@ -1,4 +1,4 @@
-Get it here: [Beta_37_0_Build1](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_37_0_Build1)
+Get it here: [Beta_37_1](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_37_1_Build3)
 
 # Features
 * Alpha Version of moddable CO-Generator (able to generate a CO-Script with several abilities). Currently misses a full mod generation and power animation support like mass heal etc.
