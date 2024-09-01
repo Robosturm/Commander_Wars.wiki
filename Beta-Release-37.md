@@ -1,5 +1,10 @@
 Get it here: [Beta_37_1](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_37_1_Build3)
 
+Patch 1:
+* Fixed co style editing was invisble
+* Fixed in game script editor with terrain destroyed condition
+* added support to edit building health in editor
+
 # Features
 * Alpha Version of moddable CO-Generator (able to generate a CO-Script with several abilities). Currently misses a full mod generation and power animation support like mass heal etc.
 * improved some AI targeting
