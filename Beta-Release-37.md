@@ -1,4 +1,4 @@
-Get it here: [Beta_37_1](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_37_1_Build3)
+Get it here: [Beta_37_1](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_37_1_Build4)
 
 Patch 1:
 * Fixed co style editing was invisble
