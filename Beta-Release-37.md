@@ -1,6 +1,6 @@
 Get it here: [Beta_37_1](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_37_1_Build4)
 
-Patch 1:
+# Patch 1:
 * Fixed co style editing was invisble
 * Fixed in game script editor with terrain destroyed condition
 * added support to edit building health in editor
