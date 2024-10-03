@@ -1,4 +1,8 @@
-Get it here: [Beta_37_1](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_37_1_Build4)
+Get it here: [Beta_37_2](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_37_2_Build1)
+
+# Patch 2:
+* Fixed several folders and maps not showing up in the map selection
+* Fixed multiplayer forwarding didn't work. (Maps with more than two human player were anplayable)
 
 # Patch 1:
 * Fixed co style editing was invisble
