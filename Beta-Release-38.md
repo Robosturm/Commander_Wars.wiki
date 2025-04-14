@@ -1,4 +1,21 @@
-Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_38_0_Build7
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_38_1_Build2
+
+Patch 38.1:
+* improved performance with large player count
+* added option to filter out units that aren't attackable in the wiki
+* added option to filter out terrains that shall not be shown in the wiki via mod code
+* unified path handling
+* added support for ogg music and replaced mp3music with smaller ogg ones
+* improved sorting of maps in the map selection screen
+* improved ai handling of black boats
+* fixed gs motorbike sprite
+* fixed some grammar
+* fixed fog placement options
+* fixed script handling when removing a script from a map
+* fixed Hachi cop scop cost reduction for vanilla mods
+* fixed co unit lost handling
+* added new rotation option for map editor
+* added option to modify loaded units in the map editor
 
 # Bug fixes
 * Fixed counterdamage with 0 no effect didn't reduce ammo.
