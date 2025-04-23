@@ -1,4 +1,8 @@
-Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_38_1_Build2
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_38_2_Build1
+
+Patch 38.2:
+* Fixed sounds not playing
+* Fixed capture animations missing player colors
 
 Patch 38.1:
 * improved performance with large player count
