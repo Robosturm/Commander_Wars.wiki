@@ -4,7 +4,7 @@ Patch 38.5
 * Fixed several translation bugs
 * Fixed an audio issue related to animations using a newerr stop sound system
 * Fixed a crash related to placing mines when at the unit limit
-* 
+
 Patch 38.4
 * fixed some android permissions
 * fixed some path resolutions not finding files
