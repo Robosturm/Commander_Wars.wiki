@@ -1,4 +1,16 @@
-Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_38_2_Build1
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_38_5_Build1
+
+Patch 38.5
+* Fixed several translation bugs
+* Fixed an audio issue related to animations using a newerr stop sound system
+* Fixed a crash related to placing mines when at the unit limit
+* 
+Patch 38.4
+* fixed some android permissions
+* fixed some path resolutions not finding files
+
+Patch 38.3
+* Fixed some mods not loading correctly
 
 Patch 38.2:
 * Fixed sounds not playing
