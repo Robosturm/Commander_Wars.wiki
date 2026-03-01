@@ -1,4 +1,13 @@
-Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_38_5_Build1
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_38_6_Build2
+
+Patch 38.6
+* Fixed amphibious flag not showing up in map describtion
+* Fixed removing a map flag was deleting all map flags
+* Fixed a rare crash when removing players from a game in the editor
+* Added Escape option via Esc-Button/Controller Button for several menus
+* Fixed using a black bomb did count as 2 units lost instead of 1
+* Fixed loading of some maps in the editor
+* Hopefully fixed deleting of all game files while in the editor by deleting files used to roll back instead of deleting the temp folder which seems to delete more when intended via the Windows/Qt calls
 
 Patch 38.5
 * Fixed several translation bugs
