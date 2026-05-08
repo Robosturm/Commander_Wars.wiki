@@ -1,4 +1,11 @@
-Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_38_6_Build2
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_38_7_Build3
+
+Patch 38.7
+Big thanks to Creed for this patch
+* Fixed several desync issues when playing multiplayer games
+* Fixed an issue leading the ai to not build what it was intended to build
+* Improved slider control
+* Maybe other stuff :D
 
 Patch 38.6
 * Fixed amphibious flag not showing up in map describtion
