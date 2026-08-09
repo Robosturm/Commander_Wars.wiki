@@ -5,6 +5,7 @@
 * added support to detect map scripts relative to the map / campaign instead of only relative to the executable. Thx to Creed
 * added counter point ai support to the game. Can be enabled in the rule selection. This AI option builds units more AW-BW like. Thx to Creed
 * reworked rule selection layout. Note rules may move to a different tap in the future. The current version is an initial change.
+* added quick wait action. When pressing the control key when clicking on a field where waiting with an oozium or unit is valid no menu will pop up and the unit will instead move directly to the field and wait. This should make moving and waiting units in larger quantities a lot quicker,
 
 # Bug Fixes
 * Fixed start up for the ai pipe in case of multiplayer games. Thx to Creed
