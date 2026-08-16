@@ -15,6 +15,7 @@
 * the sidebar at the right containing field information is now moddable
     * the sidebar got a debounce timer which should improve the overall performance of the game / ai. Due to less work when moving the cursor
 * added a wiki page for luck and unit ranks
+* modding support for loading of the background images has been improved, as well as the selection of the background image
 
 # Bug Fixes
 * Fixed start up for the ai pipe in case of multiplayer games. Thx to Creed
