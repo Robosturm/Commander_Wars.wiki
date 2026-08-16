@@ -14,6 +14,7 @@
 * several new ui elements for modding the ui via xml have been added
 * the sidebar at the right containing field information is now moddable
     * the sidebar got a debounce timer which should improve the overall performance of the game / ai. Due to less work when moving the cursor
+* added a wiki page for luck and unit ranks
 
 # Bug Fixes
 * Fixed start up for the ai pipe in case of multiplayer games. Thx to Creed
