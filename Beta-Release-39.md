@@ -24,6 +24,7 @@
 * Fixed Julia's counter damage behavior. Thx to Creed
 * Fixed host getting stuck on rescny screen during reconnect events. Thx to Creed
 * Fixed audio seeking when continuing co music
+* Fixed the X/Y-Coordinates Button not getting hidden when told so via the options
 
 # Other
 * Improved loading performance by moving when objects are created and added to the ui
