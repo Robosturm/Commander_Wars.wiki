@@ -11,6 +11,9 @@
 * Added automatic multiplayer mod syncing. Clients can download and apply the host's mod set when their mods differ. The game will restart and automatically rejoin after the sync. Thx to Creed
 * Added options for hosts to enable mod syncing and for clients to keep backups of replaced mods. Thx to Creed
 * Added the grand bolt to the game. Note: Similar to caulders nest this is a multi tile building that needs to be assembled on the map.
+* several new ui elements for modding the ui via xml have been added
+* the sidebar at the right containing field information is now moddable
+    * the sidebar got a debounce timer which should improve the overall performance of the game / ai. Due to less work when moving the cursor
 
 # Bug Fixes
 * Fixed start up for the ai pipe in case of multiplayer games. Thx to Creed
