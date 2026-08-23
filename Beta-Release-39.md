@@ -18,6 +18,11 @@
 * modding support for loading of the background images has been improved, as well as the selection of the background image
 * improved sprites for kirov and missle submarine. Thx to Jocrr
 * added option to change the color for shown folders during the map selection. Thx to Creed
+* made the topbar and reactions to mouse clicks and key presses modable. 
+    * This means you can mod in your own functions for placing things
+    * Create a mod that creates your own version of a map generator
+    * and other fancy stuff to improve the editor
+    * Note: If you do nice quality of live improvements don't forget to get them back into the basegame
 
 # Bug Fixes
 * Fixed start up for the ai pipe in case of multiplayer games. Thx to Creed
