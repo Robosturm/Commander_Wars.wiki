@@ -23,6 +23,10 @@
     * Create a mod that creates your own version of a map generator
     * and other fancy stuff to improve the editor
     * Note: If you do nice quality of live improvements don't forget to get them back into the basegame
+* Pressing the pause button now allows you to pause the AI execution till you press the button again
+* The file dialogs now have a drop down element allowing you to change how the files are sorted
+* The autosave feature for maps and campaigns now saves the autosaves in a subfolder named Map_ + Map name and Campaign_ + Campaiggn Name.
+  This should improve finding your savegame.
 
 # Bug Fixes
 * Fixed start up for the ai pipe in case of multiplayer games. Thx to Creed
