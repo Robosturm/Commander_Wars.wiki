@@ -27,6 +27,8 @@
 * The file dialogs now have a drop down element allowing you to change how the files are sorted
 * The autosave feature for maps and campaigns now saves the autosaves in a subfolder named Map_ + Map name and Campaign_ + Campaiggn Name.
   This should improve finding your savegame.
+* Added option to mod in custom settings.
+* Added an option to disable placement checks in the editor. Thx to Creed
 
 # Bug Fixes
 * Fixed start up for the ai pipe in case of multiplayer games. Thx to Creed
