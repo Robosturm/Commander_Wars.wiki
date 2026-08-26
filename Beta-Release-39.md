@@ -1,3 +1,4 @@
+In progress
 
 # Changes
 * Audio now runs in the main thread. You can revert to the old behavior via --audiothread in case you experience lags --> Reason qt seems to be buggy when audio is run outside the main thread
@@ -29,6 +30,7 @@
   This should improve finding your savegame.
 * Added option to mod in custom settings.
 * Added an option to disable placement checks in the editor. Thx to Creed
+* Added a new victory rule where a player looses if his first hq gets captured. Allowing to play multi hq maps like awbw does.
 
 # Bug Fixes
 * Fixed start up for the ai pipe in case of multiplayer games. Thx to Creed
