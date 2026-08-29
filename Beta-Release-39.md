@@ -1,4 +1,4 @@
-In progress
+Get it here: [Beta-Release-39](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_39_0_Build10)
 
 # Changes
 * Audio now runs in the main thread. You can revert to the old behavior via --audiothread in case you experience lags --> Reason qt seems to be buggy when audio is run outside the main thread
