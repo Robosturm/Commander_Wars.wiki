@@ -6,9 +6,10 @@ In progress
 * added support to detect map scripts relative to the map / campaign instead of only relative to the executable. Thx to Creed
 * added counter point ai support to the game. Can be enabled in the rule selection. This AI option builds units more AW-BW like. Thx to Creed
 * reworked rule selection layout. Note rules may move to a different tap in the future. The current version is an initial change.
-* added quick wait action. When pressing the control key when clicking on a field where waiting with an oozium or unit is valid no menu will pop up and the unit will instead move directly to the field and wait. This should make moving and waiting units in larger quantities a lot quicker,
+    * custom game rules can now be placed in one of the tabs by defining the tab in the game rule.
+* added quick wait action. When pressing the control key (default) when clicking on a field where waiting with an oozium or unit is valid no menu will pop up and the unit will instead move directly to the field and wait. This should make moving and waiting units in larger quantities a lot quicker,
 * Added a lot of new palette options for maps. Thx to Vektorr
-* Added option to pick a random palette while in the rule selection
+* Added option to pick a random palette while in the rule selection. Also added a preview to the palette selection.
 * Added automatic multiplayer mod syncing. Clients can download and apply the host's mod set when their mods differ. The game will restart and automatically rejoin after the sync. Thx to Creed
 * Added options for hosts to enable mod syncing and for clients to keep backups of replaced mods. Thx to Creed
 * Added the grand bolt to the game. Note: Similar to caulders nest this is a multi tile building that needs to be assembled on the map.
@@ -17,6 +18,7 @@ In progress
     * the sidebar got a debounce timer which should improve the overall performance of the game / ai. Due to less work when moving the cursor
 * added a wiki page for luck and unit ranks
 * modding support for loading of the background images has been improved, as well as the selection of the background image
+    * the game now supports multiple backgrounds and picks the best matching resolution background provided by a js hook.
 * improved sprites for kirov and missle submarine. Thx to Jocrr
 * added option to change the color for shown folders during the map selection. Thx to Creed
 * made the topbar and reactions to mouse clicks and key presses modable. 
@@ -31,6 +33,8 @@ In progress
 * Added option to mod in custom settings.
 * Added an option to disable placement checks in the editor. Thx to Creed
 * Added a new victory rule where a player looses if his first hq gets captured. Allowing to play multi hq maps like awbw does.
+* Added a new victory rule where you loose when your unit count drops below a certain threshold once you surpass it. Allowing you to win with out fully routing an enemy.
+* The ingame co generator now creates a ready to play mod. Each co becomes it's own mod. You only need to manually copy the images for the co to the mods folder
 
 # Bug Fixes
 * Fixed start up for the ai pipe in case of multiplayer games. Thx to Creed
