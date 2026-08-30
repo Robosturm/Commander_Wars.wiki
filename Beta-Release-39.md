@@ -7,7 +7,8 @@ Get it here: [Beta-Release-39](https://github.com/Robosturm/Commander_Wars/relea
 * improved yukio's sprites. Thx to Creed
 * improved battle sprite handling to counter measure some rare flickering
 * fixed password serialization for multiplayer lobby not fully working as intended when loading a save game
-
+* added a new game rule allowing players to select if hovercrafts can be build from factories or harbours
+* fixed custom game rules not working
 
 # Changes
 * Audio now runs in the main thread. You can revert to the old behavior via --audiothread in case you experience lags --> Reason qt seems to be buggy when audio is run outside the main thread
