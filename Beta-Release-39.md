@@ -1,5 +1,13 @@
 Get it here: [Beta-Release-39](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_39_0_Build10)
 
+# Hotfix Beta 39.1 Currently Cooking (Unreleased)
+* fixed multiplayer lobby readying not happening corretly. Thx to Creed
+* fixed action repair not working as intended in certain situations with fog of war
+* fixed victory rules not working correctly when viewing the game rules a second time
+* improved yukio's sprites
+* imrpoved battle sprite handling to counter measure some rare flickering
+
+
 # Changes
 * Audio now runs in the main thread. You can revert to the old behavior via --audiothread in case you experience lags --> Reason qt seems to be buggy when audio is run outside the main thread
 * added debouncing to mouse clicks --> Default is 20ms for the start can be changed in the ini file. This should reduce creation of unintended click detections
