@@ -2,10 +2,11 @@ Get it here: [Beta-Release-39](https://github.com/Robosturm/Commander_Wars/relea
 
 # Hotfix Beta 39.1 Currently Cooking (Unreleased)
 * fixed multiplayer lobby readying not happening corretly. Thx to Creed
-* fixed action repair not working as intended in certain situations with fog of war
-* fixed victory rules not working correctly when viewing the game rules a second time
-* improved yukio's sprites
-* imrpoved battle sprite handling to counter measure some rare flickering
+* fixed action repair not working as intended in certain situations with fog of war. Thx to Creed
+* fixed victory rules not working correctly when viewing the game rules a second time. Thx to Creed
+* improved yukio's sprites. Thx to Creed
+* improved battle sprite handling to counter measure some rare flickering
+* fixed password serialization for multiplayer lobby not fully working as intended when loading a save game
 
 
 # Changes
