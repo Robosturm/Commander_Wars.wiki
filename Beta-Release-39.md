@@ -9,6 +9,13 @@ Get it here: [Beta-Release-39](https://github.com/Robosturm/Commander_Wars/relea
 * fixed password serialization for multiplayer lobby not fully working as intended when loading a save game
 * added a new game rule allowing players to select if hovercrafts can be build from factories or harbours
 * fixed custom game rules not working
+* fixed a crash related to pressing certain keys in the editor
+* added support for gamepads for all platforms / improved it. Tested with linux and windows already exists. Added debug prints in case something doesn't work, so people can report wrongly mapped keys. Code created with AI
+* Improved ai speed and rendering speed 
+* added new meiyo art as main sprite. Thx to XnKradst
+* Fixed mod loading order. Thx to Creed
+* Added auto thread range when moving. Can be turned off in the options. This should reduce counting tiles.
+* disabled account resetting for the time being.
 
 # Changes
 * Audio now runs in the main thread. You can revert to the old behavior via --audiothread in case you experience lags --> Reason qt seems to be buggy when audio is run outside the main thread
