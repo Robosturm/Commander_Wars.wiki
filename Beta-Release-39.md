@@ -15,6 +15,7 @@ Get it here: [Beta-Release-39](https://github.com/Robosturm/Commander_Wars/relea
 * added new meiyo art as main sprite. Thx to XnKradst
 * Fixed mod loading order. Thx to Creed
 * Added auto thread range when moving. Can be turned off in the options. This should reduce counting tiles.
+    * If you select a unit you'll see Red Marked tiles you can get attacked here. Orange Tiles you can move here and get attacked. Blue tiles you can move here and won't get attacked.
 * disabled account resetting for the time being.
 * Fixed an issue where moving the cursor lead to stale visual effects etc. Mouse cursor movement is now efficient and works correctly
 * Improved message handling for incompatible mods when hosting a game on the main server. Thx to Creed
