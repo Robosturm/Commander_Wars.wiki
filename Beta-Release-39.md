@@ -16,6 +16,8 @@ Get it here: [Beta-Release-39](https://github.com/Robosturm/Commander_Wars/relea
 * Fixed mod loading order. Thx to Creed
 * Added auto thread range when moving. Can be turned off in the options. This should reduce counting tiles.
 * disabled account resetting for the time being.
+* Fixed an issue where moving the cursor lead to stale visual effects etc. Mouse cursor movement is now efficient and works correctly
+* Improved message handling for incompatible mods when hosting a game on the main server. Thx to Creed
 
 # Changes
 * Audio now runs in the main thread. You can revert to the old behavior via --audiothread in case you experience lags --> Reason qt seems to be buggy when audio is run outside the main thread
