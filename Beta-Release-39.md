@@ -19,6 +19,13 @@ Get it here: [Beta-Release-39](https://github.com/Robosturm/Commander_Wars/relea
 * disabled account resetting for the time being.
 * Fixed an issue where moving the cursor lead to stale visual effects etc. Mouse cursor movement is now efficient and works correctly
 * Improved message handling for incompatible mods when hosting a game on the main server. Thx to Creed
+* Fixed issues related to sound replay which may lead to crashes
+* Fixed the autosave pointer for continuing a game not always getting stored when saving a game.
+* heavily improved the ui for loading and saving maps in the editor and for save games.
+    * Note: Maps created before this won't show the minimap. You can press F1 and enter updateMaps("maps") to update them.
+    * Ingame maps have been updated with this command
+    * Maps can still be played but the minimap preview will be missing.
+* fixed some cases in which co dialogs (powers) may have crashed the game 
 
 # Changes
 * Audio now runs in the main thread. You can revert to the old behavior via --audiothread in case you experience lags --> Reason qt seems to be buggy when audio is run outside the main thread
