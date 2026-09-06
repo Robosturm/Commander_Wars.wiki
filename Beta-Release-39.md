@@ -26,6 +26,10 @@ Get it here: [Beta-Release-39](https://github.com/Robosturm/Commander_Wars/relea
     * Ingame maps have been updated with this command
     * Maps can still be played but the minimap preview will be missing.
 * fixed some cases in which co dialogs (powers) may have crashed the game 
+* added support to reset passwords via 2-factor authentication with  2 factor apps like google authenticator
+    * Note: This is an optional feature and not required to play
+    * Note: Not setting it up means your account may get lost and can't be restored 
+* Added support for generating qr codes and displaying them in the game.
 
 # Changes
 * Audio now runs in the main thread. You can revert to the old behavior via --audiothread in case you experience lags --> Reason qt seems to be buggy when audio is run outside the main thread
