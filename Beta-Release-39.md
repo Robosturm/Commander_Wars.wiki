@@ -1,6 +1,6 @@
-Get it here: [Beta-Release-39](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_39_0_Build10)
+Get it here: [Beta-Release-39](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_39_1_Build5)
 
-# Hotfix Beta 39.1 Currently Cooking (Unreleased)
+# Hotfix Beta 39.1
 * fixed multiplayer lobby readying not happening corretly. Thx to Creed
 * fixed action repair not working as intended in certain situations with fog of war. Thx to Creed
 * fixed victory rules not working correctly when viewing the game rules a second time. Thx to Creed
