@@ -1,6 +1,6 @@
 Get it here: [Beta-Release-39](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_39_1_Build5)
 
-Hotfix Beta 39.2 (in progress)
+# Hotfix Beta 39.2 (in progress)
 * moved rendering to a new thread and moved js-engine to the main qt thread. This fixes a crash related to qt running the garbage collector in the wrong thread.
 * replaced qt multimedia system with PortAudio cause Qt's sound system crashes or gets stuck. It's not working so it got thrown into the garbage bin
 * Fixed android screen resolution not starting in fullscreen mode as intended. Fullscreen is back
