@@ -14,6 +14,7 @@ Beta 40.0 (in progress)
 * upgraded to QT 6.10.3 in order to fix some bugs in qt affecting the game
 * enhanced / improved logging output
 * added an external link button to show links to the 3 more prominent made pages for mods etc.
+* added new animation builder for co powers. Reducing the amount of code for animations and making creating new ones easier. Thx to MrDuck557
 
 # Bug Fixes
 * Fixed android screen resolution not starting in fullscreen mode as intended. Fullscreen is back
