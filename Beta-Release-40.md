@@ -23,3 +23,6 @@ Beta 40.0 (in progress)
 * Fixed that you can go a folder up in the campaign menu
 * Fixed a bug in which panels didn't show scrollbars cutting of certain content
 * Fixed macOs launching deadlock
+* Fixed Lash's wiki page not working correctly
+* Fixed Jake now gets firebonus from a couple of destroyed plains tiles
+* 
