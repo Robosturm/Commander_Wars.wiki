@@ -1,23 +1,5 @@
 Get it here: [Beta-Release-39](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_39_1_Build5)
 
-# Hotfix Beta 39.2 (in progress)
-* moved rendering to a new thread and moved js-engine to the main qt thread. This fixes a crash related to qt running the garbage collector in the wrong thread.
-* replaced qt multimedia system with PortAudio cause Qt's sound system crashes or gets stuck. It's not working so it got thrown into the garbage bin
-* Fixed android screen resolution not starting in fullscreen mode as intended. Fullscreen is back
-* Fixed android file access permissions not working. Leading to stuck on splash screen.
-* Fixed clicking on a unit playing the select sound twice
-* Fixed that you can go a folder up in the campaign menu
-* Fixed a bug in which panels didn't show scrollbars cutting of certain content
-* Improved input handling (key, mouse etc.) so they are faster and don't require a hard lock on all other threads
-* Reverted and improved render tree lock handling. This should significantly improve the performance of the game.
-* Added several main and loading screen backgrounds and a random selector to switch between one of them
-* Added script variables to the main gamerule object.
-* Added several in game backgrounds and a rule to select from them
-* removed red attackable fields from the auto thread detection system. So now you only get orange and blue fields. So the amount of marked fields is reverted to the pre Beta 39.1 state
-* added anti brute force code for passwords and recovery codes, so they each get locked after (default 5 failed attempts for 24 hours) can be changed in the settings of the server
-* upgraded to QT 6.10.3 in order to fix some bugs in qt affecting the game
-
-
 # Hotfix Beta 39.1
 * fixed multiplayer lobby readying not happening corretly. Thx to Creed
 * fixed action repair not working as intended in certain situations with fog of war. Thx to Creed
