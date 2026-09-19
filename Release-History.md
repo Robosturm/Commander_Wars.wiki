@@ -1,3 +1,536 @@
+# Beta 34
+
+Get it here [Beta-Release-34](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_34_5_Build2)
+
+## Hotfix 34.5
+* Fixed animations not getting queued correctly
+* Fixed awbw map downloader not handling errors correctly
+* removed blink effects from unit statistic views when the cop/scop of the player is active
+* added option to change the cursor update frequency not smaller values in combination with moving the cursor during ai turns will slow down the ai. This always happens but with a a higher update rate you're essentially stealing computing time from the ai
+* Reduced task priorities for less context switches which should improve the performance of the game
+
+## Hotfix 34.4
+* Fixed some issues with palettes for terrains
+* Fixed replays not working/leading to a crash
+
+## Hotfix 34.3
+* Fixed campaign maps not starting correctly under certain situations
+* Fixed a crash related to moving the cursor
+* Fixed chaperon beeing unable to attack stealthed stealth fighters
+* Fixed restarting the game after changing the mods didn't restart the game due to a crash
+* Added downloading maps from awbw by copying the map id (This includes the units)
+* Fixed a bug which made the ai not build units if it had a lot of funds
+* Some performance improvement
+
+Hotfix 34.2
+* Fixed a crash related to moving the cursor while cleaning up or allocating memory in the background
+* Fixed optimize player assigning wrong player ids and thus rendering a map useless. (E.g. when importing a map from awbw)
+* Optimized some ui's and ui behaviour to be less laggy
+
+## Hotfix 34.1
+* Fixed the zoom modifier value printing an error during startup if the value was set to maximum.
+* Hopefully fixed at least improved audio issues with sounds creating a weird sound on the speakers + as far as i would say a crash created inside qt, related to said sound issue
+* added damage information for neutral terrain/buildings to the unit info pages.
+
+## Features
+* Reworked memory management for more stability and less memory leaks (Hopefully none)
+* Reworked map selection scrolling should be more convenient to use
+* Added visible feedback to see the progress when building tempoary buildings
+* Added option to view fire range of units and buildings in the map editor
+* Added wiki pages for weather
+* Added option to auto fit the zoom level to the current space available
+* Added option to not mute the game if it isN't focused
+* Added more mini co's and fixed the rotation of a couple of them
+* You can now see the stats of several players in the right map info bar. (Amount depends on your screen resolution)
+* Extracting resources from the game no adds the version of the game to the folder name
+* AI now builds ooziums in certain situations
+* Improved ordering of some actions in the action selection menu for some units
+* Added option to rotate the the upper left quarter and lower right corner into the adjusting quarter
+* Improved handling when placing the same terrain on the same tile
+* Improved ai speed by adding more branch cutting
+* Lobby no goes back to the main menu if the connection to the server was lost.
+* upgraded to openssl 3.0 for security
+* changed network protocalls to always use tls for more secure multiplayer connections
+* added option to vote for a draw in multiplayer games
+* added option to select custom zoom steps. Note: This may lead to imperfect rendering and this won't be fixed. Use this feature on your own risk
+* Improved overall js speed handling which should make the game faster overall especially the ai
+
+## Dedicated server
+* Added option to upload and download maps.  (Can be disabled in the server ini)
+* Added option to download records from games played on the server (Requires recording enabled on the server)
+    * Records get deleted in a configurable intervall on the server
+* Added option to view 
+
+## Modding
+* enhanced weather modding interface to affect specific units instead of all
+* added option to delete a script variable
+
+## Bug fixes
+* AI no uses silos again
+* Destroying meteros or plasma should no longer destroy palettes of that tule
+* Resizing maps no longer cause weird tile glitches in the left and upper corner in the editor
+* Changing tile styles around the map border no longer causes graphical glitches in the editor
+* Custom Unit ranges e.g. royal tank buff area now disappears when the unit gets loaded.
+* Fixed campaigns not working properly
+* Fixed shiny effects not getting removed in certain situations no permanent power shiny anymore
+* Fixed undo may unpromote co units in the editor
+* Fixed default ai selecting for multiplayer games when loading them
+* Fixed undo messing around with the current selected army
+* Loading a savegame could remove the map script attached to a map leading you stuck in campaihns etc.
+* Fixed a crash when placing the nest sprites at the bottom of the map. Dunno why you would do that
+* Battle cruisers, frigates, gun bots now can attack buildings and terrains.
+* Fixed some weird scrolling issues when writting text that didn't fit into the shown text box.
+* Fixed missing undo/redo options to several editor operations
+* Fixed missing unit icons in the editor when flipping/rotating the map
+* Fixed stealthed builded units may be visible for a frame
+* Fixed sniper isn't shown in the map statistics screen
+* Fixed editor wasn't copying health of buildings/terrain
+
+# Beta 33
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_33_1_Build1
+
+## New Features / Changes
+* Improved how and where the ai builds units
+* added some new CO minis. Thx TeslaTrooper
+* Music and sound get muted when the game isn't focused
+* Fixed / improved the script that can be used for training the normal ai values. If someone wants to do some training and send better values to me
+* Improved CO descriptions. Thx StarBright11
+* added new features for modding the ai build system
+
+## Bug Fixes
+* Fixed Sturms d2d values
+* Fixed bh factory ai producing units on wrong spots
+* Fixed some aw dc mod unit prices
+* Fixed a loading issue with some river tiles
+* Changed Sole Harbor CO in war room to drake
+* Fixed a crash on mac os when the first building was captured
+* Fixed several movement costs
+* Fixed modded weather not showing up on existing maps
+* Fixed intel truck not being able to get loaded into transporters
+* Fixed some issues related to the game server. It should get an running update with this release
+* Fixed a couple of spelling errors. Thx Nin10doGMod
+* Fixed DoR like vision creation
+* Fixed some CO's not working as intended
+
+# Beta 32
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_32_2_Build1
+
+## Patch 2:
+* Fixing/adding a workaround for qt not cleaning up all sound data resulting in weird noises
+* Fixing delayed sounds not working e.g. text sounds for power animations
+* Fixing Perks not working
+* Fixing Colin, Adder, Cairn
+
+## Features
+* Reworked all co descriptions (initial version) to contain the important values a co changes
+* Reworked all co to be easier moddable and removed a lot of duplicated code
+* Added option to enable/disable that both co's are active at the same time. Note: Doesn't apply out of the box to non vanilla co's
+* Added new script event to change the fire counter of buildings which is used to determine if you can use a special building like a bh canon
+* Added new script event to let a volcan fire at a given set of targets. Essentially allowing you to define cusotm volcan fire patterns
+* Adjusted some ai behaviours
+* Improved sound playing on all platforms --> should be faster so less lacks should happen.
+* Added wiggly animated text option to the xml text parsing. USed for animating the text power, superpower and tagpower. This should be a lot more visual pleasing experience. Example: <wiggly speed=\"60\" advance=\"2\" maxY=\"7\">Superpower</wiggly> speed defines how fast colors change and advance how much the color changes from letter to letter. maxY defines how high each letter jumps up in a sinus curve.
+
+## Bug Fixes:
+* Fixed ai trying to attack allied buildings
+* Fixed ai failing to attack buildings and neutral terrain
+* Fixed not being able to attack buildings and neutral terrain with none detailed battle forecast
+* Fixed lightning on a couple of buildings having a wrong rendering order
+* Fixed movement costs over oil rigs !== isn't === :D 
+* Fixed some seemingly random crashes in the signal slot handling of qt
+
+# Beta 31
+
+Get it here: [Beta-Release-31.2](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_31_2_Build2)
+
+## Patch 2 Fixes:
+* Rivers with fixed layout don't load correctly
+* AI-Subprocess Pipe for faster gameplay doesn't work when continuing from a savegame
+* Oilrig, Gate and Fortified hq info and moving over them will work as intended.
+* Units can't attack when using none detailed battle forecast
+* Added chinese language
+* improved ai production system (ai now uses the map flags to determine if it should build sea and air units on top of detecting real islands for units)
+* fixed a visual glitch with lights for buildings
+
+## Patch 1 Fixes:
+* Fixed mass edit tool deleting units
+* Fixed small boats not able to move over river bridges
+* Fixed an issue where actions were wrongly able possible or not possible to excecute
+* Fixed a couple of visual glitches
+* Fixed a couple of crashes when the game tries to restart e.g.g after updating the game or switching mods
+* Fixed ai not building units
+* Fixed a desync issue which prevented the subprocess ai from working
+* Fixed a issue where terrain and buildings were not attackable
+
+## Features
+* improved rendering of buildings and added support to use shadows based on the terrain palette
+* added tool to mass edit palettes and biomes in the map editor
+* Reduced default value for multi turn planning to current turn
+* Reworked replay format and added option to auto continue adding data when continuing from a savegame. -> Note: Old replay formats won't be supported by newer versions
+* added option to view multiplayer match details by double clicking on a match in the lobby allowing you to view the players and a minimap of that game.
+* added icon to view if a player is online or offline
+* added option to observe already running games by joining them once they got started
+* added fortified hq. An hq that needs to be destroyed before it can be captured instead of placing black boats or landers on hq to give hq a certain staying power.
+* transport planes can now unload nearly everywhere while still only be able to load units on streets, bridges and airports
+* replaced aw 1-3 damage formula mod with a game rule
+
+## Bug Fixes
+* Fixed a couple of auto route problem with rivers leading to wrongly displayed river tiles
+* Fixed material refill rule not correctly selectable
+* Fixed nell's co sprite
+* Fixed co powers being able to kill units
+* Fixed save time intervall not changeable
+* fixed several issues which lead to desycns or stucked ai
+* fixed mina's super power dealing 4 instead of 5 hp
+* Fixed first strike not being simulated correctly making units unattackable if the first strike would kill you
+* Fixed some issues which slowed down the ai heavily and lead to memory leak crashes
+* Fixed some ai issues moving towards transporters instead of moving towards buildings to capture them
+* Fixed sime rendering of beaches
+* Improved some issues related to rendering with odd windows selections to display scaling for apps.
+* Fixed some issues related to map shots not getting rendered correctly into images
+* Fixed duplicated units in some build lists
+* Fixed layering of some drop down menus in the map script editor for creating dialogues
+* Fixed siege cannon icon wrongly appearing after loading a save game under certain conditions
+* Fixed a bug which slowed down the ai heavily and lead to crashes on larger maps and/or certain conditions
+
+# Beta 30 
+
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_30_2_Build1
+
+## Patch 1 Notes:
+* Fixed palettes not loading for maps or savegames created in Beta 29.x
+* Fixed aw ds boat units not able to move across lakes
+* Fixed an issue where the wrong view player was used in multiplayer matches, disabling some inputs and granting vision of things you shouldn't see
+* Fixed aw2 lab mission victory conditions not including routing the enemy
+* Fixed initially loaded palette not applied on clients
+* improved handling of float values representing the charged bar and health of units. They get floored now preventing potential async behaviour.
+    * this might break replays in a very view rare race conditions made with older releases
+* improved palette handling when placing rivers, pipelines etc. on tiles with a different palette in the editor
+* added initial code to save and reload the dedicated server --> currently under test for feature updates of the server. 
+    * So running games can be migrated to a new version
+* small boats can now cross river bridges
+* updated to qt 6.4.3. This should fix a couple of issues related to windows sound replaying
+
+## Features
+* added support for terrain palettes. Meaning you can play the same map with different styles
+* running games on the dedicated server now have a green text if it's your turn in that match
+
+## Bug Fixes
+* Fixed AW1 and AW2 campaign missing victory conditions
+* Fixed replays not working
+* Fixed bg infatry shrinking while moving
+* fixed aw1 and aw ds using powers not working
+* fixed caulder not working as intended in aw1, aw2 and awds mod
+* fixed several issues related to the dedicated server not working as intended
+* fixed a bug where units had no ammo and fuel in the map editor
+
+# Beta 29
+
+[Get it here](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_29_3_Build1)
+
+## Patch 3 notes:
+* Fixed tank hunter reducing fuel to a negative fuel
+* Fixed doing a local action making a game no longer playable
+* Added message box from server versions on going informing about a different server version
+
+## Patch 2 notes:
+* Fixed an issue with race condition desync messages popping up when they shouldn't
+* Fixed a crash related to opening the perk menu
+* Fixed abort button for deleting an account not working
+* Fixed an issue with a race condition stopping the ai when using the sub process version for smoother gameplay
+
+## Patch 1 notes:
+* Fixed is something in area condition for scripts. Mainly affects dc missions
+* Fixed campaigns not working as intended
+* Fixed mod preset list crashing the game
+* Fixed changing victory rules not working as intended
+* Fixed several issues where the map hashing, lead to desync game status, where the game was totally fine.
+* Fixed selecting ai's in multiplayer games on dedicated servers making it impossible for players to join.
+* Fixed dedicated server crashing due to trying to update the game once a new release is out. (Only works from this release on going)
+
+# Features
+* added improved missile animation
+* improved rendering speed for texts
+* improved damage table ui
+* added larger unit sprites. Thx K'Braid
+* added some river ends. Thx K'Braid
+* added some beach overlay's. Thx K'Braid
+* added groups to buildings in the map editor
+* improved desync detection for multiplayer game
+    * added option to resync the game with the server in case of a desync
+
+## Bug fixes
+* Fixed a crash related to swapping 
+* Fixed replay not working properly
+* Fixed drop down menus not having the correct rendering priority
+* Fixed several spelling errors
+* Fixed a crash when random co selection is unable to select a co
+
+## Modding
+* Added option to mod the rule selection ui
+* Added support for using color tables for terrains
+
+## Other
+* improved terrain folder sprite structuring
+* improved overall the rendering system and accuracy. --> Hopefully leading to pixel perfect rendering on all gpu's
+* work in progress auto match-making system for the dedicated server
+
+# Beta 28
+
+Get it here: https://github.com/Robosturm/Commander_Wars/releases/tag/Beta28_Build2
+
+## Features:
+* Added option to leave a multiplayer game in the lobby and still be part of the game. --> So you can join multiple games at once and asynchron.
+* Editor got some sounds when placing terrain/buildings
+* Perks no have a cost and game rules allow to set an amount of costs and maximum number of perks, so you can have more balanced setups with perks
+* Improved some layouts of menus
+* Added option to delete several bannlist. Also added confirmation messages when overwriting and deleting them.
+* Added option to reset all co's during the player selection phase
+
+## Bug fixes:
+* Fixed some soft locks in the game
+* Fixed some issues related to custom key binding
+* Fixed perk list editing crashes
+* Fixed hosting a dedicated server
+* Fixed a crash related to destroying meteors
+* Fixed several ui glitches
+* Fixed disabled selection some buttons for ai players in singleplayer games
+
+# Beta 27
+
+Get it here https://github.com/Robosturm/Commander_Wars/releases/tag/Beta27_Build3
+
+## Features
+* Added destroyed gate building mainly for visuals --> Sprite credits go to UOcelot16
+* Kirov now moves up and down like other air units
+* Talon gun now moves in like in dor
+* Gates now uses the factory dor background
+* Added warning before overwriting files
+* Several small ui improvements
+* improved ai behavior
+
+## Bug Fixes
+* Fixed some pixel errors --> Thx UOcelot16
+* Fixed some river animation errors ..> Thx to Jocrr
+* Fixed some visual bugs
+* Fixed game rule "no hq single hq" not swapping the correct town for a captured hq
+* Fixed several naming issues
+* Fixed resupply rules for hovercrafts for several buildings
+* Fixed Minamoto offensive bonus near mountains
+* Fixed crawler movement
+* Fixed script event power bar not working correctly for floating numbers
+* Fixed visual layout for large buildings in the damage calculator
+* Fixed vision range checking for units without weapons
+* Fixed missing damage against infantries from gun boats
+* Fixed map creator mod for small boats
+
+## Modding
+* several build system variables have been moved so they are easier moddable
+* added option to add costs to perks, allowing to make perks chooseable based on those costs
+
+# Beta 26 
+Get [Beta-Release-26.1](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_26_1_Build-5) here
+
+## Patch 26.1:
+* Fixed asynchron behaviour and deadlocks in the ai. If you still have issues disable the ai process feature in the video settings
+* Fixed a crash related to the updater without internet connection
+* added option for adding translations to mods and translations via mods
+* Fixed several visual glitches / wrongly placed items
+* Fixed several missing translations directives preventing texts to be translated
+* Fixed a bug in the damage calculator related to forced direct weapons
+* Fixed some errors appearing in the log which didn't have any impact on the gameplay
+* Fixed missing movement entries for new amphibious factory
+* Fixed a bug preventing the ai from building more naval and air units on maps build around them
+
+## Featues
+* Added several new naval units. Big  thx to K'Braid and General Wadaling for their work
+* Naval units with indirect weapons can now counter attack
+* Some naval units can move along rivers
+* Moved some special abilities from black boat and cannon boat to the new naval units
+* Hovercrafts got their own building and can no longer be build from bases
+* Reworked what and when the ai builds units also made the ai build system moddable
+* Changed how the ai uses black hole factories and the nest
+* Added functionality to caulders nest
+* increased ai speed on all systems and heavily on desktop versions by using an extra core for ai calculations
+    * ai now longer builds new modded units out of the box. However you can change that behaviour similar to adding new units to loading lists
+* submarines and stealthbombers are now builded stealthed like in dor
+* ai is now more aggressiv against units capturing the hq if an own unit is in attack range
+* initial work for improved power and superpower animations. Big thx to XnKradst
+* ai is more likely to capture buildings on islands
+
+## Modding
+* AI is now highly moddable
+* added some more co callbacks
+* Added option to mod how the ai uses buildings
+
+## Balance changes
+* Buffed fighter damage
+* increased mech costs to 3000
+
+## Bug Fixes
+* Fixed some desert terrain debuffing effects not happening
+* Fixed some cut off ui elements on android
+* Fixed multiplayer chat sending messages more than once
+* Fixed hovercrafts unable to move across long beaches
+* Fixed softlock on android with multiple humans when canceling an action
+* Fixed default rule settings not getting applied
+* Fixed some automatic update bugs
+* Fixed reconnecting to a multiplayer match
+* Fixed mod handling on android for multiplayer matches
+* Fixed top ui bug after loading a savegame
+* Fixed some black hole buildings not doing damage e.g. lasers
+* Fixed font rendering getting lacky with large amount of displayed text
+* Fixed first strike not happening as intended e.g. Sonja Scop
+* Fixed artillerycrafts not being loadable
+* Fixed black hole fire range not showing up
+* Fixed Go to unit button in unit info not working
+* Fixed damage calculator positioning on android making it not closable
+* Fixed campaign map selection crashing the game e.g. war room maps
+* Fixed random map creator ui not showing all elements correctly
+* Fixed missing ranger mg fire sound
+* Fixed grits animated face for aw 1
+* Fixed random map generator not working for mirrored maps with modified owner distribution
+* Fixed movement planner breaking battle animations
+* Fixed battle type selection not being persistend after a reboot of the game
+* Fixed several ai calculations not working as intended
+* Fixed a crash related to the ai using buildings
+* Fixed ai prioritization when capturing buildings
+
+## Other 
+* reverted back to qt 6.3.2 due to critical bugs in the audio system of qt 6.4
+
+# Beta 25
+
+Get it here: [Beta-Release-25.1](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_25_1_AndroidTest1)
+
+## Hotifx 1:
+
+* Upgraded to Qt 6.4
+
+## Bugs
+* Fixed ruin description placed on other tiles than plains
+* Fixed android screen resolution handling / added workaround for qt bug
+
+## Modding
+* removed requirement to call remove, the function has no impact anymore. --> Objects are now automatically deleted by the c++ memory handler
+
+## Feature
+* menu's have been redesigned for easier navigation
+* watermines now only explode upon trapping and deal 5 damage to the trapped unit.
+* cruisers can now disarm watermines and take no damage from getting trapped by watermines
+* added caulders nest as functional version
+* added several air unit battle animation sprites. Thx to general wadaling
+* added new gs tank animations. Thx to general wadaling
+* added option to compile game without any window support.
+* added script condition to check if a specific co was selected
+* added the building power plant which when captured increases the power charge rate of your co's.
+* changed forest defense to that of AW-DoR (3) instead of (2) stars
+* updated depot-sprites. Thx to K'Braid. Decreased depot defense and give it the ability to resupply any unit parking on it at the start of each day (not player turn but day start)
+* it's now possible to change the sprite of a terrain tile on the fly via map scripts (needs hand written code)
+* dedicated server hosting has been improved/finalized so it's working
+* Aira's cop/scop will change the weather to sun for one day
+* added a marker to indigate the start of the next day to the co info bar
+* changed font rendering from sprite based to ttf/otf-file rendering (ttf is the most common font format used in most text tools).
+    * added the option to make several text appearance to use different fonts/different font configurations. --> See the fonts res.xml for details
+    * The current font doesn't look very good and it would be highly appreciated if a better variant will be submitted to me. Thx in advance
+* added automatic updater to the game checking for the latest release and updating to it. (Can be disabled in the options)
+* a lot of dedicated server work has been done.
+* added option to select custom overlays for terrains
+* added hp information to battle animations
+
+## Bug Fixes
+* fixed a bug for aw 1,2, ds colin
+* fixed formating of custom code when saving map scripts
+* fixed weld's missing a fraction of their background
+* fixed music reporting an error in the log --> only a logging issue
+* fixed a crash when trying to access player statistics in the victory menu
+* fixed using F6 to make a map shot cutting of rendered content till the game restarts
+* fixed a crash for changing the co style for co's without a co-mini
+* fixed visual representation of loaded selected perks/perk bannlist
+* fixed a crasg when loading  a map with terrains of a mod not currently active --> Terrain gets correctly replaced with plains now
+* fixed a multiplayer bug where player colors are displayed incorrectly in the player selection menu
+* fixed missing background for broken weld tiles
+* fixed andy's firepower during cop and scop
+* fixed amy's cop description should have been 30% cost reduction not 80%
+* fixed some perk 
+
+## Modding
+* changing the power charge rate has been updated. See adder for an example the old version still works, but the new one is simpler and more stream lined and stacks in a better way with perks etc.
+* you can now modify how a building repairs / resupplies units on a higher level. See the depot for an example.
+* added end of turn callback to units, buildings, players and co's. Gets called before units gets unwaited
+* added option to get an explored path finding system using A* for a unit and a given payer view from js. Object needs to be deleted by the js environment to avoid memory leaks
+* added option to create a walking animation with a given movepath instead of a full action
+* added option to changed the fixed style of terrains/overlays of them via modding or scripts during a match
+* extened first strike argument list
+
+## Other 
+* performance optimization
+* heavy ai work
+
+# Beta 24
+
+Release is Beta 24.2 which can be found here: [CoW Beta 24.1](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_24_2)
+
+## Patch 24.2
+* fixed a bug with ai routing for predefined ai's
+* fixed some script editor import issues
+* fixed correct loading screen size on android under certain scenarios
+* added initial pf mission
+* added ac and ti bomber sprites
+* android apk's are now signed and build via github actions
+
+## Hotfix 24.1 is out.
+Fixes and changes:
+* Fixed a crash when deleting units in the map editor
+* Fixed a crash when trying to copy+paste a unit in the editor
+* Fixed some special char handling the following signs & < > " ' should be processed and shown correctly in the ui when entering text
+* Added some more options for modding animations see the GameEnums.cpp file for related animation speed processing options like out quad etc. --> see the qt documentation for the exact curve behaviour
+* Added option to queue events for the last loaded sprite of an animation. So you can have sequences like moving in -> wait -> moving out
+* CO-Styling now updates the selected color when changing which color you want to modify for a co
+* Fixed an issue on client side for processing dedicated server login events
+* swapped from msvc to mingw-compiler. This means less dependencies you may need to install (Looking at you windows redistributable). Also from my experience the mingw buildshave a better performance than the msvc build.
+
+This release heavily evolves around making hosting a dedicated server so several games can be played at the same time with different people and doesn't add a lot of single player content.
+
+## Features
+* added openssl crypting/decrypting to multiplayer passwords and userdata
+* added options to log into a hosted dedicated server
+* added option to send mails for hosted dedicated server to reset passwords on a server
+* added a database (sqllite) to store userdata for dedicated server hosting
+* added option to select default audio output instead of a dedicated device
+* added option to load a savegame while playing a match
+
+## Bug Fixes
+* Fixed Alexis, Joey and Sanjuro in AW1, AW2 and AW DS mods.
+* Fixed a crash realted to long loading times of a savegame
+* Fixed an asychron issue related to multiplayer actions recevied at the exact time of an action getting finished
+* fixed Robosturm's cop/scop names finally :D
+
+## Modding
+* added option to change luck/misfortune for enemy players via a co or perk or tagpower
+* added option to mod the power animation screen
+
+Beta 23
+
+Release is Beta 23.0 which can be found here: [CoW Beta 23.0](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_23)
+
+## Features
+* added an option for default unit bannlist when saving a custom list
+* added unit/building preview to player color selection
+* added info for base movement costs to terrains with no unit on them
+* added information to unit statistics which units got destroyed by whom and to whom you lost units.
+* added option to reconnect to multiplayer games
+    * Note: Client names need to be unique from this version on
+* added option to connect to games running on a server including games with an ai
+* added editor view to see the amount of buildings, units, terrains placed on a map (ui is fully moddable)
+
+## Bug Fixes
+* fixed a crash when opening a unit wiki page
+* fixed a race condition which stops a game when playing a multiplayer game
+* fixed a crash when creating certain random map maps
+* fixed a ui glitch when reducing the player count in the map editor
+* fixed beasts health reduction during cop/scops
+
 # Beta 22
 
 Can be found here
