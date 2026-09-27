@@ -1,4 +1,5 @@
-Beta 40.0 (in progress)
+[Beta-Release-40](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_40_0_Build11)
+
 # Note
 * If you stumble across some longer loading times at certain points. Please report them cause they are related to a missing block which was introduced with the new rendering behavior
 
