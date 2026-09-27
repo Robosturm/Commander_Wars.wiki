@@ -1,4 +1,6 @@
 Beta 40.0 (in progress)
+# Note
+* If you stumble across some longer loading times at certain points. Please report them cause they are related to a missing block which was introduced with the new rendering behavior
 
 # Features / Changes
 * moved rendering to a new thread and moved js-engine to the main qt thread. This fixes a crash related to qt running the garbage collector in the wrong thread (main thread).
@@ -15,6 +17,7 @@ Beta 40.0 (in progress)
 * enhanced / improved logging output
 * added an external link button to show links to the 3 more prominent made pages for mods etc.
 * added new animation builder for co powers. Reducing the amount of code for animations and making creating new ones easier. Thx to MrDuck557
+* improved loading speed
 
 # Bug Fixes
 * Fixed android screen resolution not starting in fullscreen mode as intended. Fullscreen is back
@@ -24,6 +27,7 @@ Beta 40.0 (in progress)
 * Fixed that you can go a folder up in the campaign menu
 * Fixed a bug in which panels didn't show scrollbars cutting of certain content
 * Fixed macOs launching deadlock
-* Fixed Lash's wiki page not working correctly
+* Fixed Lash/Cairn's wiki page not working correctly
 * Fixed Jake now gets firebonus from a couple of destroyed plains tiles
-* 
+* Fixed terrain loading with palette in some scenarios the wrong default palette was used e.g. for plains. when modifying a forest style
+* Fixed some login handling onto the server to be more error proof
