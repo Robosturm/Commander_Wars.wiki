@@ -1,6 +1,6 @@
 [Beta-Release-40](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_40_1_Build1)
 
-Hotfix
+# Hotfix Beta 40.1
 * Fixed small visual bug when selecting minimum map size showing infinite instead of 1
 * Fixed CO.getCoGroupModifier was deleted making the default ai less aware what to build with co's
 * Fixed some audio issues related to pre buffering not enough output data
