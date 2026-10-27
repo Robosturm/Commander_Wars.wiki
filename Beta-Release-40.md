@@ -1,4 +1,14 @@
-[Beta-Release-40](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_40_0_Build11)
+[Beta-Release-40](https://github.com/Robosturm/Commander_Wars/releases/tag/Beta_40_1_Build1)
+
+Hotfix
+* Fixed small visual bug when selecting minimum map size showing infinite instead of 1
+* Fixed CO.getCoGroupModifier was deleted making the default ai less aware what to build with co's
+* Fixed some audio issues related to pre buffering not enough output data
+* Fixed some luck co behavior for ADM, Cassidy and Xavier. Thx to Creed
+* Fixed crash on the server site. Thx to Creed
+* Fixed missing debug menu mod. Thx to Creed
+* Fixed SSL-Certifacte issues on windows devices. Thx to Creed
+* Rebalance Cassidy. Thx to Creed 
 
 # Note
 * If you stumble across some longer loading times at certain points. Please report them cause they are related to a missing block which was introduced with the new rendering behavior
